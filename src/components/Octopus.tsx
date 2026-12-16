@@ -11,7 +11,7 @@ const ARM_LENGTH = 470;
 const SEGMENTS = 16;
 
 const armFrame = (index: number, seconds: number): Frame[] => {
-  const detach = smooth(clamp01((seconds - 35) / 2.2));
+  const detach = smooth(clamp01((seconds - 36.1) / 2.2));
   const offsetX = index === 0 ? -170 * detach : 0;
   const offsetY = index === 0 ? 210 * detach : 0;
 
@@ -68,10 +68,10 @@ export const Octopus: React.FC = () => {
   const seconds = frame / fps;
 
   const bodyOpacity = clamp01((seconds - 5.4) / 0.8);
-  const look = smooth(clamp01((seconds - 38) / 2)) * 16;
-  const stubOpacity = clamp01((seconds - 35) / 0.6);
-  const mapOpacity = window01(seconds, 25, 34.5, 0.5);
-  const taste = window01(seconds, 14, 24.5, 1);
+  const look = smooth(clamp01((seconds - 30.2) / 2)) * 16;
+  const stubOpacity = clamp01((seconds - 36.1) / 0.6);
+  const mapOpacity = window01(seconds, 24.8, 36.0, 0.5);
+  const taste = window01(seconds, 13.5, 25.0, 1);
 
   return (
     <g opacity={bodyOpacity}>
@@ -81,7 +81,7 @@ export const Octopus: React.FC = () => {
           <g key={i}>
             <path d={outline(arm)} fill="#2fb8c4" />
             {arm.slice(2, 12).map((q, k) => {
-              const pulseAt = 15 + i * 0.22 + k * 0.05;
+              const pulseAt = 18.8 + i * 0.3 + k * 0.06;
               const g = Math.exp(-((seconds - pulseAt) ** 2) / 0.05) * taste;
               const cx = q.x + q.nx * q.w * 0.22;
               const cy = q.y + q.ny * q.w * 0.22;

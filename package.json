@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "start": "remotion studio",
+    "voice": "node scripts/generate-voice.mjs",
     "render": "remotion render OctopusShort out/octopus-short.mp4"
   },
   "dependencies": {

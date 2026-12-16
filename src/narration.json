@@ -1,0 +1,74 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.89,
+    "text": "This animal is one of the most intelligent invertebrates on Earth."
+  },
+  {
+    "id": "02",
+    "start": 4.01,
+    "end": 7.54,
+    "text": "And it still has to look at its own arms."
+  },
+  {
+    "id": "03",
+    "start": 7.66,
+    "end": 11.19,
+    "text": "You see, an octopus has over 500 million neurons."
+  },
+  {
+    "id": "04",
+    "start": 11.31,
+    "end": 13.43,
+    "text": "Roughly as many as a dog."
+  },
+  {
+    "id": "05",
+    "start": 13.5,
+    "end": 18.29,
+    "text": "But two-thirds of them aren't in its head. They're in its arms."
+  },
+  {
+    "id": "06",
+    "start": 18.41,
+    "end": 24.68,
+    "text": "Each arm can taste what it touches through its suckers, and it makes some decisions on its own."
+  },
+  {
+    "id": "07",
+    "start": 24.8,
+    "end": 29.59,
+    "text": "Now the strange part. Most animals carry an internal map of their body."
+  },
+  {
+    "id": "08",
+    "start": 29.71,
+    "end": 35.98,
+    "text": "The octopus doesn't. Its brain can't track where each arm is, so it has to watch them."
+  },
+  {
+    "id": "09",
+    "start": 36.1,
+    "end": 40.89,
+    "text": "If an arm gets cut off, it can still move and respond to touch."
+  },
+  {
+    "id": "10",
+    "start": 46,
+    "end": 49.08,
+    "text": "Here's the twist. Learning happens in the brain."
+  },
+  {
+    "id": "11",
+    "start": 49.6,
+    "end": 54.98,
+    "text": "But the arms do much of the sensing and acting, and keep going without it."
+  },
+  {
+    "id": "12",
+    "start": 55.6,
+    "end": 59.6,
+    "text": "So which part is really in charge?"
+  }
+]
