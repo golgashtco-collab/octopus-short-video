@@ -10,7 +10,7 @@ const ARM_COUNT = 8;
 const SEGMENTS = 16;
 /** The detached arm breaks at this point of its length. */
 const SPLIT = 5 / SEGMENTS;
-const DETACHED_ARM = 1;
+const DETACHED_ARM = 4;
 
 const CENTER_X = 540;
 const BODY_Y = 1140;
@@ -67,11 +67,10 @@ const armPoints = (
         : 0;
     let x = baseX + d * SPREAD * Math.pow(s, 1.12) + sway + boilX;
     let y = BASE_Y + s * REACH - Math.sin(s * Math.PI) * 44 + lift + boilY;
-    // After the cut the piece leaves the arm and keeps moving, faster on a touch.
+    // After the cut the piece drops out of the arm and keeps moving, faster on a touch.
     if (isDetached && cut > 0 && s >= SPLIT) {
-      const live = 1 + 1.7 * react;
-      x += -92 * cut + Math.sin(t * 3.3 + 1.1 + s * 5.1) * 17 * cut * live;
-      y += 92 * cut + Math.cos(t * 2.7 + 0.6 + s * 4.6) * 13 * cut * live;
+      x += 18 * cut + Math.sin(t * 3.1 + s * 4) * 6 * cut;
+      y += 132 * cut + Math.cos(t * 2.6 + s * 3.6) * (8 + 10 * react) * cut;
     }
     points.push({ x, y, s, w: 58 * (1 - 0.8 * s) });
   }
