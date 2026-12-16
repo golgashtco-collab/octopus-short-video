@@ -41,38 +41,65 @@ const outline = (pts: Pt[]): string => {
   return `M${left.join(" L")} L${right.reverse().join(" L")} Z`;
 };
 
+const sampled = (
+  i: number,
+  k: number,
+  t: number,
+  held: number,
+  boilAmount: number,
+): Pt => {
+  const d = i - (ARM_COUNT - 1) / 2;
+  const s = k / SEGMENTS;
+  const sway = Math.sin(t * 1.45 + i * 0.85 + s * 4.1) * (20 + 30 * s) * s;
+  const lift = Math.cos(t * 1.15 + i * 0.6 + s * 3.3) * 13 * s;
+  const boilX =
+    boilAmount > 0
+      ? (rand(held * 7.31 + i * 3.7 + k * 1.9) - 0.5) * 10 * boilAmount * s
+      : 0;
+  const boilY =
+    boilAmount > 0
+      ? (rand(held * 4.73 + i * 6.1 + k * 2.3) - 0.5) * 10 * boilAmount * s
+      : 0;
+  return {
+    x: CENTER_X + d * 28 + d * SPREAD * Math.pow(s, 1.12) + sway + boilX,
+    y: BASE_Y + s * REACH - Math.sin(s * Math.PI) * 44 + lift + boilY,
+    s,
+    w: 58 * (1 - 0.8 * s),
+  };
+};
+
 const armPoints = (
   i: number,
   t: number,
-  boil: number,
+  held: number,
   boilAmount: number,
   cut: number,
   react: number,
 ): Pt[] => {
-  const d = i - (ARM_COUNT - 1) / 2;
-  const baseX = CENTER_X + d * 28;
   const isDetached = i === DETACHED_ARM;
   const points: Pt[] = [];
   for (let k = 0; k <= SEGMENTS; k++) {
-    const s = k / SEGMENTS;
-    const sway = Math.sin(t * 1.45 + i * 0.85 + s * 4.1) * (20 + 30 * s) * s;
-    const lift = Math.cos(t * 1.15 + i * 0.6 + s * 3.3) * 13 * s;
-    const boilX =
-      boilAmount > 0
-        ? (rand(boil * 7.31 + i * 3.7 + k * 1.9) - 0.5) * 10 * boilAmount * s
-        : 0;
-    const boilY =
-      boilAmount > 0
-        ? (rand(boil * 4.73 + i * 6.1 + k * 2.3) - 0.5) * 10 * boilAmount * s
-        : 0;
-    let x = baseX + d * SPREAD * Math.pow(s, 1.12) + sway + boilX;
-    let y = BASE_Y + s * REACH - Math.sin(s * Math.PI) * 44 + lift + boilY;
-    // After the cut the piece drops out of the arm and keeps moving, faster on a touch.
-    if (isDetached && cut > 0 && s >= SPLIT) {
-      x += 18 * cut + Math.sin(t * 3.1 + s * 4) * 6 * cut;
-      y += 132 * cut + Math.cos(t * 2.6 + s * 3.6) * (8 + 10 * react) * cut;
+    const p = sampled(i, k, t, held, boilAmount);
+    if (isDetached && cut > 0 && p.s >= SPLIT) {
+      // After the cut the piece drops out of the fan, held between its neighbours.
+      const left = sampled(DETACHED_ARM - 1, k, t, held, boilAmount);
+      const right = sampled(DETACHED_ARM + 1, k, t, held, boilAmount);
+      const mid = (left.x + right.x) / 2;
+      const tx = mid + 18 * cut + Math.sin(t * 3.1 + p.s * 4) * 5 * cut;
+      const ty =
+        p.y +
+        132 * cut +
+        Math.cos(t * 2.6 + p.s * 3.6) * (8 + 10 * react) * cut;
+      const torn = 1 - 0.28 * cut * Math.max(0, 1 - (p.s - SPLIT) / 0.18);
+      points.push({
+        x: p.x + (tx - p.x) * cut,
+        y: p.y + (ty - p.y) * cut,
+        s: p.s,
+        w: p.w * torn,
+      });
+    } else {
+      points.push(p);
     }
-    points.push({ x, y, s, w: 58 * (1 - 0.8 * s) });
   }
   return points;
 };
