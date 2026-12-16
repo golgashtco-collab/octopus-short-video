@@ -70,8 +70,8 @@ const armPoints = (
     // After the cut the piece leaves the arm and keeps moving, faster on a touch.
     if (isDetached && cut > 0 && s >= SPLIT) {
       const live = 1 + 1.7 * react;
-      x += -72 * cut + Math.sin(t * 3.3 + 1.1 + s * 5.1) * 15 * cut * live;
-      y += 56 * cut + Math.cos(t * 2.7 + 0.6 + s * 4.6) * 11 * cut * live;
+      x += -92 * cut + Math.sin(t * 3.3 + 1.1 + s * 5.1) * 17 * cut * live;
+      y += 92 * cut + Math.cos(t * 2.7 + 0.6 + s * 4.6) * 13 * cut * live;
     }
     points.push({ x, y, s, w: 58 * (1 - 0.8 * s) });
   }
