@@ -6,26 +6,23 @@ export const DURATION_IN_FRAMES = FPS * DURATION_SECONDS;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
 
-export type TextTrack = readonly (readonly [number, number, string])[];
-
 export type NarrationLine = {
   id: string;
   start: number;
   end: number;
+  /** What the voice says. */
   text: string;
+  /** Key words on screen: one row per line, *word* is the accent. */
+  screen: string[];
 };
 
-/** The narration is the single source of truth for the timed captions. */
+/** The narration is the single source of truth for the picture. */
 export const NARRATION: readonly NarrationLine[] = narration;
 
-const track = (lines: readonly NarrationLine[]): TextTrack =>
-  lines.map((line) => [line.start, line.end, line.text] as const);
-
-export const HOOK: TextTrack = track(NARRATION.slice(0, 2));
-export const CAPTIONS: TextTrack = track(NARRATION.slice(2));
-
-export const TAGS: TextTrack = [
-  [24.9, 36.0, "NO INTERNAL MAP"],
-  [36.1, 41.0, "ARMS KEEP MOVING"],
-  [46, 52, "BRAIN VS ARMS"],
-];
+export const beat = (id: string): NarrationLine => {
+  const line = NARRATION.find((l) => l.id === id);
+  if (!line) {
+    throw new Error(`Unknown beat: ${id}`);
+  }
+  return line;
+};
