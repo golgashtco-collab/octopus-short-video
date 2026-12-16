@@ -25,24 +25,43 @@ const lines = JSON.parse(
 const outDir = path.join(root, "public/voice");
 fs.mkdirSync(outDir, { recursive: true });
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// Deepgram sometimes answers 500 on one clip; retry those, fail fast on bad input.
 const speak = async (model, text) => {
-  const response = await fetch(
-    `https://api.deepgram.com/v1/speak?model=${encodeURIComponent(model)}&encoding=mp3`,
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Token ${apiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ text }),
-    },
-  );
-  if (!response.ok) {
-    const error = new Error(`${model}: ${response.status} ${await response.text()}`);
-    error.status = response.status;
-    throw error;
+  let lastError;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const response = await fetch(
+        `https://api.deepgram.com/v1/speak?model=${encodeURIComponent(model)}&encoding=mp3`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Token ${apiKey}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ text }),
+        },
+      );
+      if (response.ok) {
+        return Buffer.from(await response.arrayBuffer());
+      }
+      const error = new Error(`${model}: ${response.status} ${await response.text()}`);
+      error.status = response.status;
+      if (response.status < 500 && response.status !== 429) {
+        throw error;
+      }
+      lastError = error;
+    } catch (error) {
+      if (error.status && error.status < 500 && error.status !== 429) {
+        throw error;
+      }
+      lastError = error;
+    }
+    console.warn(`Retrying ${model} after: ${lastError.message}`);
+    await sleep(2000 * attempt);
   }
-  return Buffer.from(await response.arrayBuffer());
+  throw lastError;
 };
 
 let model;
