@@ -10,6 +10,7 @@ const ARM_COUNT = 8;
 const SEGMENTS = 16;
 /** The detached arm breaks at this point of its length. */
 const SPLIT = 5 / SEGMENTS;
+const CUT_INDEX = Math.round(SPLIT * SEGMENTS);
 const DETACHED_ARM = 4;
 
 const CENTER_X = 540;
@@ -73,36 +74,43 @@ const armPoints = (
   t: number,
   held: number,
   boilAmount: number,
-  cut: number,
-  react: number,
 ): Pt[] => {
-  const isDetached = i === DETACHED_ARM;
   const points: Pt[] = [];
   for (let k = 0; k <= SEGMENTS; k++) {
-    const p = sampled(i, k, t, held, boilAmount);
-    if (isDetached && cut > 0 && p.s >= SPLIT) {
-      // After the cut the piece drops out of the fan, held between its neighbours.
-      const left = sampled(DETACHED_ARM - 1, k, t, held, boilAmount);
-      const right = sampled(DETACHED_ARM + 1, k, t, held, boilAmount);
-      const mid = (left.x + right.x) / 2;
-      const tx = mid + Math.sin(t * 3.1 + p.s * 4) * 4 * cut;
-      const ty =
-        p.y +
-        132 * cut +
-        Math.cos(t * 2.6 + p.s * 3.6) * (8 + 10 * react) * cut;
-      const torn = 1 - 0.28 * cut * Math.max(0, 1 - (p.s - SPLIT) / 0.18);
-      points.push({
-        x: p.x + (tx - p.x) * cut,
-        y: p.y + (ty - p.y) * cut,
-        s: p.s,
-        w: p.w * torn,
-      });
-    } else {
-      points.push(p);
-    }
+    points.push(sampled(i, k, t, held, boilAmount));
   }
   return points;
 };
+
+/** After the cut the outer piece drops out of the fan, held between its neighbours. */
+const detachedPoints = (
+  pts: Pt[],
+  t: number,
+  held: number,
+  boilAmount: number,
+  cut: number,
+  react: number,
+): Pt[] =>
+  pts.map((p, k) => {
+    if (k < CUT_INDEX) {
+      return p;
+    }
+    const left = sampled(DETACHED_ARM - 1, k, t, held, boilAmount);
+    const right = sampled(DETACHED_ARM + 1, k, t, held, boilAmount);
+    const mid = (left.x + right.x) / 2;
+    const tx = mid + Math.sin(t * 3.1 + p.s * 4) * 4 * cut;
+    const ty =
+      p.y +
+      132 * cut +
+      Math.cos(t * 2.6 + p.s * 3.6) * (8 + 10 * react) * cut;
+    const torn = 1 - 0.28 * cut * Math.max(0, 1 - (p.s - SPLIT) / 0.18);
+    return {
+      x: p.x + (tx - p.x) * cut,
+      y: p.y + (ty - p.y) * cut,
+      s: p.s,
+      w: p.w * torn,
+    };
+  });
 
 const suckers = (
   i: number,
@@ -159,9 +167,10 @@ export const Octopus: React.FC = () => {
   const lookY = looking * (15 + Math.sin(t * 2.1) * 2);
 
   const arms = Array.from({ length: ARM_COUNT }, (_, i) => {
-    const pts = armPoints(i, t, held, boilAmount, cut, react);
+    const pts = armPoints(i, t, held, boilAmount);
     if (i === DETACHED_ARM && cut > 0) {
-      return [pts.filter((p) => p.s <= SPLIT), pts.filter((p) => p.s >= SPLIT)];
+      const piece = detachedPoints(pts, t, held, boilAmount, cut, react);
+      return [pts.slice(0, CUT_INDEX + 1), piece.slice(CUT_INDEX)];
     }
     return [pts];
   });
