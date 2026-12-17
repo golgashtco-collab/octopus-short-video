@@ -110,7 +110,7 @@ export const OctopusHearts: React.FC = () => {
   const dropIn = prog(t, beat("08").start - 0.15, beat("08").start + 0.5);
   const dropOut = prog(t, beat("14").start - 0.35, beat("14").start + 0.1, easeIn);
   const drop = dropIn * (1 - dropOut);
-  const heartsDim = 1 - 0.85 * drop;
+  const heartsDim = 1 - drop;
   const ours =
     prog(t, beat("09").start - 0.1, beat("09").start + 0.35) * drop;
   const crossed = prog(t, beat("09").end - 0.35, beat("09").end + 0.1, easeIn);

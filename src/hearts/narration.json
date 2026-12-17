@@ -5,7 +5,7 @@
     "end": 3.67,
     "text": "This animal has three hearts, and one stops when it swims.",
     "screen": [
-      "THREE *HEARTS*",
+      "THREE HEARTS",
       "ONE *STOPS*"
     ]
   },
@@ -197,8 +197,7 @@
     "text": "So is it built wrong, or built for cold?",
     "screen": [
       "BUILT *WRONG*",
-      "OR BUILT",
-      "FOR *COLD*?"
+      "OR BUILT FOR COLD?"
     ]
   }
 ]

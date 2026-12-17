@@ -45,7 +45,7 @@ Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgra
 
 | # | روایت (صدا) | متن روی صفحه |
 |---|--------------|----------------|
-| 01 | This animal has three hearts, and one stops when it swims. | THREE **HEARTS** / ONE **STOPS** |
+| 01 | This animal has three hearts, and one stops when it swims. | THREE HEARTS / ONE **STOPS** |
 | 02 | You see, an octopus has blue blood. | YOU SEE / BLUE **BLOOD** |
 | 03 | Two hearts pump that blood through its gills. | TWO HEARTS / PUMP THROUGH / ITS **GILLS** |
 | 04 | A third pumps it around the body. | A **THIRD** ONE / PUMPS THE BODY |
@@ -64,7 +64,7 @@ Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgra
 | 17 | so blue blood is an upgrade there. | BLUE BLOOD / IS AN **UPGRADE** |
 | 18 | And the heart that stops? | THE HEART / THAT **STOPS** |
 | 19 | That's the price of jetting. | THE **PRICE** / OF JETTING |
-| 20 | So is it built wrong, or built for cold? | BUILT **WRONG** / OR BUILT / FOR **COLD?** |
+| 20 | So is it built wrong, or built for cold? | BUILT **WRONG** / OR BUILT FOR COLD? |
 
 منبع علمی (از مقاله‌های ویکی‌پدیا «Octopus» و «Hemocyanin» در همین جلسه): سه قلب (یک قلب اصلی و دو قلب ششی)، قلب اصلی هنگام شنا غیرفعال می‌شود و اختاپوس بیشتر می‌خزد، هموسیانین مسی است، در سرما و اکسیژن کم بهتر از هموگلوبین اکسیژن می‌برد و خون را آبی می‌کند، فشار خون بالا برای پمپ کردن خون غلیظ و جت کردن با فشار زیاد قلب را متوقف می‌کند.
 
