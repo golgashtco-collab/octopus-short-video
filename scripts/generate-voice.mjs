@@ -112,9 +112,11 @@ for (const line of lines) {
 
   fs.writeFileSync(raw, await synthesize(line.text));
   const length = durationOf(raw);
-  const tempo = Math.min(Math.max(length / slot, 1), 1.9);
+  // Aura speaks faster than the caption slot, so ease those clips down to fill it.
+  // Never below 0.62x: two beats keep a short deliberate pause instead.
+  const tempo = Math.min(Math.max(length / slot, 0.62), 1.9);
 
-  if (tempo > 1.01) {
+  if (Math.abs(tempo - 1) > 0.01) {
     execFileSync("ffmpeg", [
       "-y",
       "-loglevel",
@@ -134,6 +136,6 @@ for (const line of lines) {
   }
   fs.rmSync(raw, { force: true });
   console.log(
-    `public/voice/${line.id}.mp3  ${length.toFixed(2)}s fits ${slot.toFixed(2)}s  (tempo x${tempo.toFixed(2)})`,
+    `public/voice/${line.id}.mp3  ${length.toFixed(2)}s fills ${slot.toFixed(2)}s  (tempo x${tempo.toFixed(2)})`,
   );
 }
