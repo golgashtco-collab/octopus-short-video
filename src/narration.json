@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.33,
+    "end": 2.35,
     "text": "This animal has as many neurons as a dog.",
     "screen": [
       "AS MANY",
@@ -12,8 +12,8 @@
   },
   {
     "id": "02",
-    "start": 2.45,
-    "end": 4.13,
+    "start": 2.47,
+    "end": 4.05,
     "text": "And it still has to watch its own arms.",
     "screen": [
       "IT HAS TO",
@@ -23,8 +23,8 @@
   },
   {
     "id": "03",
-    "start": 4.25,
-    "end": 6.89,
+    "start": 4.17,
+    "end": 6.79,
     "text": "You see, an octopus has five hundred million neurons.",
     "screen": [
       "*500 MILLION*",
@@ -33,8 +33,8 @@
   },
   {
     "id": "04",
-    "start": 7.01,
-    "end": 9.05,
+    "start": 6.91,
+    "end": 8.45,
     "text": "Two-thirds of them aren't in its head.",
     "screen": [
       "*TWO-THIRDS*",
@@ -44,8 +44,8 @@
   },
   {
     "id": "05",
-    "start": 9.17,
-    "end": 10.11,
+    "start": 8.57,
+    "end": 9.46,
     "text": "They're in its arms.",
     "screen": [
       "THEY'RE IN",
@@ -54,8 +54,8 @@
   },
   {
     "id": "06",
-    "start": 10.23,
-    "end": 12.01,
+    "start": 9.58,
+    "end": 11.76,
     "text": "Each arm tastes with its suckers.",
     "screen": [
       "EACH ARM",
@@ -65,8 +65,8 @@
   },
   {
     "id": "07",
-    "start": 12.13,
-    "end": 13.47,
+    "start": 11.88,
+    "end": 13.15,
     "text": "And it can decide on its own.",
     "screen": [
       "IT CAN",
@@ -76,8 +76,8 @@
   },
   {
     "id": "08",
-    "start": 13.59,
-    "end": 14.43,
+    "start": 13.27,
+    "end": 14.11,
     "text": "Now the strange part.",
     "screen": [
       "NOW THE",
@@ -86,8 +86,8 @@
   },
   {
     "id": "09",
-    "start": 14.55,
-    "end": 16.78,
+    "start": 14.23,
+    "end": 16.32,
     "text": "Most animals have a map of their body.",
     "screen": [
       "MOST ANIMALS",
@@ -96,8 +96,8 @@
   },
   {
     "id": "10",
-    "start": 16.9,
-    "end": 17.98,
+    "start": 16.44,
+    "end": 17.28,
     "text": "The octopus doesn't.",
     "screen": [
       "THE OCTOPUS",
@@ -106,8 +106,8 @@
   },
   {
     "id": "11",
-    "start": 18.1,
-    "end": 19.66,
+    "start": 17.4,
+    "end": 19.18,
     "text": "Its brain can't track its arms.",
     "screen": [
       "ITS BRAIN",
@@ -117,8 +117,8 @@
   },
   {
     "id": "12",
-    "start": 19.78,
-    "end": 21.75,
+    "start": 19.3,
+    "end": 20.21,
     "text": "So it has to watch them.",
     "screen": [
       "SO IT HAS TO",
@@ -127,8 +127,8 @@
   },
   {
     "id": "13",
-    "start": 21.87,
-    "end": 22.52,
+    "start": 20.33,
+    "end": 21.12,
     "text": "Cut an arm off.",
     "screen": [
       "*CUT* AN",
@@ -137,8 +137,8 @@
   },
   {
     "id": "14",
-    "start": 22.64,
-    "end": 25.38,
+    "start": 21.24,
+    "end": 23.11,
     "text": "It still moves. It still reacts to touch.",
     "screen": [
       "IT *STILL* MOVES",
@@ -147,8 +147,8 @@
   },
   {
     "id": "15",
-    "start": 26.38,
-    "end": 27.03,
+    "start": 24.11,
+    "end": 24.76,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -157,8 +157,8 @@
   },
   {
     "id": "16",
-    "start": 27.15,
-    "end": 28.59,
+    "start": 24.88,
+    "end": 26.25,
     "text": "Learning happens in the brain.",
     "screen": [
       "LEARNING",
@@ -168,8 +168,8 @@
   },
   {
     "id": "17",
-    "start": 28.71,
-    "end": 29.91,
+    "start": 26.37,
+    "end": 27.93,
     "text": "But the arms do the sensing.",
     "screen": [
       "THE ARMS DO",
@@ -178,8 +178,8 @@
   },
   {
     "id": "18",
-    "start": 30.03,
-    "end": 31.37,
+    "start": 28.05,
+    "end": 29.44,
     "text": "And the arms do the acting.",
     "screen": [
       "THE ARMS DO",
@@ -188,8 +188,8 @@
   },
   {
     "id": "19",
-    "start": 31.49,
-    "end": 32.59,
+    "start": 29.56,
+    "end": 30.78,
     "text": "They keep going without it.",
     "screen": [
       "THEY KEEP GOING",
@@ -198,8 +198,8 @@
   },
   {
     "id": "20",
-    "start": 33.39,
-    "end": 35.12,
+    "start": 31.58,
+    "end": 33.43,
     "text": "So which part is really in charge?",
     "screen": [
       "WHICH PART IS",
