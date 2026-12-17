@@ -1,6 +1,8 @@
 // Generates the narration audio with Deepgram Text-to-Speech (aura) for every
-// line in src/narration.json, joins the lines into one continuous track and
-// retimes the beats to the voice that was actually spoken.
+// line of one video, joins the lines into one continuous track and retimes the
+// beats to the voice that was actually spoken. Clips already in the manifest
+// with the same text are reused, so a run only speaks what changed.
+// Usage: node scripts/generate-voice.mjs [octopus|hearts]   (default octopus)
 // Needs DEEPGRAM_API_KEY, ffmpeg and ffprobe.
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -19,12 +21,31 @@ const models = [
   "aura-2-thalia-en",
 ].filter(Boolean);
 
+const videos = {
+  octopus: { narration: "src/narration.json", voice: "public/voice" },
+  hearts: { narration: "src/hearts/narration.json", voice: "public/voice/hearts" },
+};
+const video = process.argv[2] ?? "octopus";
+const config = videos[video];
+if (!config) {
+  console.error(
+    `Unknown video "${video}". Use one of: ${Object.keys(videos).join(", ")}`,
+  );
+  process.exit(1);
+}
+
 const root = process.cwd();
-const lines = JSON.parse(
-  fs.readFileSync(path.join(root, "src/narration.json"), "utf8"),
-);
-const outDir = path.join(root, "public/voice");
+const narrationPath = path.join(root, config.narration);
+const outDir = path.join(root, config.voice);
 fs.mkdirSync(outDir, { recursive: true });
+const lines = JSON.parse(fs.readFileSync(narrationPath, "utf8"));
+
+// What was spoken last time: a clip is reused while its text is unchanged.
+const manifestPath = path.join(outDir, "manifest.json");
+const manifest = fs.existsSync(manifestPath)
+  ? JSON.parse(fs.readFileSync(manifestPath, "utf8"))
+  : { lines: {} };
+manifest.lines ??= {};
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -120,28 +141,34 @@ const TRIM = [
   "areverse",
 ].join(",");
 
-const narrationPath = path.join(root, "src/narration.json");
 let cursor = 0;
+let changed = false;
 for (const line of lines) {
   const target = path.join(outDir, `${line.id}.mp3`);
   const raw = path.join(outDir, `${line.id}.raw.mp3`);
+  const cached = manifest.lines[line.id];
 
-  fs.writeFileSync(raw, await synthesize(line.text));
-  execFileSync("ffmpeg", [
-    "-y",
-    "-loglevel",
-    "error",
-    "-i",
-    raw,
-    "-filter:a",
-    TRIM,
-    "-codec:a",
-    "libmp3lame",
-    "-b:a",
-    "128k",
-    target,
-  ]);
-  fs.rmSync(raw, { force: true });
+  if (!cached || cached.text !== line.text || !fs.existsSync(target)) {
+    fs.writeFileSync(raw, await synthesize(line.text));
+    execFileSync("ffmpeg", [
+      "-y",
+      "-loglevel",
+      "error",
+      "-i",
+      raw,
+      "-filter:a",
+      TRIM,
+      "-codec:a",
+      "libmp3lame",
+      "-b:a",
+      "128k",
+      target,
+    ]);
+    fs.rmSync(raw, { force: true });
+    manifest.lines[line.id] = { text: line.text, model };
+    changed = true;
+    console.log(`${path.relative(root, target)}  spoken (${model})`);
+  }
   const spoken = durationOf(target);
 
   if (line.id !== lines[0].id) {
@@ -150,51 +177,53 @@ for (const line of lines) {
   line.start = Number(cursor.toFixed(2));
   line.end = Number((cursor + spoken).toFixed(2));
   cursor = line.end;
-  console.log(
-    `public/voice/${line.id}.mp3  ${line.start.toFixed(2)}s–${line.end.toFixed(2)}s  (${spoken.toFixed(2)}s)`,
-  );
 }
 
-// Join every line into the single narration track the video plays.
-const delays = lines
-  .map((line, k) => {
-    const ms = Math.round(line.start * 1000);
-    return ms > 0
-      ? `[${k}:a]adelay=delays=${ms}:all=1[a${k}]`
-      : `[${k}:a]anull[a${k}]`;
-  })
-  .join(";");
-const mix = `${lines.map((_, k) => `[a${k}]`).join("")}amix=inputs=${lines.length}:normalize=0:dropout_transition=0[out]`;
-execFileSync("ffmpeg", [
-  "-y",
-  "-loglevel",
-  "error",
-  ...lines.flatMap((line) => ["-i", path.join(outDir, `${line.id}.mp3`)]),
-  "-filter_complex",
-  `${delays};${mix}`,
-  "-map",
-  "[out]",
-  "-codec:a",
-  "libmp3lame",
-  "-b:a",
-  "192k",
-  path.join(outDir, "narration.mp3"),
-]);
+const narrationJson = `${JSON.stringify(
+  lines.map(({ id, start, end, text, screen }) => ({
+    id,
+    start,
+    end,
+    text,
+    screen,
+  })),
+  null,
+  2,
+)}\n`;
+if (fs.readFileSync(narrationPath, "utf8") !== narrationJson) {
+  fs.writeFileSync(narrationPath, narrationJson);
+  changed = true;
+}
 
-fs.writeFileSync(
-  narrationPath,
-  `${JSON.stringify(
-    lines.map(({ id, start, end, text, screen }) => ({
-      id,
-      start,
-      end,
-      text,
-      screen,
-    })),
-    null,
-    2,
-  )}\n`,
-);
-console.log(
-  `public/voice/narration.mp3  ${cursor.toFixed(2)}s  (timeline rewritten)`,
-);
+const narrationMp3 = path.join(outDir, "narration.mp3");
+if (changed || !fs.existsSync(narrationMp3)) {
+  // Join every line into the single narration track the video plays.
+  const delays = lines
+    .map((line, k) => {
+      const ms = Math.round(line.start * 1000);
+      return ms > 0
+        ? `[${k}:a]adelay=delays=${ms}:all=1[a${k}]`
+        : `[${k}:a]anull[a${k}]`;
+    })
+    .join(";");
+  const mix = `${lines.map((_, k) => `[a${k}]`).join("")}amix=inputs=${lines.length}:normalize=0:dropout_transition=0[out]`;
+  execFileSync("ffmpeg", [
+    "-y",
+    "-loglevel",
+    "error",
+    ...lines.flatMap((line) => ["-i", path.join(outDir, `${line.id}.mp3`)]),
+    "-filter_complex",
+    `${delays};${mix}`,
+    "-map",
+    "[out]",
+    "-codec:a",
+    "libmp3lame",
+    "-b:a",
+    "192k",
+    narrationMp3,
+  ]);
+  fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  console.log(`${path.relative(root, narrationMp3)}  ${cursor.toFixed(2)}s  (joined)`);
+} else {
+  console.log(`${path.relative(root, narrationMp3)}  ${cursor.toFixed(2)}s  (unchanged)`);
+}

@@ -15,9 +15,9 @@ export const MUSIC_FADE_IN = 1.2;
 export const MUSIC_FADE_OUT = 2.5;
 
 /** One continuous voice track, joined by scripts/generate-voice.mjs. */
-export const Narration: React.FC = () => (
-  <Audio src={staticFile("voice/narration.mp3")} volume={VOICE_LEVEL} />
-);
+export const Narration: React.FC<{ src?: string }> = ({
+  src = "voice/narration.mp3",
+}) => <Audio src={staticFile(src)} volume={VOICE_LEVEL} />;
 
 /** CC0 lo-fi bed under the voice, faded in at the top and out at the tail. */
 export const Music: React.FC = () => {

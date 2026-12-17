@@ -39,10 +39,13 @@ jobs:
             echo "::error::DEEPGRAM_API_KEY secret is not set. Add it in Settings → Secrets and variables → Actions → New repository secret, then re-run this workflow."
             exit 1
           fi
-          node scripts/generate-voice.mjs
+          node scripts/generate-voice.mjs octopus
+          node scripts/generate-voice.mjs hearts
 
       - name: Render
-        run: npx remotion render OctopusShort out/octopus-short.mp4
+        run: |
+          npx remotion render OctopusShort out/octopus-short.mp4
+          npx remotion render OctopusHearts out/octopus-hearts.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -51,13 +54,17 @@ jobs:
           for f in $(node -e "const n=require('./src/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
             npx remotion still OctopusShort "stills/frame-$f.png" --frame=$f --image-format=png
           done
+          for f in $(node -e "const n=require('./src/hearts/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
+            npx remotion still OctopusHearts "stills/hearts-$f.png" --frame=$f --image-format=png
+          done
 
       - name: Publish the video, narration and stills in the repository
         run: |
           mkdir -p video
           cp out/octopus-short.mp4 video/octopus-short.mp4
+          cp out/octopus-hearts.mp4 video/octopus-hearts.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video/octopus-short.mp4 public/voice src/narration.json stills
+          git add video public/voice src/narration.json src/hearts/narration.json stills
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

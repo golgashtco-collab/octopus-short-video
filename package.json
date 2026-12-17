@@ -5,7 +5,9 @@
   "scripts": {
     "start": "remotion studio",
     "voice": "node scripts/generate-voice.mjs",
-    "render": "remotion render OctopusShort out/octopus-short.mp4"
+    "voice:hearts": "node scripts/generate-voice.mjs hearts",
+    "render": "remotion render OctopusShort out/octopus-short.mp4",
+    "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
