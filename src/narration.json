@@ -2,141 +2,208 @@
   {
     "id": "01",
     "start": 0,
-    "end": 4.01,
+    "end": 3.22,
     "text": "This animal has as many neurons as a dog.",
-    "screen": ["AS MANY", "NEURONS", "AS A *DOG*"]
+    "screen": [
+      "AS MANY",
+      "NEURONS",
+      "AS A *DOG*"
+    ]
   },
   {
     "id": "02",
-    "start": 4.01,
-    "end": 8.95,
+    "start": 3.38,
+    "end": 5.8,
     "text": "And it still has to watch its own arms.",
-    "screen": ["IT HAS TO", "*WATCH* ITS", "OWN ARMS"]
+    "screen": [
+      "IT HAS TO",
+      "*WATCH* ITS",
+      "OWN ARMS"
+    ]
   },
   {
     "id": "03",
-    "start": 8.95,
-    "end": 13.39,
+    "start": 5.96,
+    "end": 8.94,
     "text": "You see, an octopus has five hundred million neurons.",
-    "screen": ["*500 MILLION*", "NEURONS"]
+    "screen": [
+      "*500 MILLION*",
+      "NEURONS"
+    ]
   },
   {
     "id": "04",
-    "start": 13.39,
-    "end": 16.55,
+    "start": 9.1,
+    "end": 11.19,
     "text": "Two-thirds of them aren't in its head.",
-    "screen": ["*TWO-THIRDS*", "AREN'T IN", "ITS HEAD"]
+    "screen": [
+      "*TWO-THIRDS*",
+      "AREN'T IN",
+      "ITS HEAD"
+    ]
   },
   {
     "id": "05",
-    "start": 16.55,
-    "end": 18.43,
+    "start": 11.35,
+    "end": 12.65,
     "text": "They're in its arms.",
-    "screen": ["THEY'RE IN", "ITS *ARMS*"]
+    "screen": [
+      "THEY'RE IN",
+      "ITS *ARMS*"
+    ]
   },
   {
     "id": "06",
-    "start": 18.43,
-    "end": 21.16,
+    "start": 12.81,
+    "end": 15.5,
     "text": "Each arm tastes with its suckers.",
-    "screen": ["EACH ARM", "*TASTES* WITH", "ITS SUCKERS"]
+    "screen": [
+      "EACH ARM",
+      "*TASTES* WITH",
+      "ITS SUCKERS"
+    ]
   },
   {
     "id": "07",
-    "start": 21.16,
-    "end": 24.32,
+    "start": 15.66,
+    "end": 17.44,
     "text": "And it can decide on its own.",
-    "screen": ["IT CAN", "*DECIDE*", "ON ITS OWN"]
+    "screen": [
+      "IT CAN",
+      "*DECIDE*",
+      "ON ITS OWN"
+    ]
   },
   {
     "id": "08",
-    "start": 24.32,
-    "end": 26.2,
+    "start": 17.6,
+    "end": 19.02,
     "text": "Now the strange part.",
-    "screen": ["NOW THE", "*STRANGE* PART"]
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
   },
   {
     "id": "09",
-    "start": 26.2,
-    "end": 29.78,
+    "start": 19.18,
+    "end": 21.84,
     "text": "Most animals have a map of their body.",
-    "screen": ["MOST ANIMALS", "HAVE A BODY *MAP*"]
+    "screen": [
+      "MOST ANIMALS",
+      "HAVE A BODY *MAP*"
+    ]
   },
   {
     "id": "10",
-    "start": 29.78,
-    "end": 31.24,
+    "start": 22,
+    "end": 23.49,
     "text": "The octopus doesn't.",
-    "screen": ["THE OCTOPUS", "*DOESN'T*"]
+    "screen": [
+      "THE OCTOPUS",
+      "*DOESN'T*"
+    ]
   },
   {
     "id": "11",
-    "start": 31.24,
-    "end": 33.97,
+    "start": 23.65,
+    "end": 25.67,
     "text": "Its brain can't track its arms.",
-    "screen": ["ITS BRAIN", "*CAN'T* TRACK", "ITS ARMS"]
+    "screen": [
+      "ITS BRAIN",
+      "*CAN'T* TRACK",
+      "ITS ARMS"
+    ]
   },
   {
     "id": "12",
-    "start": 33.97,
-    "end": 36.7,
+    "start": 25.83,
+    "end": 27.53,
     "text": "So it has to watch them.",
-    "screen": ["SO IT HAS TO", "*WATCH* THEM"]
+    "screen": [
+      "SO IT HAS TO",
+      "*WATCH* THEM"
+    ]
   },
   {
     "id": "13",
-    "start": 36.7,
-    "end": 38.58,
+    "start": 27.69,
+    "end": 29.03,
     "text": "Cut an arm off.",
-    "screen": ["*CUT* AN", "ARM OFF"]
+    "screen": [
+      "*CUT* AN",
+      "ARM OFF"
+    ]
   },
   {
     "id": "14",
-    "start": 38.58,
-    "end": 44.36,
+    "start": 29.19,
+    "end": 31.64,
     "text": "It still moves. It still reacts to touch.",
-    "screen": ["IT *STILL* MOVES", "IT *STILL* REACTS"]
+    "screen": [
+      "IT *STILL* MOVES",
+      "IT *STILL* REACTS"
+    ]
   },
   {
     "id": "15",
-    "start": 44.36,
-    "end": 45.82,
+    "start": 32.84,
+    "end": 34.18,
     "text": "Here's the twist.",
-    "screen": ["HERE'S", "THE *TWIST*"]
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
   },
   {
     "id": "16",
-    "start": 45.82,
-    "end": 48.13,
+    "start": 34.34,
+    "end": 36.28,
     "text": "Learning happens in the brain.",
-    "screen": ["LEARNING", "HAPPENS IN", "THE *BRAIN*"]
+    "screen": [
+      "LEARNING",
+      "HAPPENS IN",
+      "THE *BRAIN*"
+    ]
   },
   {
     "id": "17",
-    "start": 48.13,
-    "end": 50.86,
+    "start": 36.44,
+    "end": 38.26,
     "text": "But the arms do the sensing.",
-    "screen": ["THE ARMS DO", "THE *SENSING*"]
+    "screen": [
+      "THE ARMS DO",
+      "THE *SENSING*"
+    ]
   },
   {
     "id": "18",
-    "start": 50.86,
-    "end": 53.59,
+    "start": 38.42,
+    "end": 40.24,
     "text": "And the arms do the acting.",
-    "screen": ["THE ARMS DO", "THE *ACTING*"]
+    "screen": [
+      "THE ARMS DO",
+      "THE *ACTING*"
+    ]
   },
   {
     "id": "19",
-    "start": 53.59,
-    "end": 55.9,
+    "start": 40.4,
+    "end": 42.06,
     "text": "They keep going without it.",
-    "screen": ["THEY KEEP GOING", "*WITHOUT* IT"]
+    "screen": [
+      "THEY KEEP GOING",
+      "*WITHOUT* IT"
+    ]
   },
   {
     "id": "20",
-    "start": 55.9,
-    "end": 60,
+    "start": 42.96,
+    "end": 45.22,
     "text": "So which part is really in charge?",
-    "screen": ["WHICH PART IS", "IN *CHARGE*?"]
+    "screen": [
+      "WHICH PART IS",
+      "IN *CHARGE*?"
+    ]
   }
 ]
