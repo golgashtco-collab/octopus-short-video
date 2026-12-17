@@ -17,8 +17,8 @@ const Narration: React.FC = () => (
 );
 
 // Measured: the voice sits at 0.075 RMS and the CC0 bed at 0.30 RMS, so the bed
-// is mixed at 0.035 — about 20 dB under the voice.
-const MUSIC_LEVEL = 0.035;
+// is mixed at 0.02 — about 25 dB under the voice, a distant bed.
+const MUSIC_LEVEL = 0.02;
 
 /** CC0 lo-fi bed (uncle-sheepsky/duru-cc0-bgm), low under the voice, faded at both ends. */
 const Music: React.FC = () => {
