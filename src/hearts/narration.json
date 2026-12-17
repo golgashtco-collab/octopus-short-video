@@ -2,141 +2,203 @@
   {
     "id": "01",
     "start": 0,
-    "end": 3.3,
+    "end": 3.67,
     "text": "This animal has three hearts, and one stops when it swims.",
-    "screen": ["THREE *HEARTS*", "ONE *STOPS*"]
+    "screen": [
+      "THREE *HEARTS*",
+      "ONE *STOPS*"
+    ]
   },
   {
     "id": "02",
-    "start": 3.42,
-    "end": 5.52,
+    "start": 3.79,
+    "end": 6.74,
     "text": "You see, an octopus has blue blood.",
-    "screen": ["YOU SEE", "BLUE *BLOOD*"]
+    "screen": [
+      "YOU SEE",
+      "BLUE *BLOOD*"
+    ]
   },
   {
     "id": "03",
-    "start": 5.64,
-    "end": 8.04,
+    "start": 6.86,
+    "end": 8.95,
     "text": "Two hearts pump that blood through its gills.",
-    "screen": ["TWO HEARTS", "PUMP THROUGH", "ITS *GILLS*"]
+    "screen": [
+      "TWO HEARTS",
+      "PUMP THROUGH",
+      "ITS *GILLS*"
+    ]
   },
   {
     "id": "04",
-    "start": 8.16,
-    "end": 10.26,
+    "start": 9.07,
+    "end": 10.97,
     "text": "A third pumps it around the body.",
-    "screen": ["A *THIRD* ONE", "PUMPS THE BODY"]
+    "screen": [
+      "A *THIRD* ONE",
+      "PUMPS THE BODY"
+    ]
   },
   {
     "id": "05",
-    "start": 10.38,
-    "end": 12.78,
+    "start": 11.09,
+    "end": 13.44,
     "text": "And when it swims, the third one stops.",
-    "screen": ["WHEN IT SWIMS", "THE THIRD *STOPS*"]
+    "screen": [
+      "WHEN IT SWIMS",
+      "THE THIRD *STOPS*"
+    ]
   },
   {
     "id": "06",
-    "start": 12.9,
-    "end": 14.1,
+    "start": 13.56,
+    "end": 15.6,
     "text": "So octopuses mostly crawl.",
-    "screen": ["OCTOPUSES", "*MOSTLY* CRAWL"]
+    "screen": [
+      "OCTOPUSES",
+      "*MOSTLY* CRAWL"
+    ]
   },
   {
     "id": "07",
-    "start": 14.22,
-    "end": 15.42,
+    "start": 15.72,
+    "end": 16.7,
     "text": "Now the strange part.",
-    "screen": ["NOW THE", "*STRANGE* PART"]
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
   },
   {
     "id": "08",
-    "start": 15.54,
-    "end": 17.34,
+    "start": 16.82,
+    "end": 18.88,
     "text": "Its blood carries oxygen on copper.",
-    "screen": ["OXYGEN ON", "*COPPER*"]
+    "screen": [
+      "OXYGEN ON",
+      "*COPPER*"
+    ]
   },
   {
     "id": "09",
-    "start": 17.46,
-    "end": 18.66,
+    "start": 19,
+    "end": 20.2,
     "text": "Not iron, like ours.",
-    "screen": ["NOT *IRON*", "LIKE OURS"]
+    "screen": [
+      "NOT *IRON*",
+      "LIKE OURS"
+    ]
   },
   {
     "id": "10",
-    "start": 18.78,
-    "end": 20.58,
+    "start": 20.32,
+    "end": 22.07,
     "text": "Copper blood is thick and heavy.",
-    "screen": ["COPPER BLOOD", "IS *THICK*"]
+    "screen": [
+      "COPPER BLOOD",
+      "IS *THICK*"
+    ]
   },
   {
     "id": "11",
-    "start": 20.7,
-    "end": 22.5,
+    "start": 22.19,
+    "end": 23.56,
     "text": "It takes great pressure to pump.",
-    "screen": ["GREAT *PRESSURE*", "TO PUMP"]
+    "screen": [
+      "GREAT *PRESSURE*",
+      "TO PUMP"
+    ]
   },
   {
     "id": "12",
-    "start": 22.62,
-    "end": 24.72,
+    "start": 23.68,
+    "end": 26.01,
     "text": "But in cold water, with little oxygen,",
-    "screen": ["COLD WATER", "*LITTLE* OXYGEN"]
+    "screen": [
+      "COLD WATER",
+      "*LITTLE* OXYGEN"
+    ]
   },
   {
     "id": "13",
-    "start": 24.84,
-    "end": 26.64,
+    "start": 26.13,
+    "end": 28.82,
     "text": "copper carries oxygen better than iron.",
-    "screen": ["*BETTER* THAN", "IRON"]
+    "screen": [
+      "*BETTER* THAN",
+      "IRON"
+    ]
   },
   {
     "id": "14",
-    "start": 26.76,
-    "end": 27.66,
+    "start": 28.94,
+    "end": 29.66,
     "text": "Here's the twist.",
-    "screen": ["HERE'S", "THE *TWIST*"]
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
   },
   {
     "id": "15",
-    "start": 28.66,
-    "end": 30.16,
+    "start": 30.66,
+    "end": 32.84,
     "text": "The octopus isn't badly built.",
-    "screen": ["NOT *BADLY*", "BUILT"]
+    "screen": [
+      "NOT *BADLY*",
+      "BUILT"
+    ]
   },
   {
     "id": "16",
-    "start": 30.28,
-    "end": 32.08,
+    "start": 32.96,
+    "end": 35.38,
     "text": "It lives in cold, deep oceans,",
-    "screen": ["COLD, *DEEP*", "OCEANS"]
+    "screen": [
+      "COLD, *DEEP*",
+      "OCEANS"
+    ]
   },
   {
     "id": "17",
-    "start": 32.2,
-    "end": 34.3,
+    "start": 35.5,
+    "end": 37.25,
     "text": "so blue blood is an upgrade there.",
-    "screen": ["BLUE BLOOD", "IS AN *UPGRADE*"]
+    "screen": [
+      "BLUE BLOOD",
+      "IS AN *UPGRADE*"
+    ]
   },
   {
     "id": "18",
-    "start": 34.42,
-    "end": 35.92,
+    "start": 37.37,
+    "end": 38.5,
     "text": "And the heart that stops?",
-    "screen": ["THE HEART", "THAT *STOPS*"]
+    "screen": [
+      "THE HEART",
+      "THAT *STOPS*"
+    ]
   },
   {
     "id": "19",
-    "start": 36.04,
-    "end": 37.54,
+    "start": 38.62,
+    "end": 39.72,
     "text": "That's the price of jetting.",
-    "screen": ["THE *PRICE*", "OF JETTING"]
+    "screen": [
+      "THE *PRICE*",
+      "OF JETTING"
+    ]
   },
   {
     "id": "20",
-    "start": 38.34,
-    "end": 41.04,
+    "start": 40.52,
+    "end": 43.16,
     "text": "So is it built wrong, or built for cold?",
-    "screen": ["BUILT *WRONG*", "OR BUILT", "FOR *COLD*?"]
+    "screen": [
+      "BUILT *WRONG*",
+      "OR BUILT",
+      "FOR *COLD*?"
+    ]
   }
 ]
