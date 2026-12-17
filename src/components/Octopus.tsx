@@ -85,7 +85,7 @@ const armPoints = (
       const left = sampled(DETACHED_ARM - 1, k, t, held, boilAmount);
       const right = sampled(DETACHED_ARM + 1, k, t, held, boilAmount);
       const mid = (left.x + right.x) / 2;
-      const tx = mid + 18 * cut + Math.sin(t * 3.1 + p.s * 4) * 5 * cut;
+      const tx = mid + Math.sin(t * 3.1 + p.s * 4) * 4 * cut;
       const ty =
         p.y +
         132 * cut +
