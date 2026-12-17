@@ -11,9 +11,14 @@ import { activeLine, C, easeIn, easeOut, parseRow, prog, rand } from "./lib";
 import { NARRATION } from "./timeline";
 
 /** One continuous voice track, joined by scripts/generate-voice.mjs. */
+const VOICE_LEVEL = 1.4;
 const Narration: React.FC = () => (
-  <Audio src={staticFile("voice/narration.mp3")} />
+  <Audio src={staticFile("voice/narration.mp3")} volume={VOICE_LEVEL} />
 );
+
+// Measured: the voice sits at 0.075 RMS and the CC0 bed at 0.30 RMS, so the bed
+// is mixed at 0.035 — about 20 dB under the voice.
+const MUSIC_LEVEL = 0.035;
 
 /** CC0 lo-fi bed (uncle-sheepsky/duru-cc0-bgm), low under the voice, faded at both ends. */
 const Music: React.FC = () => {
@@ -24,7 +29,7 @@ const Music: React.FC = () => {
     const t = f / fps;
     const fadeIn = Math.min(1, t / 1.2);
     const fadeOut = Math.min(1, Math.max(0, (total - t) / 2.5));
-    return 0.12 * fadeIn * fadeOut;
+    return MUSIC_LEVEL * fadeIn * fadeOut;
   };
   return (
     <Audio
