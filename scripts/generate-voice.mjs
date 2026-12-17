@@ -108,8 +108,17 @@ const durationOf = (file) =>
 
 // The voice is one continuous read: a short breath between sentences, a longer
 // one where the story turns.
-const GAP = 0.16;
-const PAUSE_BEFORE = { "15": 1.2, "20": 0.9 };
+const GAP = 0.12;
+const PAUSE_BEFORE = { "15": 1.0, "20": 0.8 };
+
+// Deepgram pads every clip with silence at both ends; strip it so the lines join
+// into one read instead of a row of islands.
+const TRIM = [
+  "silenceremove=start_periods=1:start_duration=0:start_threshold=-40dB:detection=peak:start_silence=0.02",
+  "areverse",
+  "silenceremove=start_periods=1:start_duration=0:start_threshold=-40dB:detection=peak:start_silence=0.05",
+  "areverse",
+].join(",");
 
 const narrationPath = path.join(root, "src/narration.json");
 let cursor = 0;
@@ -118,7 +127,21 @@ for (const line of lines) {
   const raw = path.join(outDir, `${line.id}.raw.mp3`);
 
   fs.writeFileSync(raw, await synthesize(line.text));
-  fs.renameSync(raw, target);
+  execFileSync("ffmpeg", [
+    "-y",
+    "-loglevel",
+    "error",
+    "-i",
+    raw,
+    "-filter:a",
+    TRIM,
+    "-codec:a",
+    "libmp3lame",
+    "-b:a",
+    "128k",
+    target,
+  ]);
+  fs.rmSync(raw, { force: true });
   const spoken = durationOf(target);
 
   if (line.id !== lines[0].id) {
