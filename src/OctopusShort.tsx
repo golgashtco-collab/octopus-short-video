@@ -1,44 +1,9 @@
 import React from "react";
-import {
-  AbsoluteFill,
-  Audio,
-  staticFile,
-  useCurrentFrame,
-  useVideoConfig,
-} from "remotion";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { Octopus } from "./components/Octopus";
 import { activeLine, C, easeIn, easeOut, parseRow, prog, rand } from "./lib";
+import { Music, Narration } from "./sound";
 import { NARRATION } from "./timeline";
-
-/** One continuous voice track, joined by scripts/generate-voice.mjs. */
-const VOICE_LEVEL = 1.4;
-const Narration: React.FC = () => (
-  <Audio src={staticFile("voice/narration.mp3")} volume={VOICE_LEVEL} />
-);
-
-// Measured: the voice sits at 0.075 RMS and the CC0 bed at 0.30 RMS, so the bed
-// is mixed at 0.02 — about 25 dB under the voice, a distant bed.
-const MUSIC_LEVEL = 0.02;
-
-/** CC0 lo-fi bed (uncle-sheepsky/duru-cc0-bgm), low under the voice, faded at both ends. */
-const Music: React.FC = () => {
-  const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-  const total = durationInFrames / fps;
-  const volume = (f: number) => {
-    const t = f / fps;
-    const fadeIn = Math.min(1, t / 1.2);
-    const fadeOut = Math.min(1, Math.max(0, (total - t) / 2.5));
-    return MUSIC_LEVEL * fadeIn * fadeOut;
-  };
-  return (
-    <Audio
-      src={staticFile("music/duru-roomscene-lofi.mp3")}
-      volume={volume}
-      loop
-    />
-  );
-};
 
 /** Paper grain as one small tile, shifted on twos so it never sits still. */
 const GRAIN = `url("data:image/svg+xml,${encodeURIComponent(
