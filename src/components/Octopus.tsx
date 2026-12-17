@@ -160,8 +160,11 @@ export const Octopus: React.FC = () => {
   const mapOut = prog(t, beat("10").start, beat("10").start + 1.1);
   const mapOpacity = mapIn * (1 - mapOut);
 
+  // The piece twitches on "moves" and again on "reacts", wherever beat 14 lands.
+  const reactLine = beat("14");
   const react =
-    Math.exp(-((t - 39.6) ** 2) / 0.05) + Math.exp(-((t - 41.05) ** 2) / 0.05);
+    Math.exp(-((t - (reactLine.start + 0.95)) ** 2) / 0.05) +
+    Math.exp(-((t - (reactLine.end - 0.62)) ** 2) / 0.05);
 
   const lookX = looking * Math.sin(t * 1.9) * 4;
   const lookY = looking * (15 + Math.sin(t * 2.1) * 2);

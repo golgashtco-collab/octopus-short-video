@@ -46,8 +46,9 @@ jobs:
 
       - name: Render review stills at the beats
         run: |
+          rm -f stills/*.png
           mkdir -p stills
-          for f in 24 130 300 420 600 870 1110 1160 1350 1560 1780; do
+          for f in $(node -e "const n=require('./src/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
             npx remotion still OctopusShort "stills/frame-$f.png" --frame=$f --image-format=png
           done
 
@@ -57,6 +58,6 @@ jobs:
           cp out/octopus-short.mp4 video/octopus-short.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video/octopus-short.mp4 public/voice stills
+          git add video/octopus-short.mp4 public/voice src/narration.json stills
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

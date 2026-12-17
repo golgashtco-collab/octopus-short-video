@@ -1,5 +1,6 @@
 // Generates the narration audio with Deepgram Text-to-Speech (aura) for every
-// line in src/narration.json and fits each clip into its caption slot.
+// line in src/narration.json, joins the lines into one continuous track and
+// retimes the beats to the voice that was actually spoken.
 // Needs DEEPGRAM_API_KEY, ffmpeg and ffprobe.
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -105,36 +106,72 @@ const durationOf = (file) =>
     ).trim(),
   );
 
+// The voice is one continuous read: a short breath between sentences, a longer
+// one where the story turns.
+const GAP = 0.16;
+const PAUSE_BEFORE = { "15": 1.2, "20": 0.9 };
+
+const narrationPath = path.join(root, "src/narration.json");
+let cursor = 0;
 for (const line of lines) {
   const target = path.join(outDir, `${line.id}.mp3`);
   const raw = path.join(outDir, `${line.id}.raw.mp3`);
-  const slot = Math.max(0.5, line.end - line.start - 0.12);
 
   fs.writeFileSync(raw, await synthesize(line.text));
-  const length = durationOf(raw);
-  // Keep the natural voice; only speed a clip up if it runs past its slot.
-  const tempo = Math.min(Math.max(length / slot, 1), 1.9);
+  fs.renameSync(raw, target);
+  const spoken = durationOf(target);
 
-  if (tempo > 1.01) {
-    execFileSync("ffmpeg", [
-      "-y",
-      "-loglevel",
-      "error",
-      "-i",
-      raw,
-      "-filter:a",
-      `atempo=${tempo.toFixed(3)}`,
-      "-codec:a",
-      "libmp3lame",
-      "-b:a",
-      "128k",
-      target,
-    ]);
-  } else {
-    fs.copyFileSync(raw, target);
+  if (line.id !== lines[0].id) {
+    cursor += PAUSE_BEFORE[line.id] ?? GAP;
   }
-  fs.rmSync(raw, { force: true });
+  line.start = Number(cursor.toFixed(2));
+  line.end = Number((cursor + spoken).toFixed(2));
+  cursor = line.end;
   console.log(
-    `public/voice/${line.id}.mp3  ${length.toFixed(2)}s fits ${slot.toFixed(2)}s  (tempo x${tempo.toFixed(2)})`,
+    `public/voice/${line.id}.mp3  ${line.start.toFixed(2)}s–${line.end.toFixed(2)}s  (${spoken.toFixed(2)}s)`,
   );
 }
+
+// Join every line into the single narration track the video plays.
+const delays = lines
+  .map((line, k) => {
+    const ms = Math.round(line.start * 1000);
+    return ms > 0
+      ? `[${k}:a]adelay=delays=${ms}:all=1[a${k}]`
+      : `[${k}:a]anull[a${k}]`;
+  })
+  .join(";");
+const mix = `${lines.map((_, k) => `[a${k}]`).join("")}amix=inputs=${lines.length}:normalize=0:dropout_transition=0[out]`;
+execFileSync("ffmpeg", [
+  "-y",
+  "-loglevel",
+  "error",
+  ...lines.flatMap((line) => ["-i", path.join(outDir, `${line.id}.mp3`)]),
+  "-filter_complex",
+  `${delays};${mix}`,
+  "-map",
+  "[out]",
+  "-codec:a",
+  "libmp3lame",
+  "-b:a",
+  "192k",
+  path.join(outDir, "narration.mp3"),
+]);
+
+fs.writeFileSync(
+  narrationPath,
+  `${JSON.stringify(
+    lines.map(({ id, start, end, text, screen }) => ({
+      id,
+      start,
+      end,
+      text,
+      screen,
+    })),
+    null,
+    2,
+  )}\n`,
+);
+console.log(
+  `public/voice/narration.mp3  ${cursor.toFixed(2)}s  (timeline rewritten)`,
+);
