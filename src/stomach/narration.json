@@ -2,141 +2,201 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.4,
+    "end": 2.66,
     "text": "This organ tries to dissolve itself every day.",
-    "screen": ["DISSOLVE", "*ITSELF*"]
+    "screen": [
+      "DISSOLVE",
+      "*ITSELF*"
+    ]
   },
   {
     "id": "02",
-    "start": 2.52,
-    "end": 4.92,
+    "start": 2.78,
+    "end": 4.89,
     "text": "You see, your stomach is a bag of acid.",
-    "screen": ["YOU SEE", "A BAG OF *ACID*"]
+    "screen": [
+      "YOU SEE",
+      "A BAG OF *ACID*"
+    ]
   },
   {
     "id": "03",
-    "start": 5.04,
-    "end": 6.84,
+    "start": 5.01,
+    "end": 6.45,
     "text": "Strong enough to break down meat.",
-    "screen": ["STRONG ENOUGH", "TO BREAK DOWN *MEAT*"]
+    "screen": [
+      "STRONG ENOUGH",
+      "TO BREAK DOWN *MEAT*"
+    ]
   },
   {
     "id": "04",
-    "start": 6.96,
-    "end": 9.06,
+    "start": 6.57,
+    "end": 8.18,
     "text": "And the stomach is made of meat.",
-    "screen": ["MADE OF *MEAT*", "TOO"]
+    "screen": [
+      "MADE OF *MEAT*",
+      "TOO"
+    ]
   },
   {
     "id": "05",
-    "start": 9.18,
-    "end": 10.68,
+    "start": 8.3,
+    "end": 9.81,
     "text": "So why doesn't it digest itself?",
-    "screen": ["SO WHY NOT", "*DIGEST* ITSELF?"]
+    "screen": [
+      "SO WHY NOT",
+      "*DIGEST* ITSELF?"
+    ]
   },
   {
     "id": "06",
-    "start": 10.8,
-    "end": 12,
+    "start": 9.93,
+    "end": 10.87,
     "text": "Now the strange part.",
-    "screen": ["NOW THE", "*STRANGE* PART"]
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
   },
   {
     "id": "07",
-    "start": 12.12,
-    "end": 13.62,
+    "start": 10.99,
+    "end": 12.91,
     "text": "It constantly rebuilds its lining.",
-    "screen": ["REBUILDS ITS", "*LINING*"]
+    "screen": [
+      "REBUILDS ITS",
+      "*LINING*"
+    ]
   },
   {
     "id": "08",
-    "start": 13.74,
-    "end": 15.84,
+    "start": 13.03,
+    "end": 14.42,
     "text": "And a layer of mucus covers it.",
-    "screen": ["A LAYER OF", "*MUCUS* COVERS IT"]
+    "screen": [
+      "A LAYER OF",
+      "*MUCUS* COVERS IT"
+    ]
   },
   {
     "id": "09",
-    "start": 15.96,
-    "end": 17.46,
+    "start": 14.54,
+    "end": 16.7,
     "text": "That mucus holds baking soda.",
-    "screen": ["MUCUS HOLDS", "*BAKING SODA*"]
+    "screen": [
+      "MUCUS HOLDS",
+      "*BAKING SODA*"
+    ]
   },
   {
     "id": "10",
-    "start": 17.58,
-    "end": 19.38,
+    "start": 16.82,
+    "end": 19.58,
     "text": "Acid meets it, and is neutralised.",
-    "screen": ["ACID MEETS IT", "AND IS *NEUTRALISED*"]
+    "screen": [
+      "ACID MEETS IT",
+      "AND IS *NEUTRALISED*"
+    ]
   },
   {
     "id": "11",
-    "start": 19.5,
-    "end": 21.3,
+    "start": 19.7,
+    "end": 22.12,
     "text": "Two shields, renewed all the time.",
-    "screen": ["TWO *SHIELDS*", "ALWAYS RENEWED"]
+    "screen": [
+      "TWO *SHIELDS*",
+      "ALWAYS RENEWED"
+    ]
   },
   {
     "id": "12",
-    "start": 22.3,
-    "end": 23.2,
+    "start": 23.12,
+    "end": 23.86,
     "text": "Here's the twist.",
-    "screen": ["HERE'S", "THE *TWIST*"]
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
   },
   {
     "id": "13",
-    "start": 23.32,
-    "end": 25.42,
+    "start": 23.98,
+    "end": 26.36,
     "text": "When those shields fail, it burns.",
-    "screen": ["WHEN SHIELDS FAIL", "IT *BURNS*"]
+    "screen": [
+      "WHEN SHIELDS FAIL",
+      "IT *BURNS*"
+    ]
   },
   {
     "id": "14",
-    "start": 25.54,
-    "end": 27.34,
+    "start": 26.48,
+    "end": 28.71,
     "text": "We blamed stress and spicy food.",
-    "screen": ["STRESS AND", "*SPICY* FOOD"]
+    "screen": [
+      "STRESS AND",
+      "*SPICY* FOOD"
+    ]
   },
   {
     "id": "15",
-    "start": 27.46,
-    "end": 28.96,
+    "start": 28.83,
+    "end": 30.05,
     "text": "But neither is the cause.",
-    "screen": ["NEITHER IS", "THE *CAUSE*"]
+    "screen": [
+      "NEITHER IS",
+      "THE *CAUSE*"
+    ]
   },
   {
     "id": "16",
-    "start": 29.08,
-    "end": 30.88,
+    "start": 30.17,
+    "end": 32.16,
     "text": "A bacterium hides in the mucus.",
-    "screen": ["A *BACTERIUM*", "HIDES IN IT"]
+    "screen": [
+      "A *BACTERIUM*",
+      "HIDES IN IT"
+    ]
   },
   {
     "id": "17",
-    "start": 31,
-    "end": 32.8,
+    "start": 32.28,
+    "end": 33.77,
     "text": "It makes the acid burn through.",
-    "screen": ["MAKES THE ACID", "*BURN* THROUGH"]
+    "screen": [
+      "MAKES THE ACID",
+      "*BURN* THROUGH"
+    ]
   },
   {
     "id": "18",
-    "start": 32.92,
-    "end": 35.02,
+    "start": 33.89,
+    "end": 35.98,
     "text": "Kill the bacterium, and the ulcer heals.",
-    "screen": ["KILL THE BUG", "THE ULCER *HEALS*"]
+    "screen": [
+      "KILL THE BUG",
+      "THE ULCER *HEALS*"
+    ]
   },
   {
     "id": "19",
-    "start": 35.14,
-    "end": 36.34,
+    "start": 36.1,
+    "end": 37.47,
     "text": "Two weeks of antibiotics.",
-    "screen": ["TWO WEEKS OF", "*ANTIBIOTICS*"]
+    "screen": [
+      "TWO WEEKS OF",
+      "*ANTIBIOTICS*"
+    ]
   },
   {
     "id": "20",
-    "start": 37.14,
-    "end": 40.14,
+    "start": 38.27,
+    "end": 42.47,
     "text": "So who's the intruder — the acid, or the bug?",
-    "screen": ["THE ACID,", "OR THE *BUG*?"]
+    "screen": [
+      "THE ACID,",
+      "OR THE *BUG*?"
+    ]
   }
 ]
