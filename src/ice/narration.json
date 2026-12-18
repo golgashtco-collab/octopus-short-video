@@ -1,0 +1,142 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.1,
+    "text": "This solid floats on its own liquid.",
+    "screen": ["FLOATS ON ITS", "OWN *LIQUID*"]
+  },
+  {
+    "id": "02",
+    "start": 2.22,
+    "end": 3.72,
+    "text": "And almost nothing else does.",
+    "screen": ["ALMOST NOTHING", "ELSE *DOES*"]
+  },
+  {
+    "id": "03",
+    "start": 3.84,
+    "end": 5.94,
+    "text": "You see, water freezes into rings.",
+    "screen": ["YOU SEE", "WATER FREEZES", "INTO *RINGS*"]
+  },
+  {
+    "id": "04",
+    "start": 6.06,
+    "end": 7.86,
+    "text": "Open hexagons with empty space inside.",
+    "screen": ["OPEN *HEXAGONS*", "WITH EMPTY SPACE"]
+  },
+  {
+    "id": "05",
+    "start": 7.98,
+    "end": 10.08,
+    "text": "So ice expands by about nine percent.",
+    "screen": ["ICE EXPANDS BY", "ABOUT *NINE* PERCENT"]
+  },
+  {
+    "id": "06",
+    "start": 10.2,
+    "end": 12.6,
+    "text": "And becomes lighter than the water around it.",
+    "screen": ["*LIGHTER* THAN", "THE WATER AROUND"]
+  },
+  {
+    "id": "07",
+    "start": 12.72,
+    "end": 13.92,
+    "text": "Now the strange part.",
+    "screen": ["NOW THE", "*STRANGE* PART"]
+  },
+  {
+    "id": "08",
+    "start": 14.04,
+    "end": 15.84,
+    "text": "Water is heaviest at four degrees.",
+    "screen": ["HEAVIEST AT", "*FOUR* DEGREES"]
+  },
+  {
+    "id": "09",
+    "start": 15.96,
+    "end": 17.76,
+    "text": "Not at freezing, but above it.",
+    "screen": ["NOT AT *FREEZING*", "BUT ABOVE IT"]
+  },
+  {
+    "id": "10",
+    "start": 17.88,
+    "end": 19.68,
+    "text": "By freezing, it has already risen.",
+    "screen": ["BY FREEZING,", "IT HAS ALREADY", "*RISEN*"]
+  },
+  {
+    "id": "11",
+    "start": 19.8,
+    "end": 21.6,
+    "text": "So cold water stays on top.",
+    "screen": ["COLD WATER", "STAYS ON *TOP*"]
+  },
+  {
+    "id": "12",
+    "start": 22.6,
+    "end": 23.5,
+    "text": "Here's the twist.",
+    "screen": ["HERE'S", "THE *TWIST*"]
+  },
+  {
+    "id": "13",
+    "start": 23.62,
+    "end": 25.72,
+    "text": "If ice sank, like almost every other solid,",
+    "screen": ["IF ICE *SANK*,", "LIKE EVERY SOLID"]
+  },
+  {
+    "id": "14",
+    "start": 25.84,
+    "end": 27.94,
+    "text": "lakes would freeze from the bottom up.",
+    "screen": ["LAKES WOULD FREEZE", "FROM THE *BOTTOM* UP"]
+  },
+  {
+    "id": "15",
+    "start": 28.06,
+    "end": 30.16,
+    "text": "The whole lake would turn to ice.",
+    "screen": ["THE WHOLE LAKE", "TURNS TO *ICE*"]
+  },
+  {
+    "id": "16",
+    "start": 30.28,
+    "end": 31.48,
+    "text": "Because top ice insulates,",
+    "screen": ["BECAUSE TOP ICE", "*INSULATES*"]
+  },
+  {
+    "id": "17",
+    "start": 31.6,
+    "end": 33.7,
+    "text": "keeps the wind off and traps heat,",
+    "screen": ["KEEPS THE WIND OFF,", "TRAPS *HEAT* IN"]
+  },
+  {
+    "id": "18",
+    "start": 33.82,
+    "end": 35.92,
+    "text": "while thin ice still lets sunlight through.",
+    "screen": ["THIN ICE LETS", "*SUNLIGHT* THROUGH"]
+  },
+  {
+    "id": "19",
+    "start": 36.04,
+    "end": 37.54,
+    "text": "Fish live under that lid.",
+    "screen": ["FISH LIVE", "*UNDER* THAT LID"]
+  },
+  {
+    "id": "20",
+    "start": 38.34,
+    "end": 41.64,
+    "text": "So is ice a mistake, or the roof of the lake?",
+    "screen": ["SO IS ICE A", "*MISTAKE* — OR THE", "ROOF OF THE LAKE?"]
+  }
+]

@@ -37,6 +37,11 @@ const videos = {
     voice: "public/voice/stomach",
     pauseBefore: { "12": 1.0, "20": 0.8 },
   },
+  ice: {
+    narration: "src/ice/narration.json",
+    voice: "public/voice/ice",
+    pauseBefore: { "12": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

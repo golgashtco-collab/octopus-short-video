@@ -2,6 +2,8 @@ import React from "react";
 import { Composition } from "remotion";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
+import { IceShort } from "./ice/IceShort";
+import { ICE_FRAMES } from "./ice/timeline";
 import { OctopusShort } from "./OctopusShort";
 import { StomachShort } from "./stomach/StomachShort";
 import { STOMACH_FRAMES } from "./stomach/timeline";
@@ -30,6 +32,14 @@ export const RemotionRoot: React.FC = () => {
         id="StomachShort"
         component={StomachShort}
         durationInFrames={STOMACH_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="IceShort"
+        component={IceShort}
+        durationInFrames={ICE_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

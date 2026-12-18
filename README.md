@@ -10,6 +10,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱ | بازوهای اختاپوس / octopus arms | [`video/octopus-short.mp4`](video/octopus-short.mp4) | `OctopusShort` | `stills/frame-*.png` |
 | ۲ | سه قلب و خون آبی / three hearts, blue blood | [`video/octopus-hearts.mp4`](video/octopus-hearts.mp4) | `OctopusHearts` | `stills/hearts-*.png` |
 | ۳ | معده‌ای که خودش را هضم نمی‌کند / the stomach that keeps from digesting itself | [`video/stomach-short.mp4`](video/stomach-short.mp4) | `StomachShort` | `stills/stomach-*.png` |
+| ۴ | چرا یخ روی آب شنا می‌کند / why ice floats | [`video/ice-short.mp4`](video/ice-short.mp4) | `IceShort` | `stills/ice-*.png` |
 
 ## قسمت ۱: بازوهای اختاپوس / Episode 1: octopus arms
 
@@ -101,6 +102,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 منبع علمی (ویکی‌پدیا «Stomach»، «Gastric mucosa» و «Peptic ulcer disease» در همین جلسه): شیره‌ی معده حدود pH ۲ دارد و پروتئین (گوشت) را می‌شکند؛ مخاط معده با لایه‌ی موکوس و بی‌کربنات از دیواره محافظت می‌کند و مدام ترمیم می‌شود؛ زخم‌ها بیشتر با هلیکوباکتر پیلوری (و NSAIDها) ساخته می‌شوند؛ استرس مزمن و غذای تند سال‌ها عامل اصلی تصور می‌شدند ولی دیگر علت اصلی نیستند («Warren و Marshall، ۱۹۸۲ … not by stress or spicy food, as had been assumed before»)؛ درمان ریشه‌کنی با آنتی‌بیوتیک ۷ تا ۱۴ روز است.
 
 در تصویر قسمت ۳: همان کاغذ و مرکب، یک معده‌ی فیروزه‌ای با مری و دوازدهه، دو حلقه‌ی شفاف (موکوس و دانه‌های بی‌کربنات که در ۰۹ می‌آید) با نقطه‌چین چرخان (لایه‌ی در حال بازسازی)، پنج قطره‌ی اسید نارنجی داخل آن که در ۱۰ دو تایشان خنثی و کرم می‌شوند؛ در ۱۳ یک لکه‌ی سوختگی نارنجی روی دیواره؛ در ۱۶ سه باکتری پیچ‌پیچ مرکبی که در ۱۸ با قرص‌های سفیداپر از بین می‌روند و سوختگی محو می‌شود.
+
+## قسمت ۴: چرا یخ روی آب شنا می‌کند / Episode 4: why ice floats
+
+ساختار همان: قلاب، «You see…»، تنش، «Here's the twist»، پایان با سؤال. ۱۲۶ کلمه. منبع: ویکی‌پدیا «Ice» (شکل جامد آب حدود ۸.۳٪ کم‌چگال‌تر است، یعنی ۹٪ افزایش حجم؛ یخ شنا می‌کند و از یخ‌زدن از پایین جلوگیری می‌کند؛ آب در ۴ درجه بیشترین چگالی را دارد؛ یخ روشن از عبور نور و فتوسنتز پشتیبانی می‌کند).
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This solid floats on its own liquid. | FLOATS ON ITS / OWN **LIQUID** |
+| 02 | And almost nothing else does. | ALMOST NOTHING / ELSE **DOES** |
+| 03 | You see, water freezes into rings. | YOU SEE / WATER FREEZES / INTO **RINGS** |
+| 04 | Open hexagons with empty space inside. | OPEN **HEXAGONS** / WITH EMPTY SPACE |
+| 05 | So ice expands by about nine percent. | ICE EXPANDS BY / ABOUT **NINE** PERCENT |
+| 06 | And becomes lighter than the water around it. | **LIGHTER** THAN / THE WATER AROUND |
+| 07 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | Water is heaviest at four degrees. | HEAVIEST AT / **FOUR** DEGREES |
+| 09 | Not at freezing, but above it. | NOT AT **FREEZING** / BUT ABOVE IT |
+| 10 | By freezing, it has already risen. | BY FREEZING, / IT HAS ALREADY / **RISEN** |
+| 11 | So cold water stays on top. | COLD WATER / STAYS ON **TOP** |
+| 12 | Here's the twist. | HERE'S / THE **TWIST** |
+| 13 | If ice sank, like almost every other solid, | IF ICE **SANK**, / LIKE EVERY SOLID |
+| 14 | lakes would freeze from the bottom up. | LAKES WOULD FREEZE / FROM THE **BOTTOM** UP |
+| 15 | The whole lake would turn to ice. | THE WHOLE LAKE / TURNS TO **ICE** |
+| 16 | Because top ice insulates, | BECAUSE TOP ICE / **INSULATES** |
+| 17 | keeps the wind off and traps heat, | KEEPS THE WIND OFF, / TRAPS **HEAT** IN |
+| 18 | while thin ice still lets sunlight through. | THIN ICE LETS / **SUNLIGHT** THROUGH |
+| 19 | Fish live under that lid. | FISH LIVE / **UNDER** THAT LID |
+| 20 | So is ice a mistake, or the roof of the lake? | SO IS ICE A / **MISTAKE** — OR THE / ROOF OF THE LAKE? |
+
+در تصویر قسمت ۴: یک لیوان آب با خط سطح؛ مکعب یخ کرم با حدود ۱۰٪ بالای خط آب و بقیه زیر آن، شش‌ضلعی‌های خط‌خطی داخل یخ؛ در ۰۵–۰۶ مکعب ۹٪ بزرگ می‌شود و دو فلش به بیرون؛ نقطه‌ی نارنجی (آب ۴ درجه، چگال‌تر) در ۰۸–۰۹ ته می‌نشیند و نقطه‌ی کرم (آب سردتر) در ۱۰–۱۱ بالا می‌آید؛ در ۱۳ یک مکعب مرکبی (هر جسم دیگر) ته می‌نشیند و یخ محو می‌شود؛ در ۱۴–۱۵ یخ کرم از پایین تا بالا کل لیوان را پر می‌کند؛ در ۱۶ صفحه‌ی یخ روی سطح می‌آید، در ۱۷ خط‌های باد و نقطه‌های گرم زیر آن، در ۱۸ پرتوهای نارنجی نور از خورشید از یخ می‌گذرند و در ۱۹ ماهی‌ها زیر یخ شنا می‌کنند.
 
 ## طراحی حرکت / Motion design
 
