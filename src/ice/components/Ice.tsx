@@ -120,7 +120,10 @@ export const Ice: React.FC = () => {
           height={70}
           rx={12}
           fill={C.ink}
-          opacity={sink}
+          opacity={
+            sink *
+            (1 - prog(t, beat("16").start, beat("16").start + 0.5))
+          }
         />
       ) : null}
       {fill > 0.01 ? (
