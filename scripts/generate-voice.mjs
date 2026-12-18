@@ -22,8 +22,21 @@ const models = [
 ].filter(Boolean);
 
 const videos = {
-  octopus: { narration: "src/narration.json", voice: "public/voice" },
-  hearts: { narration: "src/hearts/narration.json", voice: "public/voice/hearts" },
+  octopus: {
+    narration: "src/narration.json",
+    voice: "public/voice",
+    pauseBefore: { "15": 1.0, "20": 0.8 },
+  },
+  hearts: {
+    narration: "src/hearts/narration.json",
+    voice: "public/voice/hearts",
+    pauseBefore: { "15": 1.0, "20": 0.8 },
+  },
+  stomach: {
+    narration: "src/stomach/narration.json",
+    voice: "public/voice/stomach",
+    pauseBefore: { "12": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];
@@ -130,7 +143,7 @@ const durationOf = (file) =>
 // The voice is one continuous read: a short breath between sentences, a longer
 // one where the story turns.
 const GAP = 0.12;
-const PAUSE_BEFORE = { "15": 1.0, "20": 0.8 };
+const PAUSE_BEFORE = config.pauseBefore ?? {};
 
 // Deepgram pads every clip with silence at both ends; strip it so the lines join
 // into one read instead of a row of islands.

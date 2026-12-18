@@ -1,7 +1,7 @@
 # Octopus Short
 
-موشن‌گرافیک‌های عمودی (1080×1920) درباره‌ی اختاپوس، با روایت یکسره‌ی Deepgram و موزیک پس‌زمینه‌ی CC0؛ هر قسمت یک کامپوزیشن Remotion است.
-Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgram narration and CC0 background music; each episode is one Remotion composition.
+موشن‌گرافیک‌های عمودی کوتاه (1080×1920) به سبک «Everyday Explained»، با روایت یکسره‌ی Deepgram و موزیک پس‌زمینه‌ی CC0؛ هر قسمت یک کامپوزیشن Remotion است.
+Short vertical 1080x1920 explainers, each with one continuous Deepgram narration and CC0 background music; each episode is one Remotion composition.
 
 ## ویدیوهای نهایی / Final videos
 
@@ -9,6 +9,7 @@ Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgra
 |---|---|---|---|---|
 | ۱ | بازوهای اختاپوس / octopus arms | [`video/octopus-short.mp4`](video/octopus-short.mp4) | `OctopusShort` | `stills/frame-*.png` |
 | ۲ | سه قلب و خون آبی / three hearts, blue blood | [`video/octopus-hearts.mp4`](video/octopus-hearts.mp4) | `OctopusHearts` | `stills/hearts-*.png` |
+| ۳ | معده‌ای که خودش را هضم نمی‌کند / the stomach that keeps from digesting itself | [`video/stomach-short.mp4`](video/stomach-short.mp4) | `StomachShort` | `stills/stomach-*.png` |
 
 ## قسمت ۱: بازوهای اختاپوس / Episode 1: octopus arms
 
@@ -70,6 +71,37 @@ Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgra
 
 در تصویر قسمت ۲: همان اختاپوس با همان بافت کاغذ/مرکب، دو قلب ششی کوچک (فیروزه‌ای) و یک قلب اصلی (نارنجی تأکیدی) که در شنا می‌ایستد و خط صاف می‌خورد؛ از ضربهٔ ۰۸ یک قطره‌ی خون آبی `#2C5C8A` با دیسک مسی `#B0723D` وسط صحنه می‌آید، قطره‌ی قرمز کوچک (خون ما، آهن) در ۰۹ خط می‌خورد، در ۱۲ نقطه‌های سرد پایین می‌آیند و در ۱۳ حباب‌های اکسیژن به قطره می‌روند؛ در ۱۷ حلقه‌ی فیروزه‌ای دور قلب اصلی می‌آید.
 
+## قسمت ۳: معده‌ای که خودش را هضم نمی‌کند / Episode 3: the stomach
+
+اولین قسمت بدون اختاپوس؛ همان ساختار و همان صدا و موزیک. ۱۲۱ کلمه.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This organ tries to dissolve itself every day. | DISSOLVE / **ITSELF** |
+| 02 | You see, your stomach is a bag of acid. | YOU SEE / A BAG OF **ACID** |
+| 03 | Strong enough to break down meat. | STRONG ENOUGH / TO BREAK DOWN **MEAT** |
+| 04 | And the stomach is made of meat. | MADE OF **MEAT** / TOO |
+| 05 | So why doesn't it digest itself? | SO WHY NOT / **DIGEST** ITSELF? |
+| 06 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 07 | It constantly rebuilds its lining. | REBUILDS ITS / **LINING** |
+| 08 | And a layer of mucus covers it. | A LAYER OF / **MUCUS** COVERS IT |
+| 09 | That mucus holds baking soda. | MUCUS HOLDS / **BAKING SODA** |
+| 10 | Acid meets it, and is neutralised. | ACID MEETS IT / AND IS **NEUTRALISED** |
+| 11 | Two shields, renewed all the time. | TWO **SHIELDS** / ALWAYS RENEWED |
+| 12 | Here's the twist. | HERE'S / THE **TWIST** |
+| 13 | When those shields fail, it burns. | WHEN SHIELDS FAIL / IT **BURNS** |
+| 14 | We blamed stress and spicy food. | STRESS AND / **SPICY** FOOD |
+| 15 | But neither is the cause. | NEITHER IS / THE **CAUSE** |
+| 16 | A bacterium hides in the mucus. | A **BACTERIUM** / HIDES IN IT |
+| 17 | It makes the acid burn through. | MAKES THE ACID / **BURN** THROUGH |
+| 18 | Kill the bacterium, and the ulcer heals. | KILL THE BUG / THE ULCER **HEALS** |
+| 19 | Two weeks of antibiotics. | TWO WEEKS OF / **ANTIBIOTICS** |
+| 20 | So who's the intruder — the acid, or the bug? | THE ACID, / OR THE **BUG**? |
+
+منبع علمی (ویکی‌پدیا «Stomach»، «Gastric mucosa» و «Peptic ulcer disease» در همین جلسه): شیره‌ی معده حدود pH ۲ دارد و پروتئین (گوشت) را می‌شکند؛ مخاط معده با لایه‌ی موکوس و بی‌کربنات از دیواره محافظت می‌کند و مدام ترمیم می‌شود؛ زخم‌ها بیشتر با هلیکوباکتر پیلوری (و NSAIDها) ساخته می‌شوند؛ استرس مزمن و غذای تند سال‌ها عامل اصلی تصور می‌شدند ولی دیگر علت اصلی نیستند («Warren و Marshall، ۱۹۸۲ … not by stress or spicy food, as had been assumed before»)؛ درمان ریشه‌کنی با آنتی‌بیوتیک ۷ تا ۱۴ روز است.
+
+در تصویر قسمت ۳: همان کاغذ و مرکب، یک معده‌ی فیروزه‌ای با مری و دوازدهه، دو حلقه‌ی شفاف (موکوس و دانه‌های بی‌کربنات که در ۰۹ می‌آید) با نقطه‌چین چرخان (لایه‌ی در حال بازسازی)، پنج قطره‌ی اسید نارنجی داخل آن که در ۱۰ دو تایشان خنثی و کرم می‌شوند؛ در ۱۳ یک لکه‌ی سوختگی نارنجی روی دیواره؛ در ۱۶ سه باکتری پیچ‌پیچ مرکبی که در ۱۸ با قرص‌های سفیداپر از بین می‌روند و سوختگی محو می‌شود.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -84,7 +116,7 @@ Vertical 1080x1920 motion graphics about an octopus, with one continuous Deepgra
 ## روایت صوتی / Voice
 
 - متن و `screen` در `src/narration.json` و `src/hearts/narration.json` (منبع واحد صدا و تصویر هر قسمت)؛ زمان‌بندی `start`/`end` را اسکریپت صدا می‌نویسد.
-- ساخت صدا با Deepgram TTS: `scripts/generate-voice.mjs <video>` (`octopus` یا `hearts`) — هر خط را با سرعت طبیعی خودش (بدون atempo) می‌سازد، همه را با مکث کوتاه به هم می‌چسباند و در `public/voice/narration.mp3` (قسمت ۱) یا `public/voice/hearts/narration.mp3` (قسمت ۲) یک فایل یکسره می‌ذارد؛ تک‌خطی‌ها هم در `01.mp3` … `20.mp3` می‌مانند، و بعد `start`/`end` ضربه‌ها را از مدت واقعی هر خط بازنویسی می‌کند.
+- ساخت صدا با Deepgram TTS: `scripts/generate-voice.mjs <video>` (`octopus`، `hearts` یا `stomach`) — هر خط را با سرعت طبیعی خودش (بدون atempo) می‌سازد، همه را با مکث کوتاه به هم می‌چسباند و در `public/voice/narration.mp3` (قسمت ۱)، `public/voice/hearts/narration.mp3` (قسمت ۲) یا `public/voice/stomach/narration.mp3` (قسمت ۳) یک فایل یکسره می‌ذارد؛ تک‌خطی‌ها هم در `01.mp3` … `20.mp3` می‌مانند، و بعد `start`/`end` ضربه‌ها را از مدت واقعی هر خط بازنویسی می‌کند.
 - `manifest.json` کنار هر پوشه‌ی صدا متن هر خط را نگه می‌دارد: خطی که متنش عوض نشده دوباره ساخته نمی‌شود و ویدیویی که متنش عوض نشده دوباره رندر نمی‌شود (فقط اگر فایل یا متن عوض شده باشد).
 - در GitHub Actions این مرحله با secret به نام `DEEPGRAM_API_KEY` اجرا می‌شود. برای اجرای دستی روی کامپیوتر:
 
@@ -110,7 +142,7 @@ import { Music, Narration } from "./sound";
 </AbsoluteFill>
 ```
 
-قسمت ۱ (`OctopusShort`) و قسمت ۲ (`OctopusHearts`) هر دو همین را با `lines={NARRATION}` / `lines={HEARTS}` و `<Narration />` / `<Narration src="voice/hearts/narration.mp3" />` استفاده می‌کنند؛ `Paper`، `Camera`، `Kinetic` و `Music` مشترک‌اند.
+قسمت‌های ۱ (`OctopusShort`)، ۲ (`OctopusHearts`) و ۳ (`StomachShort`) هر سه همین را با `lines={NARRATION}` / `lines={HEARTS}` / `lines={STOMACH}` و `<Narration />` / `<Narration src="voice/hearts/narration.mp3" />` / `<Narration src="voice/stomach/narration.mp3" />` استفاده می‌کنند؛ `Paper`، `Camera`، `Kinetic` و `Music` مشترک‌اند.
 
 | چیز | مقدار | جای عوض کردن |
 |---|---|---|
@@ -119,9 +151,9 @@ import { Music, Narration } from "./sound";
 | فایل موزیک | `music/duru-roomscene-lofi.mp3` (لوپ می‌شود) | `MUSIC_FILE` |
 | فید موزیک | ۱.۲ ثانیه اول، ۲.۵ ثانیه آخر | `MUSIC_FADE_IN` / `MUSIC_FADE_OUT` |
 | ترتیب پخش | اول `<Music />` بعد `<Narration />`؛ روایت روی موزیک می‌نشیند | ترکیب ویدیو |
-| نریشن | یک فایل یکسره `public/voice/narration.mp3` (قسمت ۲: `public/voice/hearts/narration.mp3`) با سرعت طبیعی، بدون atempo | `scripts/generate-voice.mjs` |
-| مکث‌ها | ۰.۱۲ ثانیه بین جمله‌ها، ۱ ثانیه قبل از «Here's the twist»، ۰.۸ ثانیه قبل از سؤال آخر | `GAP` / `PAUSE_BEFORE` در اسکریپت صدا |
-| زمان‌بندی | `start`/`end` در `src/narration.json` و `src/hearts/narration.json` را اسکریپت صدا می‌نویسد | خودکار |
+| نریشن | یک فایل یکسره `public/voice/narration.mp3` (قسمت ۲: `public/voice/hearts/…`، قسمت ۳: `public/voice/stomach/…`) با سرعت طبیعی، بدون atempo | `scripts/generate-voice.mjs` |
+| مکث‌ها | ۰.۱۲ ثانیه بین جمله‌ها، ۱ ثانیه قبل از «Here's the twist» (قسمت ۳: ضربه‌ی ۱۲)، ۰.۸ ثانیه قبل از سؤال آخر | `GAP` / `pauseBefore` در تنظیمات هر ویدیو در اسکریپت صدا |
+| زمان‌بندی | `start`/`end` در `src/narration.json`، `src/hearts/narration.json` و `src/stomach/narration.json` را اسکریپت صدا می‌نویسد | خودکار |
 | طول ویدیو | `DURATION_SECONDS` / `HEARTS_SECONDS` = آخرین ضربه + ۴.۵ ثانیه | `END_HOLD_SECONDS` / `HEARTS_END_HOLD` در `src/timeline.ts` و `src/hearts/timeline.ts` |
 
 **اگر برای ویدیوی بعدی ترک موزیک دیگری گذاشتی:** اول RMS آن را در برابر RMS صدا بسنج (مثلاً با `AudioContext.decodeAudioData` و میانگین مربع‌ها) و `MUSIC_LEVEL` را جوری بگذار که RMS موزیک حدود ۱۸ تا ۲۰ برابر کمتر از RMS صدای روایت شود. برای همین ترک: صدا ۰.۰۷۵ و موزیک ۰.۳۰ بود، پس `0.075 × 1.4 / 18 / 0.30 ≈ 0.02` درآمد. مجوز هر فایلی که اضافه می‌شود (مثل `LICENSE-CC0.txt`) را هم در `public/music/` بگذار.
@@ -134,7 +166,9 @@ npm run voice
 npx remotion studio
 npx remotion render OctopusShort out/octopus-short.mp4
 npx remotion render OctopusHearts out/octopus-hearts.mp4
+npx remotion render StomachShort out/stomach-short.mp4
 node scripts/generate-voice.mjs hearts
+node scripts/generate-voice.mjs stomach
 ```
 
 ## ساختار / Structure
@@ -145,7 +179,11 @@ node scripts/generate-voice.mjs hearts
 - `src/hearts/timeline.ts` — خواندن ضربه‌های قسمت ۲ و مدت آن
 - `src/hearts/HeartsShort.tsx` — کامپوزیشن قسمت ۲
 - `src/hearts/components/OctopusHearts.tsx` — اختاپوس قسمت ۲: سه قلب، قطره‌ی خون آبی و دیسک مسی
-- `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک هر دو قسمت
+- `src/stomach/narration.json` — روایت قسمت ۳، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/stomach/timeline.ts` — خواندن ضربه‌های قسمت ۳ و مدت آن
+- `src/stomach/StomachShort.tsx` — کامپوزیشن قسمت ۳
+- `src/stomach/components/Stomach.tsx` — معده‌ی قسمت ۳: لایه‌ی موکوس، اسید، باکتری و قرص‌ها
+- `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
 - `src/fonts.ts` — بارگذاری فونت Anton با `FontFace` و `delayRender`
 - `src/sound.tsx` — استاندارد صدا و موزیک: `Narration`، `Music`، `VOICE_LEVEL`، `MUSIC_LEVEL` و فیدها
@@ -153,11 +191,12 @@ node scripts/generate-voice.mjs hearts
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
-- `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک هر دو قسمت
+- `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
 - `public/voice/hearts/` — روایت یکسره و تک‌خطی‌های قسمت ۲
+- `public/voice/stomach/` — روایت یکسره و تک‌خطی‌های قسمت ۳
 
 ## منبع علمی / Sources
 

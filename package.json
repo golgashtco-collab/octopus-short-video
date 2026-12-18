@@ -6,8 +6,10 @@
     "start": "remotion studio",
     "voice": "node scripts/generate-voice.mjs",
     "voice:hearts": "node scripts/generate-voice.mjs hearts",
+    "voice:stomach": "node scripts/generate-voice.mjs stomach",
     "render": "remotion render OctopusShort out/octopus-short.mp4",
-    "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4"
+    "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4",
+    "render:stomach": "remotion render StomachShort out/stomach-short.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",

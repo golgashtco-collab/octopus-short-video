@@ -3,6 +3,8 @@ import { Composition } from "remotion";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { OctopusShort } from "./OctopusShort";
+import { StomachShort } from "./stomach/StomachShort";
+import { STOMACH_FRAMES } from "./stomach/timeline";
 import { DURATION_IN_FRAMES, FPS, HEIGHT, WIDTH } from "./timeline";
 
 export const RemotionRoot: React.FC = () => {
@@ -20,6 +22,14 @@ export const RemotionRoot: React.FC = () => {
         id="OctopusHearts"
         component={HeartsShort}
         durationInFrames={HEARTS_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="StomachShort"
+        component={StomachShort}
+        durationInFrames={STOMACH_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
