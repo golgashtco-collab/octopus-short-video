@@ -11,6 +11,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲ | سه قلب و خون آبی / three hearts, blue blood | [`video/octopus-hearts.mp4`](video/octopus-hearts.mp4) | `OctopusHearts` | `stills/hearts-*.png` |
 | ۳ | معده‌ای که خودش را هضم نمی‌کند / the stomach that keeps from digesting itself | [`video/stomach-short.mp4`](video/stomach-short.mp4) | `StomachShort` | `stills/stomach-*.png` |
 | ۴ | چرا یخ روی آب شنا می‌کند / why ice floats | [`video/ice-short.mp4`](video/ice-short.mp4) | `IceShort` | `stills/ice-*.png` |
+| ۵ | چرا انگشت‌ها در آب چروک می‌شوند / why fingers wrinkle in water | [`video/wrinkle-short.mp4`](video/wrinkle-short.mp4) | `WrinkleShort` | `stills/wrinkle-*.png` |
 
 ## قسمت ۱: بازوهای اختاپوس / Episode 1: octopus arms
 
@@ -131,6 +132,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | 20 | So is ice a mistake, or the roof of the lake? | SO IS ICE A / **MISTAKE** — OR THE / ROOF OF THE LAKE? |
 
 در تصویر قسمت ۴: یک لیوان آب با خط سطح؛ مکعب یخ کرم با حدود ۱۰٪ بالای خط آب و بقیه زیر آن، شش‌ضلعی‌های خط‌خطی داخل یخ؛ در ۰۵–۰۶ مکعب ۹٪ بزرگ می‌شود و دو فلش به بیرون؛ نقطه‌ی نارنجی (آب ۴ درجه، چگال‌تر) در ۰۸–۰۹ ته می‌نشیند و نقطه‌ی کرم (آب سردتر) در ۱۰–۱۱ بالا می‌آید؛ در ۱۳ یک مکعب مرکبی (هر جسم دیگر) ته می‌نشیند و یخ محو می‌شود؛ در ۱۴–۱۵ یخ کرم از پایین تا بالا کل لیوان را پر می‌کند؛ در ۱۶ صفحه‌ی یخ روی سطح می‌آید، در ۱۷ خط‌های باد و نقطه‌های گرم زیر آن، در ۱۸ پرتوهای نارنجی نور از خورشید از یخ می‌گذرند و در ۱۹ ماهی‌ها زیر یخ شنا می‌کنند.
+
+## قسمت ۵: چرا انگشت‌ها در آب چروک می‌شوند / Episode 5: pruney fingers
+
+همان ساختار؛ ۱۲۴ کلمه. منبع: ویکی‌پدیا «Wrinkle» بخش «Water-immersion wrinkling» — توضیح قدیمی (جذب آب در کراتین) از ۱۹۳۵ کنار گذاشته شد؛ Lewis و Pickering دیدند پوستی که عصب آن آسیب دیده چروک نمی‌شود؛ مکانیزم، انقباض رگ‌ها (vasoconstriction) به‌وسیله‌ی عصب است؛ فرضیه‌ی آج لاستیک/گیره‌ی مرطوب (Changizi 2011؛ Kareklas 2013؛ Davis 2021: بیست درصد نیروی کمتر برای گرفتن اجسام خیس)؛ چروک به‌عنوان تست عصبی؛ نوک انگشتان و انگشتان پا اول چروک می‌شوند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | Your hand soaks for ten minutes. | TEN MINUTES / IN **WATER** |
+| 02 | Your fingers wrinkle. | YOUR FINGERS / **WRINKLE** |
+| 03 | You'd think the skin is soaking up water. | THE SKIN SOAKS / UP **WATER** |
+| 04 | You see, it isn't. | YOU SEE, / IT **ISN'T** |
+| 05 | The water switches your nerves on. | THE WATER / SWITCHES ON / YOUR **NERVES** |
+| 06 | They shrink the vessels under your skin. | THEY SHRINK / THE **VESSELS** / UNDER YOUR SKIN |
+| 07 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | Cut the nerve to one finger, | CUT THE NERVE / TO ONE **FINGER** |
+| 09 | and that finger stays smooth. | THAT FINGER / STAYS **SMOOTH** |
+| 10 | So a wrinkle is not damage. It's a command. | NOT **DAMAGE** — / A COMMAND |
+| 11 | Here's the twist. | HERE'S / THE **TWIST** |
+| 12 | Those ridges are rain treads. | THOSE RIDGES / ARE **RAIN** TREADS |
+| 13 | They drain water from under your grip, | THEY DRAIN WATER / UNDER YOUR **GRIP** |
+| 14 | like grooves in a tyre. | LIKE GROOVES / IN A **TYRE** |
+| 15 | Wrinkled fingers grip wet things with a fifth less force. | A FIFTH LESS / **FORCE** TO GRIP |
+| 16 | Your toes wrinkle the same way. | YOUR **TOES** / WRINKLE TOO |
+| 17 | A wet foot needs more grip. | A WET FOOT / NEEDS MORE **GRIP** |
+| 18 | Doctors use the wrinkle as a nerve test. | DOCTORS USE IT / AS A **NERVE** TEST |
+| 19 | No wrinkle can mean a damaged nerve. | NO WRINKLE CAN / MEAN A BAD **NERVE** |
+| 20 | So is a wrinkle a flaw — or a tool? | A **FLAW** — / OR A TOOL? |
+
+در تصویر قسمت ۵: یک دست فیروزه‌ای ساده با چهار انگشت و شست؛ در ۰۱ سه قطره روی نوک انگشت‌ها می‌افتد، در ۰۲ خط‌های کرمِ چروک روی نوک انگشت‌ها ظاهر می‌شود؛ در ۰۵–۰۶ خط عصب نارنجی با نقطه‌چین روان از مچ به نوک انگشت‌ها می‌رود؛ در ۰۸ شاخه‌ی انگشت اشاره با یک ضربدر نارنجی قطع می‌شود و چروک همان انگشت در ۰۹ محو می‌شود؛ در ۱۲–۱۴ قطره‌های کرم از زیر انگشت حلقه به دو طرف بیرون می‌روند (درین‌شدن آب)؛ در ۱۵ یک توپ کرم با دو فلش فشار روی نوک انگشت‌ها؛ در ۱۸–۱۹ خط عصب دوباره می‌آید (تست عصبی).
 
 ## طراحی حرکت / Motion design
 

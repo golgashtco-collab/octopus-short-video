@@ -1,0 +1,142 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 1.8,
+    "text": "Your hand soaks for ten minutes.",
+    "screen": ["TEN MINUTES", "IN *WATER*"]
+  },
+  {
+    "id": "02",
+    "start": 1.92,
+    "end": 2.82,
+    "text": "Your fingers wrinkle.",
+    "screen": ["YOUR FINGERS", "*WRINKLE*"]
+  },
+  {
+    "id": "03",
+    "start": 2.94,
+    "end": 5.34,
+    "text": "You'd think the skin is soaking up water.",
+    "screen": ["THE SKIN SOAKS", "UP *WATER*"]
+  },
+  {
+    "id": "04",
+    "start": 5.46,
+    "end": 6.66,
+    "text": "You see, it isn't.",
+    "screen": ["YOU SEE,", "IT *ISN'T*"]
+  },
+  {
+    "id": "05",
+    "start": 6.78,
+    "end": 8.58,
+    "text": "The water switches your nerves on.",
+    "screen": ["THE WATER", "SWITCHES ON", "YOUR *NERVES*"]
+  },
+  {
+    "id": "06",
+    "start": 8.7,
+    "end": 10.8,
+    "text": "They shrink the vessels under your skin.",
+    "screen": ["THEY SHRINK", "THE *VESSELS*", "UNDER YOUR SKIN"]
+  },
+  {
+    "id": "07",
+    "start": 10.92,
+    "end": 12.12,
+    "text": "Now the strange part.",
+    "screen": ["NOW THE", "*STRANGE* PART"]
+  },
+  {
+    "id": "08",
+    "start": 12.24,
+    "end": 14.04,
+    "text": "Cut the nerve to one finger,",
+    "screen": ["CUT THE NERVE", "TO ONE *FINGER*"]
+  },
+  {
+    "id": "09",
+    "start": 14.16,
+    "end": 15.66,
+    "text": "and that finger stays smooth.",
+    "screen": ["THAT FINGER", "STAYS *SMOOTH*"]
+  },
+  {
+    "id": "10",
+    "start": 15.78,
+    "end": 18.48,
+    "text": "So a wrinkle is not damage. It's a command.",
+    "screen": ["NOT *DAMAGE* —", "A COMMAND"]
+  },
+  {
+    "id": "11",
+    "start": 19.48,
+    "end": 20.38,
+    "text": "Here's the twist.",
+    "screen": ["HERE'S", "THE *TWIST*"]
+  },
+  {
+    "id": "12",
+    "start": 20.5,
+    "end": 22,
+    "text": "Those ridges are rain treads.",
+    "screen": ["THOSE RIDGES", "ARE *RAIN* TREADS"]
+  },
+  {
+    "id": "13",
+    "start": 22.12,
+    "end": 24.22,
+    "text": "They drain water from under your grip,",
+    "screen": ["THEY DRAIN WATER", "UNDER YOUR *GRIP*"]
+  },
+  {
+    "id": "14",
+    "start": 24.34,
+    "end": 25.84,
+    "text": "like grooves in a tyre.",
+    "screen": ["LIKE GROOVES", "IN A *TYRE*"]
+  },
+  {
+    "id": "15",
+    "start": 25.96,
+    "end": 28.96,
+    "text": "Wrinkled fingers grip wet things with a fifth less force.",
+    "screen": ["A FIFTH LESS", "*FORCE* TO GRIP"]
+  },
+  {
+    "id": "16",
+    "start": 29.08,
+    "end": 30.88,
+    "text": "Your toes wrinkle the same way.",
+    "screen": ["YOUR *TOES*", "WRINKLE TOO"]
+  },
+  {
+    "id": "17",
+    "start": 31,
+    "end": 32.8,
+    "text": "A wet foot needs more grip.",
+    "screen": ["A WET FOOT", "NEEDS MORE *GRIP*"]
+  },
+  {
+    "id": "18",
+    "start": 32.92,
+    "end": 35.32,
+    "text": "Doctors use the wrinkle as a nerve test.",
+    "screen": ["DOCTORS USE IT", "AS A *NERVE* TEST"]
+  },
+  {
+    "id": "19",
+    "start": 35.44,
+    "end": 37.54,
+    "text": "No wrinkle can mean a damaged nerve.",
+    "screen": ["NO WRINKLE CAN", "MEAN A BAD *NERVE*"]
+  },
+  {
+    "id": "20",
+    "start": 38.34,
+    "end": 41.04,
+    "text": "So is a wrinkle a flaw — or a tool?",
+    "screen": ["A *FLAW* —", "OR A TOOL?"]
+  }
+]

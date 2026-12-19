@@ -8,10 +8,12 @@
     "voice:hearts": "node scripts/generate-voice.mjs hearts",
     "voice:stomach": "node scripts/generate-voice.mjs stomach",
     "voice:ice": "node scripts/generate-voice.mjs ice",
+    "voice:wrinkle": "node scripts/generate-voice.mjs wrinkle",
     "render": "remotion render OctopusShort out/octopus-short.mp4",
     "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4",
     "render:stomach": "remotion render StomachShort out/stomach-short.mp4",
-    "render:ice": "remotion render IceShort out/ice-short.mp4"
+    "render:ice": "remotion render IceShort out/ice-short.mp4",
+    "render:wrinkle": "remotion render WrinkleShort out/wrinkle-short.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",

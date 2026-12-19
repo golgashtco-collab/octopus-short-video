@@ -43,6 +43,7 @@ jobs:
           node scripts/generate-voice.mjs hearts
           node scripts/generate-voice.mjs stomach
           node scripts/generate-voice.mjs ice
+          node scripts/generate-voice.mjs wrinkle
 
       - name: Render
         run: |
@@ -50,6 +51,7 @@ jobs:
           npx remotion render OctopusHearts out/octopus-hearts.mp4
           npx remotion render StomachShort out/stomach-short.mp4
           npx remotion render IceShort out/ice-short.mp4
+          npx remotion render WrinkleShort out/wrinkle-short.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -67,6 +69,9 @@ jobs:
           for f in $(node -e "const n=require('./src/ice/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
             npx remotion still IceShort "stills/ice-$f.png" --frame=$f --image-format=png
           done
+          for f in $(node -e "const n=require('./src/wrinkle/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
+            npx remotion still WrinkleShort "stills/wrinkle-$f.png" --frame=$f --image-format=png
+          done
 
       - name: Publish the video, narration and stills in the repository
         run: |
@@ -75,8 +80,9 @@ jobs:
           cp out/octopus-hearts.mp4 video/octopus-hearts.mp4
           cp out/stomach-short.mp4 video/stomach-short.mp4
           cp out/ice-short.mp4 video/ice-short.mp4
+          cp out/wrinkle-short.mp4 video/wrinkle-short.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json stills
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json stills
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push
