@@ -78,6 +78,12 @@ jobs:
             npx remotion still TimeLong "stills/long-$f.png" --frame=$f --image-format=png
           done
 
+      - name: Render the channel logo and banner
+        run: |
+          mkdir -p brand
+          npx remotion still BrandLogo brand/logo-800.png --frame=0 --image-format=png
+          npx remotion still BrandBanner brand/banner-2560x1440.png --frame=0 --image-format=png
+
       - name: Publish the video, narration and stills in the repository
         run: |
           mkdir -p video
@@ -89,6 +95,6 @@ jobs:
           cp out/time-long.mp4 video/time-long.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json stills
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

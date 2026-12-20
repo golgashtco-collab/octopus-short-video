@@ -1,5 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
+import { BrandBanner, BrandLogo } from "./brand/Brand";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { IceShort } from "./ice/IceShort";
@@ -63,6 +64,22 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="BrandLogo"
+        component={BrandLogo}
+        durationInFrames={FPS}
+        fps={FPS}
+        width={800}
+        height={800}
+      />
+      <Composition
+        id="BrandBanner"
+        component={BrandBanner}
+        durationInFrames={FPS}
+        fps={FPS}
+        width={2560}
+        height={1440}
       />
     </>
   );
