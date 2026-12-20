@@ -45,6 +45,7 @@ jobs:
           node scripts/generate-voice.mjs ice
           node scripts/generate-voice.mjs wrinkle
           node scripts/generate-voice.mjs long
+          node scripts/generate-voice.mjs popcorn
 
       - name: Render
         run: |
@@ -54,6 +55,7 @@ jobs:
           npx remotion render IceShort out/ice-short.mp4
           npx remotion render WrinkleShort out/wrinkle-short.mp4
           npx remotion render TimeLong out/time-long.mp4
+          npx remotion render PopcornShort out/popcorn-short.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -77,6 +79,9 @@ jobs:
           for f in $(node -e "const n=require('./src/long/narration.json');const ids=['01','09','17','25','33','41','48'];console.log(ids.map(id=>{const l=n.find(x=>x.id===id);return Math.round((l.start+Math.min(2.6,(l.end-l.start)*0.6))*30)}).join(' '))"); do
             npx remotion still TimeLong "stills/long-$f.png" --frame=$f --image-format=png
           done
+          for f in $(node -e "const n=require('./src/popcorn/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
+            npx remotion still PopcornShort "stills/popcorn-$f.png" --frame=$f --image-format=png
+          done
 
       - name: Render the channel logo and banner
         run: |
@@ -93,8 +98,9 @@ jobs:
           cp out/ice-short.mp4 video/ice-short.mp4
           cp out/wrinkle-short.mp4 video/wrinkle-short.mp4
           cp out/time-long.mp4 video/time-long.mp4
+          cp out/popcorn-short.mp4 video/popcorn-short.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

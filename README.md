@@ -13,6 +13,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۴ | چرا یخ روی آب شنا می‌کند / why ice floats | [`video/ice-short.mp4`](video/ice-short.mp4) | `IceShort` | `stills/ice-*.png` |
 | ۵ | چرا انگشت‌ها در آب چروک می‌شوند / why fingers wrinkle in water | [`video/wrinkle-short.mp4`](video/wrinkle-short.mp4) | `WrinkleShort` | `stills/wrinkle-*.png` |
 | ۶ | چرا زمان با سن تندتر می‌گذرد / why time feels faster as you get older | [`video/time-long.mp4`](video/time-long.mp4) | `TimeLong` | `stills/long-*.png` |
+| ۷ | چرا ذرت بوداده می‌ترکد / why popcorn pops | [`video/popcorn-short.mp4`](video/popcorn-short.mp4) | `PopcornShort` | `stills/popcorn-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -222,6 +223,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۶: ستون چپ (۹۰ تا ۹۹۰ پیکسل) تایپوگرافی متحرک با تیتر فصل در بالا (`0X / 06 — TITLE`) و نوار پیشرفت نارنجی در لبه‌ی بالا؛ ستون راست یک «شبکه‌ی زندگی» است: ۸۰ سال × ۱۲ ماه (۹۶۰ خانه) که سال‌های زندگی‌شده‌اش با سن پر می‌شوند (در فصل ۱ سن ۱۲ است و در ۱۰ تا ۱۳ تا ۵۵ می‌رود، در ۴۱ تا ۴۶ از ۵۵ به ۸۰ می‌رسد) و خانه‌های نارنجی مهمان سه ماه تابستان هر سال‌اند؛ خط‌های فصل‌های مساوی ریشه‌ی دوم (سال‌های ۱، ۴، ۹، ۱۶، ۲۵، ۳۶، ۴۹، ۶۴) در ۱۴ می‌آیند و تا ۱۷ می‌روند؛ سال‌های بعد از ۱۸ در ۱۷ تا ۲۱ کم‌رنگ می‌شوند (حافظه). پنل کنار شبکه: در فصل ۱ و ۶ یک ربع‌دایره‌ی چرخان نارنجی (سال / تابستان)، در فصل ۲ یک برش دایره‌ای که با `360/age` کوچک می‌شود (همان سال، کسر کوچک‌تر زندگی)، در فصل ۳ ده میله‌ی چگالی حافظه، در فصل ۴ ساعت شنی که در ۲۸ تا ۳۲ خالی می‌شود، در فصل ۵ چهار نوار لغزنده با برچسب‌های FEAR / AWE / NEW / HEAT.
 
+## قسمت ۷: چرا ذرت بوداده می‌ترکد / Episode 7: why popcorn pops
+
+همان ساختار و همان صدا و موزیک؛ ۱۳۶ کلمه. منبع: ویکی‌پدیا «Popcorn» — پوسته‌ی دانه محکم و ضد رطوبت است و درونش ۱۴ تا ۲۰ درصد آب و نشاسته‌ی سخت دارد؛ با گرما آب به بخار می‌شود، نشاسته ژلاتینه و نرم می‌شود و فشار تا حدود ۱۳۵ psi (۹۳۰ کیلوپاسکال) در ۱۸۰ درجه بالا می‌رود تا پوسته بترکد؛ بخار نشاسته و پروتئین را به کفی پر از هوا باز می‌کند (۲۰ تا ۵۰ برابر حجم اول) و با سرد شدن همان کف سفت می‌شود؛ گرم کردن زیاد سریع مرکز را سخت می‌گذارد و گرم کردن آرام بخار از نوک دانه بیرون می‌زند؛ دانه‌های خشک‌شده هرگز نمی‌ترکند («old maids»).
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This snack is a foam made by an explosion. | A FOAM MADE BY / AN **EXPLOSION** |
+| 02 | You see, every kernel is a tiny pressure cooker. | A TINY / **PRESSURE COOKER** |
+| 03 | Inside is water and hard starch. | WATER AND / HARD **STARCH** |
+| 04 | Heat it, and the water turns to steam. | THE WATER TURNS / TO **STEAM** |
+| 05 | The shell holds it in. | THE SHELL HOLDS / IT **IN** |
+| 06 | The pressure keeps climbing. | THE PRESSURE / KEEPS **CLIMBING** |
+| 07 | The starch softens into a gel. | THE STARCH / BECOMES A **GEL** |
+| 08 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 09 | At a hundred and eighty degrees, the shell breaks. | AT **180°** / THE SHELL BREAKS |
+| 10 | The kernel grows fifty times its size. | FIFTY TIMES / ITS **SIZE** |
+| 11 | Here's the twist. | HERE'S / THE **TWIST** |
+| 12 | The kernel turns inside out. | THE KERNEL / TURNS **INSIDE** OUT |
+| 13 | The starch foams out, and the shell ends up inside. | THE SHELL ENDS / UP **INSIDE** |
+| 14 | The foam cools and sets. | THE FOAM COOLS / AND **SETS** |
+| 15 | Most of it is air. | MOST OF IT / IS **AIR** |
+| 16 | It is really a foam, like bread. | A **FOAM** — / LIKE BREAD |
+| 17 | Heat it too fast, and the centre stays hard. | TOO FAST: / A HARD **CENTRE** |
+| 18 | Heat it too slow, and the steam leaks away. | TOO SLOW: / THE STEAM **LEAKS** |
+| 19 | Old kernels dry out and never pop. | OLD KERNELS / NEVER **POP** |
+| 20 | So is popcorn a snack — or a controlled explosion? | A **SNACK** — / OR A CONTROLLED / EXPLOSION? |
+
+در تصویر قسمت ۷: یک دانه‌ی مرکبی بزرگ وسط صحنه با مغز کرم و نقطه‌های فیروزه‌ای آب؛ در ۰۴ سه شعله‌ی نارنجی زیر آن می‌آید و نقطه‌ها بخار کرم می‌شوند و بالا می‌روند؛ در ۰۵ تا ۰۸ دانه باد می‌کند و مغز ژله‌ای می‌شود؛ در ۰۹ پوسته می‌ترکد و چهار ترکش مرکبی بیرون می‌پرد و در ۱۰ کف کرم بیست‌وپنج برابر بزرگ می‌شود؛ در ۱۲ تا ۱۳ ترکش‌ها به داخل کف می‌روند (دانه وارونه می‌شود)؛ در ۱۴ تا ۱۵ حباب‌های هوا داخل کف ظاهر می‌شوند؛ در ۱۷ تا ۱۹ سه دانه‌ی کوچک پایین صحنه سه حالت شکست را نشان می‌دهند: مرکز سخت، بخار فراری، دانه‌ی خشکیده.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -310,6 +340,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/long/TimeLong.tsx` — کامپوزیشن قسمت ۶ (1920×1080)
 - `src/long/frames.tsx` — کاغذ، دوربین و تایپوگرافی افقی قسمت ۶ (تیتر فصل و نوار پیشرفت)
 - `src/long/components/Stage.tsx` — صحنه‌ی قسمت ۶: شبکه‌ی ۸۰ سال × ۱۲ ماه، خانه‌های تابستان و پنل هر فصل (برش سن، میله‌های حافظه، ساعت شنی، لغزنده‌ها)
+- `src/popcorn/narration.json` — روایت قسمت ۷، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/popcorn/timeline.ts` — خواندن ضربه‌های قسمت ۷ و مدت آن
+- `src/popcorn/PopcornShort.tsx` — کامپوزیشن قسمت ۷
+- `src/popcorn/components/Kernel.tsx` — دانه‌ی ذرت قسمت ۷: پوسته، مغز نشاسته، بخار، ترکیدن و کف وارونه
+- `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
 - `src/fonts.ts` — بارگذاری فونت Anton با `FontFace` و `delayRender`
@@ -318,14 +353,16 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
 - `public/voice/hearts/` — روایت یکسره و تک‌خطی‌های قسمت ۲
 - `public/voice/stomach/` — روایت یکسره و تک‌خطی‌های قسمت ۳
 - `public/voice/long/` — روایت یکسره (۴۸ خط) قسمت ۶
+- `public/voice/popcorn/` — روایت یکسره و تک‌خطی‌های قسمت ۷
+- `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn.

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.59,
+    "text": "This snack is a foam made by an explosion.",
+    "screen": [
+      "A FOAM MADE BY",
+      "AN *EXPLOSION*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.71,
+    "end": 7.3,
+    "text": "You see, every kernel is a tiny pressure cooker.",
+    "screen": [
+      "A TINY",
+      "*PRESSURE COOKER*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 7.42,
+    "end": 9.93,
+    "text": "Inside is water and hard starch.",
+    "screen": [
+      "WATER AND",
+      "HARD *STARCH*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 10.05,
+    "end": 13.28,
+    "text": "Heat it, and the water turns to steam.",
+    "screen": [
+      "THE WATER TURNS",
+      "TO *STEAM*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 13.4,
+    "end": 15.55,
+    "text": "The shell holds it in.",
+    "screen": [
+      "THE SHELL HOLDS",
+      "IT *IN*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 15.67,
+    "end": 17.46,
+    "text": "The pressure keeps climbing.",
+    "screen": [
+      "THE PRESSURE",
+      "KEEPS *CLIMBING*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 17.58,
+    "end": 20.09,
+    "text": "The starch softens into a gel.",
+    "screen": [
+      "THE STARCH",
+      "BECOMES A *GEL*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 20.71,
+    "end": 22.5,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 22.62,
+    "end": 26.21,
+    "text": "At a hundred and eighty degrees, the shell breaks.",
+    "screen": [
+      "AT *180°*",
+      "THE SHELL BREAKS"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 26.33,
+    "end": 29.2,
+    "text": "The kernel grows fifty times its size.",
+    "screen": [
+      "FIFTY TIMES",
+      "ITS *SIZE*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 30.32,
+    "end": 31.75,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 31.87,
+    "end": 34.02,
+    "text": "The kernel turns inside out.",
+    "screen": [
+      "THE KERNEL",
+      "TURNS *INSIDE* OUT"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 34.14,
+    "end": 38.09,
+    "text": "The starch foams out, and the shell ends up inside.",
+    "screen": [
+      "THE SHELL ENDS",
+      "UP *INSIDE*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 38.21,
+    "end": 40.36,
+    "text": "The foam cools and sets.",
+    "screen": [
+      "THE FOAM COOLS",
+      "AND *SETS*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 40.48,
+    "end": 42.63,
+    "text": "Most of it is air.",
+    "screen": [
+      "MOST OF IT",
+      "IS *AIR*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 42.75,
+    "end": 45.62,
+    "text": "It is really a foam, like bread.",
+    "screen": [
+      "A *FOAM* —",
+      "LIKE BREAD"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 45.74,
+    "end": 49.33,
+    "text": "Heat it too fast, and the centre stays hard.",
+    "screen": [
+      "TOO FAST:",
+      "A HARD *CENTRE*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 49.45,
+    "end": 53.04,
+    "text": "Heat it too slow, and the steam leaks away.",
+    "screen": [
+      "TOO SLOW:",
+      "THE STEAM *LEAKS*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 53.16,
+    "end": 56.03,
+    "text": "Old kernels dry out and never pop.",
+    "screen": [
+      "OLD KERNELS",
+      "NEVER *POP*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 57.31,
+    "end": 60.9,
+    "text": "So is popcorn a snack — or a controlled explosion?",
+    "screen": [
+      "A *SNACK* —",
+      "OR A CONTROLLED",
+      "EXPLOSION?"
+    ]
+  }
+]

@@ -8,6 +8,8 @@ import { ICE_FRAMES } from "./ice/timeline";
 import { TimeLong } from "./long/TimeLong";
 import { LONG_FRAMES } from "./long/timeline";
 import { OctopusShort } from "./OctopusShort";
+import { PopcornShort } from "./popcorn/PopcornShort";
+import { POPCORN_FRAMES } from "./popcorn/timeline";
 import { StomachShort } from "./stomach/StomachShort";
 import { STOMACH_FRAMES } from "./stomach/timeline";
 import { DURATION_IN_FRAMES, FPS, HEIGHT, WIDTH } from "./timeline";
@@ -53,6 +55,14 @@ export const RemotionRoot: React.FC = () => {
         id="WrinkleShort"
         component={WrinkleShort}
         durationInFrames={WRINKLE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="PopcornShort"
+        component={PopcornShort}
+        durationInFrames={POPCORN_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
