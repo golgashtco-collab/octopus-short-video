@@ -8,6 +8,8 @@ import { ICE_FRAMES } from "./ice/timeline";
 import { TimeLong } from "./long/TimeLong";
 import { LONG_FRAMES } from "./long/timeline";
 import { OctopusShort } from "./OctopusShort";
+import { OnionShort } from "./onion/OnionShort";
+import { ONION_FRAMES } from "./onion/timeline";
 import { PopcornShort } from "./popcorn/PopcornShort";
 import { POPCORN_FRAMES } from "./popcorn/timeline";
 import { StomachShort } from "./stomach/StomachShort";
@@ -63,6 +65,14 @@ export const RemotionRoot: React.FC = () => {
         id="PopcornShort"
         component={PopcornShort}
         durationInFrames={POPCORN_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="OnionShort"
+        component={OnionShort}
+        durationInFrames={ONION_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

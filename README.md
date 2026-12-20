@@ -14,6 +14,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۵ | چرا انگشت‌ها در آب چروک می‌شوند / why fingers wrinkle in water | [`video/wrinkle-short.mp4`](video/wrinkle-short.mp4) | `WrinkleShort` | `stills/wrinkle-*.png` |
 | ۶ | چرا زمان با سن تندتر می‌گذرد / why time feels faster as you get older | [`video/time-long.mp4`](video/time-long.mp4) | `TimeLong` | `stills/long-*.png` |
 | ۷ | چرا ذرت بوداده می‌ترکد / why popcorn pops | [`video/popcorn-short.mp4`](video/popcorn-short.mp4) | `PopcornShort` | `stills/popcorn-*.png` |
+| ۸ | چرا پیاز اشک‌مان می‌اندازد / why onions make you cry | [`video/onion-short.mp4`](video/onion-short.mp4) | `OnionShort` | `stills/onion-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -252,6 +253,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۷: یک دانه‌ی مرکبی بزرگ وسط صحنه با مغز کرم و نقطه‌های فیروزه‌ای آب؛ در ۰۴ سه شعله‌ی نارنجی زیر آن می‌آید و نقطه‌ها بخار کرم می‌شوند و بالا می‌روند؛ در ۰۵ تا ۰۸ دانه باد می‌کند و مغز ژله‌ای می‌شود؛ در ۰۹ پوسته می‌ترکد و چهار ترکش مرکبی بیرون می‌پرد و در ۱۰ کف کرم بیست‌وپنج برابر بزرگ می‌شود؛ در ۱۲ تا ۱۳ ترکش‌ها به داخل کف می‌روند (دانه وارونه می‌شود)؛ در ۱۴ تا ۱۵ حباب‌های هوا داخل کف ظاهر می‌شوند؛ در ۱۷ تا ۱۹ سه دانه‌ی کوچک پایین صحنه سه حالت شکست را نشان می‌دهند: مرکز سخت، بخار فراری، دانه‌ی خشکیده.
 
+## قسمت ۸: چرا پیاز اشک‌مان می‌اندازد / Episode 8: why onions make you cry
+
+همان ساختار و همان صدا و موزیک؛ ۱۳۱ کلمه. منبع: ویکی‌پدیا «syn-Propanethial-S-oxide» (و «Onion») — با بریده شدن سلول‌ها آنزیم آلییناز آزاد می‌شود و سولفوکسیدهای آمینواسیدی را به اسیدهای سولفنیک و بعد به syn-propanethial-S-oxide تبدیل می‌کند؛ این مایع فرّار عامل اشک‌ریزان (lachrymatory agent) است و بخارش چشم را می‌سوزاند؛ گاز به‌عنوان دفاع شیمیایی گیاه عمل می‌کند؛ سرما آنزیم را کند می‌کند، بریدن زیر آب گاز را در آب حل می‌کند و پختن گاز را می‌پراند و پیاز شیرین می‌شود.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This vegetable fights back with tear gas. | THIS VEGETABLE / FIGHTS BACK / WITH TEAR **GAS** |
+| 02 | You see, an onion is a stack of tiny cells. | A STACK OF / TINY **CELLS** |
+| 03 | Each cell keeps two chemicals apart. | TWO CHEMICALS, / KEPT **APART** |
+| 04 | Cut it, and the two mix. | CUT IT: THE TWO / **MIX** |
+| 05 | The mix becomes a gas. | THE MIX BECOMES / A **GAS** |
+| 06 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 07 | That gas drifts to your eyes. | THE GAS DRIFTS / TO YOUR **EYES** |
+| 08 | It triggers the nerves in your eye. | IT TRIGGERS / YOUR **NERVES** |
+| 09 | Your eyes flood with tears to wash it away. | TEARS TO WASH / IT **AWAY** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | The onion isn't hurting you for fun. | NOT HURTING YOU / FOR **FUN** |
+| 12 | That gas is a chemical weapon. | A **CHEMICAL** / WEAPON |
+| 13 | It stops animals eating it. | IT STOPS / ANIMALS **EATING** IT |
+| 14 | A single bite sends most animals away. | A SINGLE **BITE** / SENDS THEM AWAY |
+| 15 | Chill it, and the enzyme slows down. | CHILL IT: THE / ENZYME **SLOWS** |
+| 16 | Cut it under water, and the gas dissolves. | UNDER WATER, THE / GAS **DISSOLVES** |
+| 17 | Cook it, and the sulfur turns sweet. | COOK IT, AND IT / TURNS **SWEET** |
+| 18 | The tears are not from sadness. | NOT FROM / **SADNESS** |
+| 19 | The next onion is only fighting for its life. | ONLY FIGHTING / FOR ITS **LIFE** |
+| 20 | So who wins — you, or the onion? | YOU, OR THE / **ONION**? |
+
+در تصویر قسمت ۸: یک پیاز با پوست مرکبی و حلقه‌های کرم و مرکز فیروزه‌ای وسط صحنه و دو چشم بالای آن که همیشه به پیاز نگاه می‌کنند؛ در ۰۴ پیاز با یک برش نارنجی به دو نیم می‌شود و نیمه‌ها جدا می‌شوند؛ از ۰۴ نقطه‌های نارنجی گاز از محل برش به سمت چشم‌ها بالا می‌روند؛ در ۰۸ خط‌های زیگزاگ نارنجی دور چشم‌ها می‌آیند (تحریک عصب) و در ۰۹ سه قطره‌ی فیروزه‌ای از هر چشم می‌ریزد و گاز محو می‌شود؛ در ۱۰–۱۴ یک حلقه‌ی نقطه‌چین نارنجی دور پیاز باز می‌شود (مثل سپر گاز) و نقطه‌های گاز دور آن می‌چرخند؛ در ۱۵ نقش‌های برفی فیروزه‌ای دور پیاز می‌آیند، در ۱۶ یک لایه‌ی آب فیروزه‌ای پایین صحنه را می‌گیرد (بریدن زیر آب)، در ۱۷ شعله‌های نارنجی زیر پیاز و رنگ گرم روی آن می‌آید (پختن)، و در ۱۸ دوباره قطره‌های آرام از چشم‌ها می‌ریزد بی‌آنکه گازی باشد.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -344,6 +374,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/popcorn/timeline.ts` — خواندن ضربه‌های قسمت ۷ و مدت آن
 - `src/popcorn/PopcornShort.tsx` — کامپوزیشن قسمت ۷
 - `src/popcorn/components/Kernel.tsx` — دانه‌ی ذرت قسمت ۷: پوسته، مغز نشاسته، بخار، ترکیدن و کف وارونه
+- `src/onion/narration.json` — روایت قسمت ۸، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/onion/timeline.ts` — خواندن ضربه‌های قسمت ۸ و مدت آن
+- `src/onion/OnionShort.tsx` — کامپوزیشن قسمت ۸
+- `src/onion/components/Onion.tsx` — پیاز قسمت ۸: برش، گاز اشک‌آور، چشم‌ها و اشک‌ها
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -353,7 +387,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -361,8 +395,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/stomach/` — روایت یکسره و تک‌خطی‌های قسمت ۳
 - `public/voice/long/` — روایت یکسره (۴۸ خط) قسمت ۶
 - `public/voice/popcorn/` — روایت یکسره و تک‌خطی‌های قسمت ۷
+- `public/voice/onion/` — روایت یکسره و تک‌خطی‌های قسمت ۸
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide.
