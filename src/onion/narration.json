@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.87,
+    "end": 2.14,
     "text": "This vegetable fights back with tear gas.",
     "screen": [
       "THIS VEGETABLE",
@@ -12,8 +12,8 @@
   },
   {
     "id": "02",
-    "start": 2.99,
-    "end": 6.94,
+    "start": 2.26,
+    "end": 4.37,
     "text": "You see, an onion is a stack of tiny cells.",
     "screen": [
       "A STACK OF",
@@ -22,8 +22,8 @@
   },
   {
     "id": "03",
-    "start": 7.06,
-    "end": 9.57,
+    "start": 4.49,
+    "end": 7.87,
     "text": "Each cell keeps two chemicals apart.",
     "screen": [
       "TWO CHEMICALS,",
@@ -32,8 +32,8 @@
   },
   {
     "id": "04",
-    "start": 9.69,
-    "end": 12.2,
+    "start": 7.99,
+    "end": 9.26,
     "text": "Cut it, and the two mix.",
     "screen": [
       "CUT IT: THE TWO",
@@ -42,8 +42,8 @@
   },
   {
     "id": "05",
-    "start": 12.32,
-    "end": 14.47,
+    "start": 9.38,
+    "end": 10.84,
     "text": "The mix becomes a gas.",
     "screen": [
       "THE MIX BECOMES",
@@ -52,8 +52,8 @@
   },
   {
     "id": "06",
-    "start": 15.09,
-    "end": 16.88,
+    "start": 11.34,
+    "end": 12.23,
     "text": "Now the strange part.",
     "screen": [
       "NOW THE",
@@ -62,8 +62,8 @@
   },
   {
     "id": "07",
-    "start": 17.0,
-    "end": 19.51,
+    "start": 12.35,
+    "end": 13.86,
     "text": "That gas drifts to your eyes.",
     "screen": [
       "THE GAS DRIFTS",
@@ -72,8 +72,8 @@
   },
   {
     "id": "08",
-    "start": 19.63,
-    "end": 22.5,
+    "start": 13.98,
+    "end": 15.61,
     "text": "It triggers the nerves in your eye.",
     "screen": [
       "IT TRIGGERS",
@@ -82,8 +82,8 @@
   },
   {
     "id": "09",
-    "start": 22.62,
-    "end": 26.21,
+    "start": 15.73,
+    "end": 18.42,
     "text": "Your eyes flood with tears to wash it away.",
     "screen": [
       "TEARS TO WASH",
@@ -92,8 +92,8 @@
   },
   {
     "id": "10",
-    "start": 27.33,
-    "end": 28.76,
+    "start": 19.42,
+    "end": 20.14,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -102,8 +102,8 @@
   },
   {
     "id": "11",
-    "start": 28.88,
-    "end": 31.75,
+    "start": 20.26,
+    "end": 21.84,
     "text": "The onion isn't hurting you for fun.",
     "screen": [
       "NOT HURTING YOU",
@@ -112,8 +112,8 @@
   },
   {
     "id": "12",
-    "start": 31.87,
-    "end": 34.38,
+    "start": 21.96,
+    "end": 24.79,
     "text": "That gas is a chemical weapon.",
     "screen": [
       "A *CHEMICAL*",
@@ -122,8 +122,8 @@
   },
   {
     "id": "13",
-    "start": 34.5,
-    "end": 36.65,
+    "start": 24.91,
+    "end": 26.23,
     "text": "It stops animals eating it.",
     "screen": [
       "IT STOPS",
@@ -132,8 +132,8 @@
   },
   {
     "id": "14",
-    "start": 36.77,
-    "end": 39.64,
+    "start": 26.35,
+    "end": 28.85,
     "text": "A single bite sends most animals away.",
     "screen": [
       "A SINGLE *BITE*",
@@ -142,8 +142,8 @@
   },
   {
     "id": "15",
-    "start": 39.76,
-    "end": 42.63,
+    "start": 28.97,
+    "end": 31.3,
     "text": "Chill it, and the enzyme slows down.",
     "screen": [
       "CHILL IT: THE",
@@ -152,8 +152,8 @@
   },
   {
     "id": "16",
-    "start": 42.75,
-    "end": 45.98,
+    "start": 31.42,
+    "end": 34.18,
     "text": "Cut it under water, and the gas dissolves.",
     "screen": [
       "UNDER WATER, THE",
@@ -162,8 +162,8 @@
   },
   {
     "id": "17",
-    "start": 46.1,
-    "end": 48.97,
+    "start": 34.3,
+    "end": 36.68,
     "text": "Cook it, and the sulfur turns sweet.",
     "screen": [
       "COOK IT, AND IT",
@@ -172,8 +172,8 @@
   },
   {
     "id": "18",
-    "start": 49.09,
-    "end": 51.6,
+    "start": 36.8,
+    "end": 38.26,
     "text": "The tears are not from sadness.",
     "screen": [
       "NOT FROM",
@@ -182,8 +182,8 @@
   },
   {
     "id": "19",
-    "start": 51.72,
-    "end": 55.31,
+    "start": 38.38,
+    "end": 40.37,
     "text": "The next onion is only fighting for its life.",
     "screen": [
       "ONLY FIGHTING",
@@ -192,8 +192,8 @@
   },
   {
     "id": "20",
-    "start": 56.11,
-    "end": 58.98,
+    "start": 41.17,
+    "end": 43.88,
     "text": "So who wins — you, or the onion?",
     "screen": [
       "YOU, OR THE",
