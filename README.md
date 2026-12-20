@@ -12,6 +12,9 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۳ | معده‌ای که خودش را هضم نمی‌کند / the stomach that keeps from digesting itself | [`video/stomach-short.mp4`](video/stomach-short.mp4) | `StomachShort` | `stills/stomach-*.png` |
 | ۴ | چرا یخ روی آب شنا می‌کند / why ice floats | [`video/ice-short.mp4`](video/ice-short.mp4) | `IceShort` | `stills/ice-*.png` |
 | ۵ | چرا انگشت‌ها در آب چروک می‌شوند / why fingers wrinkle in water | [`video/wrinkle-short.mp4`](video/wrinkle-short.mp4) | `WrinkleShort` | `stills/wrinkle-*.png` |
+| ۶ | چرا زمان با سن تندتر می‌گذرد / why time feels faster as you get older | [`video/time-long.mp4`](video/time-long.mp4) | `TimeLong` | `stills/long-*.png` |
+
+قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
 ## قسمت ۱: بازوهای اختاپوس / Episode 1: octopus arms
 
@@ -162,6 +165,63 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۵: یک دست فیروزه‌ای ساده با چهار انگشت و شست؛ در ۰۱ سه قطره روی نوک انگشت‌ها می‌افتد، در ۰۲ خط‌های کرمِ چروک روی نوک انگشت‌ها ظاهر می‌شود؛ در ۰۵–۰۶ خط عصب نارنجی با نقطه‌چین روان از مچ به نوک انگشت‌ها می‌رود؛ در ۰۸ شاخه‌ی انگشت اشاره با یک ضربدر نارنجی قطع می‌شود و چروک همان انگشت در ۰۹ محو می‌شود؛ در ۱۲–۱۴ قطره‌های کرم از زیر انگشت حلقه به دو طرف بیرون می‌روند (درین‌شدن آب)؛ در ۱۵ یک توپ کرم با دو فلش فشار روی نوک انگشت‌ها؛ در ۱۸–۱۹ خط عصب دوباره می‌آید (تست عصبی).
 
+## قسمت ۶: چرا زمان با سن تندتر می‌گذرد / Episode 6: why time feels faster as you get older
+
+اولین فیلم افقی (1920×1080) و بلند سری؛ ۶ فصل، ۴۸ ضربه، حدود ۱۳۰ ثانیه گفتار. همان ساختار کوتاه‌ها در مقیاس بزرگ‌تر: قلاب، «You see…»، تنش، «Here's the twist»، و پایان با سؤال. منبع: ویکی‌پدیا «Time perception» (مدل‌های نسبتی و ریشه‌ی دومِ Lemlich، سازگاری عصبی و چگالی حافظه، آزمون سقوط آزاد، ترس و هیبت و تازگی، محرک‌ها و گرما، اثر شیء ناهمگون/oddball).
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE PARADOX | Think of a summer from when you were ten. | A SUMMER / AT **TEN** |
+| 02 | THE PARADOX | Three months felt like a whole lifetime. | THREE MONTHS / A **LIFETIME** |
+| 03 | THE PARADOX | Every day was a new street, a new game, a new smell. | NEW STREET, / NEW GAME, / NEW **SMELL** |
+| 04 | THE PARADOX | Now a single year vanishes in a week. | ONE YEAR / **VANISHES** |
+| 05 | THE PARADOX | A week at forty is a blink. | A WEEK / AT **FORTY** |
+| 06 | THE PARADOX | But the clocks are exactly the same. | THE SAME / **CLOCKS** |
+| 07 | THE PARADOX | An hour is still an hour. So what changed? | SO WHAT / **CHANGED**? |
+| 08 | THE PARADOX | You did. | **YOU** DID |
+| 09 | THE PROPORTION | Psychologists agree on one thing: time seems to speed up with age. | TIME SPEEDS UP / WITH **AGE** |
+| 10 | THE PROPORTION | One old model says each year is weighed against all your years. | WEIGHED AGAINST / YOUR **LIFE** |
+| 11 | THE PROPORTION | A day is one four-thousandth of the life of an eleven-year-old. | ONE DAY, / ONE **4000TH** |
+| 12 | THE PROPORTION | And one twenty-thousandth of the life of a fifty-five-year-old. | ONE **20000TH** |
+| 13 | THE PROPORTION | So the same year feels five times faster. | FIVE TIMES / **FASTER** |
+| 14 | THE PROPORTION | Another model says time runs with the square root of your age. | THE SQUARE ROOT / OF YOUR **AGE** |
+| 15 | THE PROPORTION | It divides a life into equal chapters: one, four, nine, sixteen. | ONE, FOUR, / NINE, **SIXTEEN** |
+| 16 | THE PROPORTION | Both models agree on the direction. Later feels faster. | LATER FEELS / **FASTER** |
+| 17 | THE MEMORY | Here is what the brain is really doing. | WHAT THE BRAIN / REALLY **DOES** |
+| 18 | THE MEMORY | It skips what it can already predict. | IT SKIPS / THE **PREDICTED** |
+| 19 | THE MEMORY | The first time you drive, every turn is new. | THE FIRST TIME, / EVERY TURN / IS **NEW** |
+| 20 | THE MEMORY | The hundredth time, you remember nothing. | THE **HUNDREDTH** / TIME: NOTHING |
+| 21 | THE MEMORY | This is neural adaptation. | NEURAL / **ADAPTATION** |
+| 22 | THE MEMORY | Familiar things become invisible. | FAMILIAR BECOMES / **INVISIBLE** |
+| 23 | THE MEMORY | New places build new memories. | NEW PLACES, / NEW **MEMORIES** |
+| 24 | THE MEMORY | And memory is how the brain reads how much time has passed. | MEMORY IS / THE **MEASURE** |
+| 25 | THE TWIST | Here's the twist. | HERE'S / THE **TWIST** |
+| 26 | THE TWIST | People say time slows down in a crash. | TIME SLOWS / IN A **CRASH**? |
+| 27 | THE TWIST | They say the moment stretches out. | THE MOMENT / **STRETCHES** |
+| 28 | THE TWIST | Researchers tested people in a free fall. | TESTED IN / A **FREE FALL** |
+| 29 | THE TWIST | They measured how quickly they could see. | HOW QUICKLY / COULD THEY **SEE**? |
+| 30 | THE TWIST | In the moment, nothing got faster. | NOTHING GOT / **FASTER** |
+| 31 | THE TWIST | The eye was not quicker. | THE EYE WAS / NOT **QUICKER** |
+| 32 | THE TWIST | Time only stretched in their memory. | IT STRETCHED / IN **MEMORY** |
+| 33 | THE CONTROLS | So time is not a camera. It is an editor. | NOT A CAMERA. / AN **EDITOR** |
+| 34 | THE CONTROLS | Fear packs moments densely into memory. | FEAR PACKS / MEMORY **DENSE** |
+| 35 | THE CONTROLS | Awe widens the time you feel you have. | AWE **WIDENS** / TIME YOU FEEL |
+| 36 | THE CONTROLS | Novelty makes one week feel like a month. | NOVELTY: ONE / WEEK = A **MONTH** |
+| 37 | THE CONTROLS | Routine makes a whole year collapse. | ROUTINE: A YEAR / **COLLAPSES** |
+| 38 | THE CONTROLS | Stimulants slow the clock. Warmth makes it run faster. | STIMULANTS SLOW, / WARMTH **SPEEDS** |
+| 39 | THE CONTROLS | So a full week needs one thing you have never done. | NEEDS ONE / NEW **THING** |
+| 40 | THE CONTROLS | A new language, a cold sea, a strange city. | NEW LANGUAGE, / COLD SEA, / STRANGE **CITY** |
+| 41 | THE ANSWER | Every new thing adds a frame to a longer film. | A LONGER / **FILM** |
+| 42 | THE ANSWER | You cannot slow the clock. | CAN'T SLOW / THE **CLOCK** |
+| 43 | THE ANSWER | But you can stretch the memory. | STRETCH THE / **MEMORY** |
+| 44 | THE ANSWER | The years will pass at the same speed. | THE YEARS PASS / AT THE SAME / **SPEED** |
+| 45 | THE ANSWER | What changes is how much of them you can still remember. | HOW MUCH YOU / STILL **REMEMBER** |
+| 46 | THE ANSWER | So maybe the question is not how to get more time. | NOT HOW TO GET / MORE **TIME** |
+| 47 | THE ANSWER | It is which you want more of. | WHICH YOU / WANT **MORE** |
+| 48 | THE ANSWER | The years, or the summers? | THE YEARS, / OR THE **SUMMERS**? |
+
+در تصویر قسمت ۶: ستون چپ (۹۰ تا ۹۹۰ پیکسل) تایپوگرافی متحرک با تیتر فصل در بالا (`0X / 06 — TITLE`) و نوار پیشرفت نارنجی در لبه‌ی بالا؛ ستون راست یک «شبکه‌ی زندگی» است: ۸۰ سال × ۱۲ ماه (۹۶۰ خانه) که سال‌های زندگی‌شده‌اش با سن پر می‌شوند (در فصل ۱ سن ۱۲ است و در ۱۰ تا ۱۳ تا ۵۵ می‌رود، در ۴۱ تا ۴۶ از ۵۵ به ۸۰ می‌رسد) و خانه‌های نارنجی مهمان سه ماه تابستان هر سال‌اند؛ خط‌های فصل‌های مساوی ریشه‌ی دوم (سال‌های ۱، ۴، ۹، ۱۶، ۲۵، ۳۶، ۴۹، ۶۴) در ۱۴ می‌آیند و تا ۱۷ می‌روند؛ سال‌های بعد از ۱۸ در ۱۷ تا ۲۱ کم‌رنگ می‌شوند (حافظه). پنل کنار شبکه: در فصل ۱ و ۶ یک ربع‌دایره‌ی چرخان نارنجی (سال / تابستان)، در فصل ۲ یک برش دایره‌ای که با `360/age` کوچک می‌شود (همان سال، کسر کوچک‌تر زندگی)، در فصل ۳ ده میله‌ی چگالی حافظه، در فصل ۴ ساعت شنی که در ۲۸ تا ۳۲ خالی می‌شود، در فصل ۵ چهار نوار لغزنده با برچسب‌های FEAR / AWE / NEW / HEAT.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -229,6 +289,8 @@ npx remotion render OctopusHearts out/octopus-hearts.mp4
 npx remotion render StomachShort out/stomach-short.mp4
 node scripts/generate-voice.mjs hearts
 node scripts/generate-voice.mjs stomach
+node scripts/generate-voice.mjs long
+npx remotion render TimeLong out/time-long.mp4
 ```
 
 ## ساختار / Structure
@@ -243,6 +305,11 @@ node scripts/generate-voice.mjs stomach
 - `src/stomach/timeline.ts` — خواندن ضربه‌های قسمت ۳ و مدت آن
 - `src/stomach/StomachShort.tsx` — کامپوزیشن قسمت ۳
 - `src/stomach/components/Stomach.tsx` — معده‌ی قسمت ۳: لایه‌ی موکوس، اسید، باکتری و قرص‌ها
+- `src/long/narration.json` — روایت قسمت ۶ (۴۸ ضربه، ۶ فصل)، متن روی صفحه و زمان‌بندی
+- `src/long/timeline.ts` — خواندن ضربه‌های قسمت ۶، فصل هر ضربه، مدت (حدود ۱۳۶ ثانیه) و اندازه‌ی افقی
+- `src/long/TimeLong.tsx` — کامپوزیشن قسمت ۶ (1920×1080)
+- `src/long/frames.tsx` — کاغذ، دوربین و تایپوگرافی افقی قسمت ۶ (تیتر فصل و نوار پیشرفت)
+- `src/long/components/Stage.tsx` — صحنه‌ی قسمت ۶: شبکه‌ی ۸۰ سال × ۱۲ ماه، خانه‌های تابستان و پنل هر فصل (برش سن، میله‌های حافظه، ساعت شنی، لغزنده‌ها)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
 - `src/fonts.ts` — بارگذاری فونت Anton با `FontFace` و `delayRender`
@@ -251,13 +318,14 @@ node scripts/generate-voice.mjs stomach
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
 - `public/voice/hearts/` — روایت یکسره و تک‌خطی‌های قسمت ۲
 - `public/voice/stomach/` — روایت یکسره و تک‌خطی‌های قسمت ۳
+- `public/voice/long/` — روایت یکسره (۴۸ خط) قسمت ۶
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception.

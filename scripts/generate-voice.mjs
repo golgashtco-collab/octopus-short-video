@@ -47,6 +47,11 @@ const videos = {
     voice: "public/voice/wrinkle",
     pauseBefore: { "11": 1.0, "20": 0.8 },
   },
+  long: {
+    narration: "src/long/narration.json",
+    voice: "public/voice/long",
+    pauseBefore: { "09": 0.8, "17": 0.8, "25": 1.2, "33": 0.8, "41": 0.8, "48": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

@@ -4,6 +4,8 @@ import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { IceShort } from "./ice/IceShort";
 import { ICE_FRAMES } from "./ice/timeline";
+import { TimeLong } from "./long/TimeLong";
+import { LONG_FRAMES } from "./long/timeline";
 import { OctopusShort } from "./OctopusShort";
 import { StomachShort } from "./stomach/StomachShort";
 import { STOMACH_FRAMES } from "./stomach/timeline";
@@ -53,6 +55,14 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
+      />
+      <Composition
+        id="TimeLong"
+        component={TimeLong}
+        durationInFrames={LONG_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
       />
     </>
   );
