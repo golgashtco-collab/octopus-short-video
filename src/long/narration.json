@@ -2,337 +2,483 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.79,
+    "end": 1.66,
     "text": "Think of a summer from when you were ten.",
-    "screen": ["A SUMMER", "AT *TEN*"]
+    "screen": [
+      "A SUMMER",
+      "AT *TEN*"
+    ]
   },
   {
     "id": "02",
-    "start": 2.91,
-    "end": 5.08,
+    "start": 1.78,
+    "end": 3.72,
     "text": "Three months felt like a whole lifetime.",
-    "screen": ["THREE MONTHS", "A *LIFETIME*"]
+    "screen": [
+      "THREE MONTHS",
+      "A *LIFETIME*"
+    ]
   },
   {
     "id": "03",
-    "start": 5.2,
-    "end": 8.61,
+    "start": 3.84,
+    "end": 7.92,
     "text": "Every day was a new street, a new game, a new smell.",
-    "screen": ["NEW STREET,", "NEW GAME,", "NEW *SMELL*"]
+    "screen": [
+      "NEW STREET,",
+      "NEW GAME,",
+      "NEW *SMELL*"
+    ]
   },
   {
     "id": "04",
-    "start": 8.73,
-    "end": 11.21,
+    "start": 8.04,
+    "end": 9.98,
     "text": "Now a single year vanishes in a week.",
-    "screen": ["ONE YEAR", "*VANISHES*"]
+    "screen": [
+      "ONE YEAR",
+      "*VANISHES*"
+    ]
   },
   {
     "id": "05",
-    "start": 11.33,
-    "end": 13.5,
+    "start": 10.1,
+    "end": 11.42,
     "text": "A week at forty is a blink.",
-    "screen": ["A WEEK", "AT *FORTY*"]
+    "screen": [
+      "A WEEK",
+      "AT *FORTY*"
+    ]
   },
   {
     "id": "06",
-    "start": 13.62,
-    "end": 15.79,
+    "start": 11.54,
+    "end": 13.39,
     "text": "But the clocks are exactly the same.",
-    "screen": ["THE SAME", "*CLOCKS*"]
+    "screen": [
+      "THE SAME",
+      "*CLOCKS*"
+    ]
   },
   {
     "id": "07",
-    "start": 15.91,
-    "end": 18.39,
+    "start": 13.51,
+    "end": 15.19,
     "text": "An hour is still an hour. So what changed?",
-    "screen": ["SO WHAT", "*CHANGED*?"]
+    "screen": [
+      "SO WHAT",
+      "*CHANGED*?"
+    ]
   },
   {
     "id": "08",
-    "start": 18.51,
-    "end": 19.13,
+    "start": 15.31,
+    "end": 15.79,
     "text": "You did.",
-    "screen": ["*YOU* DID"]
+    "screen": [
+      "*YOU* DID"
+    ]
   },
   {
     "id": "09",
-    "start": 20.25,
-    "end": 23.66,
+    "start": 16.59,
+    "end": 20.17,
     "text": "Psychologists agree on one thing: time seems to speed up with age.",
-    "screen": ["TIME SPEEDS UP", "WITH *AGE*"]
+    "screen": [
+      "TIME SPEEDS UP",
+      "WITH *AGE*"
+    ]
   },
   {
     "id": "10",
-    "start": 23.78,
-    "end": 27.19,
+    "start": 20.29,
+    "end": 23.58,
     "text": "One old model says each year is weighed against all your years.",
-    "screen": ["WEIGHED AGAINST", "YOUR *LIFE*"]
+    "screen": [
+      "WEIGHED AGAINST",
+      "YOUR *LIFE*"
+    ]
   },
   {
     "id": "11",
-    "start": 27.31,
-    "end": 30.72,
+    "start": 23.7,
+    "end": 26.89,
     "text": "A day is one four-thousandth of the life of an eleven-year-old.",
-    "screen": ["ONE DAY,", "ONE *4000TH*"]
+    "screen": [
+      "ONE DAY,",
+      "ONE *4000TH*"
+    ]
   },
   {
     "id": "12",
-    "start": 30.84,
-    "end": 33.94,
+    "start": 27.01,
+    "end": 29.55,
     "text": "And one twenty-thousandth of the life of a fifty-five-year-old.",
-    "screen": ["ONE *20000TH*"]
+    "screen": [
+      "ONE *20000TH*"
+    ]
   },
   {
     "id": "13",
-    "start": 34.06,
-    "end": 36.54,
+    "start": 29.67,
+    "end": 32.05,
     "text": "So the same year feels five times faster.",
-    "screen": ["FIVE TIMES", "*FASTER*"]
+    "screen": [
+      "FIVE TIMES",
+      "*FASTER*"
+    ]
   },
   {
     "id": "14",
-    "start": 36.66,
-    "end": 40.38,
+    "start": 32.17,
+    "end": 36.2,
     "text": "Another model says time runs with the square root of your age.",
-    "screen": ["THE SQUARE ROOT", "OF YOUR *AGE*"]
+    "screen": [
+      "THE SQUARE ROOT",
+      "OF YOUR *AGE*"
+    ]
   },
   {
     "id": "15",
-    "start": 40.5,
-    "end": 43.91,
+    "start": 36.32,
+    "end": 42.27,
     "text": "It divides a life into equal chapters: one, four, nine, sixteen.",
-    "screen": ["ONE, FOUR,", "NINE, *SIXTEEN*"]
+    "screen": [
+      "ONE, FOUR,",
+      "NINE, *SIXTEEN*"
+    ]
   },
   {
     "id": "16",
-    "start": 44.03,
-    "end": 46.82,
+    "start": 42.39,
+    "end": 45.49,
     "text": "Both models agree on the direction. Later feels faster.",
-    "screen": ["LATER FEELS", "*FASTER*"]
+    "screen": [
+      "LATER FEELS",
+      "*FASTER*"
+    ]
   },
   {
     "id": "17",
-    "start": 47.94,
-    "end": 50.42,
+    "start": 46.29,
+    "end": 48.04,
     "text": "Here is what the brain is really doing.",
-    "screen": ["WHAT THE BRAIN", "REALLY *DOES*"]
+    "screen": [
+      "WHAT THE BRAIN",
+      "REALLY *DOES*"
+    ]
   },
   {
     "id": "18",
-    "start": 50.54,
-    "end": 52.71,
+    "start": 48.16,
+    "end": 49.67,
     "text": "It skips what it can already predict.",
-    "screen": ["IT SKIPS", "THE *PREDICTED*"]
+    "screen": [
+      "IT SKIPS",
+      "THE *PREDICTED*"
+    ]
   },
   {
     "id": "19",
-    "start": 52.83,
-    "end": 55.62,
+    "start": 49.79,
+    "end": 52.12,
     "text": "The first time you drive, every turn is new.",
-    "screen": ["THE FIRST TIME,", "EVERY TURN", "IS *NEW*"]
+    "screen": [
+      "THE FIRST TIME,",
+      "EVERY TURN",
+      "IS *NEW*"
+    ]
   },
   {
     "id": "20",
-    "start": 55.74,
-    "end": 57.6,
+    "start": 52.24,
+    "end": 53.9,
     "text": "The hundredth time, you remember nothing.",
-    "screen": ["THE *HUNDREDTH*", "TIME: NOTHING"]
+    "screen": [
+      "THE *HUNDREDTH*",
+      "TIME: NOTHING"
+    ]
   },
   {
     "id": "21",
-    "start": 57.72,
-    "end": 58.96,
+    "start": 54.02,
+    "end": 55.87,
     "text": "This is neural adaptation.",
-    "screen": ["NEURAL", "*ADAPTATION*"]
+    "screen": [
+      "NEURAL",
+      "*ADAPTATION*"
+    ]
   },
   {
     "id": "22",
-    "start": 59.08,
-    "end": 60.63,
+    "start": 55.99,
+    "end": 57.6,
     "text": "Familiar things become invisible.",
-    "screen": ["FAMILIAR BECOMES", "*INVISIBLE*"]
+    "screen": [
+      "FAMILIAR BECOMES",
+      "*INVISIBLE*"
+    ]
   },
   {
     "id": "23",
-    "start": 60.75,
-    "end": 62.3,
+    "start": 57.72,
+    "end": 59.23,
     "text": "New places build new memories.",
-    "screen": ["NEW PLACES,", "NEW *MEMORIES*"]
+    "screen": [
+      "NEW PLACES,",
+      "NEW *MEMORIES*"
+    ]
   },
   {
     "id": "24",
-    "start": 62.42,
-    "end": 66.14,
+    "start": 59.35,
+    "end": 62.59,
     "text": "And memory is how the brain reads how much time has passed.",
-    "screen": ["MEMORY IS", "THE *MEASURE*"]
+    "screen": [
+      "MEMORY IS",
+      "THE *MEASURE*"
+    ]
   },
   {
     "id": "25",
-    "start": 67.46,
-    "end": 68.39,
+    "start": 63.79,
+    "end": 64.46,
     "text": "Here's the twist.",
-    "screen": ["HERE'S", "THE *TWIST*"]
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
   },
   {
     "id": "26",
-    "start": 68.51,
-    "end": 70.99,
+    "start": 64.58,
+    "end": 67.29,
     "text": "People say time slows down in a crash.",
-    "screen": ["TIME SLOWS", "IN A *CRASH*?"]
+    "screen": [
+      "TIME SLOWS",
+      "IN A *CRASH*?"
+    ]
   },
   {
     "id": "27",
-    "start": 71.11,
-    "end": 72.97,
+    "start": 67.41,
+    "end": 68.95,
     "text": "They say the moment stretches out.",
-    "screen": ["THE MOMENT", "*STRETCHES*"]
+    "screen": [
+      "THE MOMENT",
+      "*STRETCHES*"
+    ]
   },
   {
     "id": "28",
-    "start": 73.09,
-    "end": 75.57,
+    "start": 69.07,
+    "end": 71.35,
     "text": "Researchers tested people in a free fall.",
-    "screen": ["TESTED IN", "A *FREE FALL*"]
+    "screen": [
+      "TESTED IN",
+      "A *FREE FALL*"
+    ]
   },
   {
     "id": "29",
-    "start": 75.69,
-    "end": 77.86,
+    "start": 71.47,
+    "end": 74.09,
     "text": "They measured how quickly they could see.",
-    "screen": ["HOW QUICKLY", "COULD THEY *SEE*?"]
+    "screen": [
+      "HOW QUICKLY",
+      "COULD THEY *SEE*?"
+    ]
   },
   {
     "id": "30",
-    "start": 77.98,
-    "end": 80.15,
+    "start": 74.21,
+    "end": 75.75,
     "text": "In the moment, nothing got faster.",
-    "screen": ["NOTHING GOT", "*FASTER*"]
+    "screen": [
+      "NOTHING GOT",
+      "*FASTER*"
+    ]
   },
   {
     "id": "31",
-    "start": 80.27,
-    "end": 81.82,
+    "start": 75.87,
+    "end": 76.9,
     "text": "The eye was not quicker.",
-    "screen": ["THE EYE WAS", "NOT *QUICKER*"]
+    "screen": [
+      "THE EYE WAS",
+      "NOT *QUICKER*"
+    ]
   },
   {
     "id": "32",
-    "start": 81.94,
-    "end": 83.8,
+    "start": 77.02,
+    "end": 78.65,
     "text": "Time only stretched in their memory.",
-    "screen": ["IT STRETCHED", "IN *MEMORY*"]
+    "screen": [
+      "IT STRETCHED",
+      "IN *MEMORY*"
+    ]
   },
   {
     "id": "33",
-    "start": 84.92,
-    "end": 88.02,
+    "start": 79.45,
+    "end": 81.71,
     "text": "So time is not a camera. It is an editor.",
-    "screen": ["NOT A CAMERA.", "AN *EDITOR*"]
+    "screen": [
+      "NOT A CAMERA.",
+      "AN *EDITOR*"
+    ]
   },
   {
     "id": "34",
-    "start": 88.14,
-    "end": 90.31,
+    "start": 81.83,
+    "end": 84.37,
     "text": "Fear packs moments densely into memory.",
-    "screen": ["FEAR PACKS", "MEMORY *DENSE*"]
+    "screen": [
+      "FEAR PACKS",
+      "MEMORY *DENSE*"
+    ]
   },
   {
     "id": "35",
-    "start": 90.43,
-    "end": 93.22,
+    "start": 84.49,
+    "end": 86.91,
     "text": "Awe widens the time you feel you have.",
-    "screen": ["AWE *WIDENS*", "TIME YOU FEEL"]
+    "screen": [
+      "AWE *WIDENS*",
+      "TIME YOU FEEL"
+    ]
   },
   {
     "id": "36",
-    "start": 93.34,
-    "end": 95.82,
+    "start": 87.03,
+    "end": 89.31,
     "text": "Novelty makes one week feel like a month.",
-    "screen": ["NOVELTY: ONE", "WEEK = A *MONTH*"]
+    "screen": [
+      "NOVELTY: ONE",
+      "WEEK = A *MONTH*"
+    ]
   },
   {
     "id": "37",
-    "start": 95.94,
-    "end": 97.8,
+    "start": 89.43,
+    "end": 91.57,
     "text": "Routine makes a whole year collapse.",
-    "screen": ["ROUTINE: A YEAR", "*COLLAPSES*"]
+    "screen": [
+      "ROUTINE: A YEAR",
+      "*COLLAPSES*"
+    ]
   },
   {
     "id": "38",
-    "start": 97.92,
-    "end": 100.71,
+    "start": 91.69,
+    "end": 94.38,
     "text": "Stimulants slow the clock. Warmth makes it run faster.",
-    "screen": ["STIMULANTS SLOW,", "WARMTH *SPEEDS*"]
+    "screen": [
+      "STIMULANTS SLOW,",
+      "WARMTH *SPEEDS*"
+    ]
   },
   {
     "id": "39",
-    "start": 100.83,
-    "end": 104.24,
+    "start": 94.5,
+    "end": 97.72,
     "text": "So a full week needs one thing you have never done.",
-    "screen": ["NEEDS ONE", "NEW *THING*"]
+    "screen": [
+      "NEEDS ONE",
+      "NEW *THING*"
+    ]
   },
   {
     "id": "40",
-    "start": 104.36,
-    "end": 107.15,
+    "start": 97.84,
+    "end": 101.61,
     "text": "A new language, a cold sea, a strange city.",
-    "screen": ["NEW LANGUAGE,", "COLD SEA,", "STRANGE *CITY*"]
+    "screen": [
+      "NEW LANGUAGE,",
+      "COLD SEA,",
+      "STRANGE *CITY*"
+    ]
   },
   {
     "id": "41",
-    "start": 108.27,
-    "end": 111.37,
+    "start": 102.41,
+    "end": 105.34,
     "text": "Every new thing adds a frame to a longer film.",
-    "screen": ["A LONGER", "*FILM*"]
+    "screen": [
+      "A LONGER",
+      "*FILM*"
+    ]
   },
   {
     "id": "42",
-    "start": 111.49,
-    "end": 113.04,
+    "start": 105.46,
+    "end": 106.54,
     "text": "You cannot slow the clock.",
-    "screen": ["CAN'T SLOW", "THE *CLOCK*"]
+    "screen": [
+      "CAN'T SLOW",
+      "THE *CLOCK*"
+    ]
   },
   {
     "id": "43",
-    "start": 113.16,
-    "end": 115.02,
+    "start": 106.66,
+    "end": 108.03,
     "text": "But you can stretch the memory.",
-    "screen": ["STRETCH THE", "*MEMORY*"]
+    "screen": [
+      "STRETCH THE",
+      "*MEMORY*"
+    ]
   },
   {
     "id": "44",
-    "start": 115.14,
-    "end": 117.62,
+    "start": 108.15,
+    "end": 110.17,
     "text": "The years will pass at the same speed.",
-    "screen": ["THE YEARS PASS", "AT THE SAME", "*SPEED*"]
+    "screen": [
+      "THE YEARS PASS",
+      "AT THE SAME",
+      "*SPEED*"
+    ]
   },
   {
     "id": "45",
-    "start": 117.74,
-    "end": 121.15,
+    "start": 110.29,
+    "end": 113.51,
     "text": "What changes is how much of them you can still remember.",
-    "screen": ["HOW MUCH YOU", "STILL *REMEMBER*"]
+    "screen": [
+      "HOW MUCH YOU",
+      "STILL *REMEMBER*"
+    ]
   },
   {
     "id": "46",
-    "start": 121.27,
-    "end": 124.68,
+    "start": 113.63,
+    "end": 115.67,
     "text": "So maybe the question is not how to get more time.",
-    "screen": ["NOT HOW TO GET", "MORE *TIME*"]
+    "screen": [
+      "NOT HOW TO GET",
+      "MORE *TIME*"
+    ]
   },
   {
     "id": "47",
-    "start": 124.8,
-    "end": 126.97,
+    "start": 115.79,
+    "end": 117.25,
     "text": "It is which you want more of.",
-    "screen": ["WHICH YOU", "WANT *MORE*"]
+    "screen": [
+      "WHICH YOU",
+      "WANT *MORE*"
+    ]
   },
   {
     "id": "48",
-    "start": 127.89,
-    "end": 129.44,
+    "start": 118.05,
+    "end": 119.87,
     "text": "The years, or the summers?",
-    "screen": ["THE YEARS,", "OR THE *SUMMERS*?"]
+    "screen": [
+      "THE YEARS,",
+      "OR THE *SUMMERS*?"
+    ]
   }
 ]
