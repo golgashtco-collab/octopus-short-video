@@ -19,6 +19,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۰ | چرا آلومینیوم زنگ نمی‌زند / why aluminium never rusts | [`video/metal-short.mp4`](video/metal-short.mp4) | `MetalShort` | `stills/metal-*.png` |
 | ۱۱ | چرا برگ‌ها در پاییز رنگ عوض می‌کنند / why leaves change colour in autumn | [`video/autumn-short.mp4`](video/autumn-short.mp4) | `AutumnShort` | `stills/autumn-*.png` |
 | ۱۲ | چرا غروب سرخ است / why sunsets turn red | [`video/sunset-short.mp4`](video/sunset-short.mp4) | `SunsetShort` | `stills/sunset-*.png` |
+| ۱۳ | چرا می‌خوابیم / why we sleep (long film, 16:9, ۷ دقیقه) | [`video/sleep-long.mp4`](video/sleep-long.mp4) | `SleepLong` | `stills/sleeplong-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -402,6 +403,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۱۲: خورشید نارنجی سمت راست و یک نوار آسمان فیروزه‌ای بالای صحنه؛ در ۰۳–۰۶ پرتوی کرم کوتاه از خورشید به سمت چپ می‌آید و نقطه‌های فیروزه‌ای از آن به بالا پراکنده می‌شوند و نوار آسمان پررنگ می‌شود؛ در ۰۸–۰۹ پرتو بلندتر می‌شود، سرخ روشن می‌شود و هاله‌ی نارنجی دور خورشید بزرگ می‌شود و آسمان کم‌رنگ می‌شود؛ در ۱۳ یک دسته‌ی فیروزه‌ای «دور ریخته‌شده» بالای صحنه می‌نشیند؛ در ۱۶ نقطه‌های مرکبی گرد و دود روی پرتو می‌آیند؛ در ۱۷ کوه آتش‌فشان مرکبی با دود نارنجی گوشه‌ی پایین ظاهر می‌شود.
 
+## قسمت ۱۳: چرا می‌خوابیم / Episode 13: why we sleep (long film)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک کوتاه‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه، حدود ۸ دقیقه. منبع: ویکی‌پدیا «Sleep»، «Circadian rhythm»، «Glymphatic system»، «Sleep deprivation» و «Sleep and memory» — دو سیستم خواب (فشار خانگی adenosine که در بیداری جمع می‌شود و کافئین گیرنده‌ی آن را می‌بندد؛ ساعت شبانه‌روزی با هسته‌ی سوپراکیاسماتیک که با نور آبی از چشم تنظیم می‌شود و ملاتونین غده‌ی پینئال را کنترل می‌کند)؛ چرخه‌های ۹۰ دقیقه‌ای N1/N2/N3/REM، چهار تا شش بار در شب؛ خواب عمیق برای آزادسازی هورمون رشد و بازسازی و خواب REM برای حافظه‌ی رویه‌ای و رؤیا؛ سیستم گلایمفاتیک که در خواب عمیق باز می‌شود و زائدات از جمله آمیلوئید بتا را می‌شوید؛ تثبیت حافظه با بازپخش هیپوکامپ در قشر در حین موج‌های آهسته و دوک‌ها؛ شلی عضلانی (آتونیا) در REM و فلج خواب؛ کرونوتایپ‌ها و جابه‌جایی دو ساعته‌ی نوجوان‌ها و نتایج بهتر با شروع دیرتر مدرسه؛ محرومیت از خواب و رکورد ۱۱ روز بیداری؛ خواب نیم‌کره‌ای دلفین‌ها و خواب کوتاه زرافه‌ها؛ و توصیه‌های ۷ تا ۹ ساعت خواب برای بزرگسالان با بیداری ثابت، اتاق تاریک و خنک و قطع کافئین بعد از ظهر.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE QUESTION | You will spend about twenty-five years of your life asleep and unconscious. | TWENTY-FIVE YEARS / COMPLETELY **UNCONSCIOUS** |
+| 02 | THE QUESTION | That is roughly a third of everything you will ever do. | A THIRD OF / EVERYTHING YOU **DO** |
+| 03 | THE QUESTION | And yet you have probably never asked what it is for. | NEVER ASKED / WHAT IT IS **FOR** |
+| 04 | THE QUESTION | You see, sleep is not rest, and your body does not need it. | SLEEP IS / NOT **REST** |
+| 05 | THE QUESTION | Your muscles rest perfectly well while you lie on a sofa. | THE MUSCLES REST / WHILE YOU **LIE** STILL |
+| 06 | THE QUESTION | But one organ goes offline for eight hours every night. | ONE ORGAN GOES / **OFFLINE** EIGHT HOURS |
+| 07 | THE QUESTION | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | THE QUESTION | You lose consciousness on purpose, and you do it every night. | YOU LOSE IT / ON **PURPOSE** |
+| 09 | THE QUESTION | It is tightly controlled, and it can kill you if it goes wrong. | TIGHTLY CONTROLLED — / AND IT CAN **KILL** |
+| 10 | THE QUESTION | So what is your brain doing for all those hours? | WHAT IS THE BRAIN / DOING ALL **NIGHT**? |
+| 11 | THE QUESTION | And why does it shut itself down at all? | WHY SHUT IT / DOWN AT **ALL**? |
+| 12 | THE QUESTION | And the answer is not what it looks like. | NOT WHAT IT / **LOOKS** LIKE |
+| 13 | THE QUESTION | Every animal sleeps, and every one of them can die without it. | EVERY ANIMAL / SLEEPS — AND / CAN **DIE** WITHOUT IT |
+| 14 | THE QUESTION | So tonight, while you sleep, something is being repaired. | SOMETHING IS / BEING **REPAIRED** |
+| 15 | THE PRESSURE | You see, there are two separate systems that make you sleep. | TWO SEPARATE / SYSTEMS **DECIDE** |
+| 16 | THE PRESSURE | The first is pressure, and it builds up while you are awake. | THE PRESSURE / BUILDS **ALL DAY** |
+| 17 | THE PRESSURE | Every hour awake, a chemical called adenosine climbs in your brain. | A CHEMICAL / **ADENOSINE** CLIMBS |
+| 18 | THE PRESSURE | It gathers in the cortex and slows your brain cells down. | IT SLOWS YOUR / BRAIN CELLS **DOWN** |
+| 19 | THE PRESSURE | The more it builds, the more sleep pressure you carry. | THE MORE PRESSURE, / THE MORE **SLEEP** |
+| 20 | THE PRESSURE | Caffeine blocks the receptor where adenosine would land. | CAFFEINE BLOCKS / THE **RECEPTOR** |
+| 21 | THE PRESSURE | So coffee hides the tiredness, not the pressure underneath. | COFFEE HIDES / THE **TIREDNESS** |
+| 22 | THE PRESSURE | And when it wears off, all of that debt comes back. | WHEN IT WEARS OFF, / THE **DEBT** RETURNS |
+| 23 | THE PRESSURE | About half of the caffeine you drink is still there after five hours. | HALF-LIFE: ABOUT / FIVE **HOURS** |
+| 24 | THE PRESSURE | So an afternoon coffee is still there at midnight. | AFTERNOON COFFEE / IS **STILL** THERE |
+| 25 | THE PRESSURE | And sleep pressure cannot be argued away. | THE PRESSURE CANNOT / BE **ARGUED** AWAY |
+| 26 | THE PRESSURE | You can only sleep it off, hour for hour. | YOU CAN ONLY / SLEEP IT **OFF** |
+| 27 | THE PRESSURE | Sleep pressure is not a feeling. It is a molecule. | NOT A FEELING: / A **MOLECULE** |
+| 28 | THE PRESSURE | And in the morning, it has been washed out. | IN THE MORNING, / IT IS **WASHED** OUT |
+| 29 | THE CLOCK | But pressure is only half of the story. | ONLY HALF / OF THE **STORY** |
+| 30 | THE CLOCK | The second system is a clock, and it is set every morning. | A CLOCK, SET / EVERY **MORNING** |
+| 31 | THE CLOCK | It sits in the brain and is called the circadian rhythm. | THE CIRCADIAN / **RHYTHM** |
+| 32 | THE CLOCK | Light hits your eye and resets it forward every day. | LIGHT RESETS / THE CLOCK **FORWARD** |
+| 33 | THE CLOCK | Not any light: special cells detect blue light, not brightness. | SPECIAL CELLS SEE / BLUE **LIGHT** |
+| 34 | THE CLOCK | They tell the pineal gland to stop making melatonin. | THE PINEAL GLAND / STOPS **MELATONIN** |
+| 35 | THE CLOCK | Melatonin is the dark signal that opens the gate to sleep. | MELATONIN IS / THE **DARK** SIGNAL |
+| 36 | THE CLOCK | So if it is dark at the right time, your clock resets. | RIGHT DARK, RIGHT / TIME: THE **CLOCK** RESETS |
+| 37 | THE CLOCK | And your body temperature dips with it. | BODY TEMPERATURE / **DIPS** WITH IT |
+| 38 | THE CLOCK | And cortisol rises before you wake. | CORTISOL RISES / BEFORE YOU **WAKE** |
+| 39 | THE CLOCK | But a blue screen at midnight pushes that clock late. | BLUE SCREENS / PUSH IT **LATE** |
+| 40 | THE CLOCK | So the clock is not set by when you slept last night. | THE CLOCK IS NOT / SET BY **LAST** NIGHT |
+| 41 | THE CLOCK | Jet lag is the clock and the light disagreeing. | JET LAG: / CLOCK AND **LIGHT** DISAGREE |
+| 42 | THE CLOCK | And night shifts set your clock at the wrong hour. | NIGHT SHIFTS SET / THE CLOCK **WRONG** |
+| 43 | THE STAGES | You see, sleep is not one thing. It is a cycle of stages. | SLEEP IS NOT / ONE **THING** |
+| 44 | THE STAGES | Every cycle takes about ninety minutes, and then it repeats. | EVERY CYCLE / ABOUT **NINETY** MINUTES |
+| 45 | THE STAGES | It starts with light sleep, stage one, where you drift. | LIGHT SLEEP: / STAGE **ONE** |
+| 46 | THE STAGES | Stage two takes about half of your night. | STAGE TWO TAKES / HALF THE **NIGHT** |
+| 47 | THE STAGES | Then deep sleep: slow waves, growth, and repair. | DEEP SLEEP: / SLOW WAVES, / **GROWTH**, REPAIR |
+| 48 | THE STAGES | And then REM sleep, where your eyes move fast. | THEN REM: / EYES **MOVE** FAST |
+| 49 | THE STAGES | Four to six cycles is a good night. | FOUR TO SIX CYCLES / IS A **GOOD** NIGHT |
+| 50 | THE STAGES | Early in the night you get more deep sleep. | EARLY NIGHT: / MORE **DEEP** SLEEP |
+| 51 | THE STAGES | Towards morning, REM takes more space. | TOWARDS MORNING: / REM TAKES **MORE** SPACE |
+| 52 | THE STAGES | Wake in the middle of deep sleep, and you feel terrible. | WAKE IN DEEP SLEEP: / FEEL **TERRIBLE** |
+| 53 | THE STAGES | And wake at the end of REM, and you feel fine. | WAKE AT THE END OF / REM: FEEL **FINE** |
+| 54 | THE STAGES | So the stages are the shape of the night. | THE STAGES ARE / THE **SHAPE** OF NIGHT |
+| 55 | THE STAGES | The first half of the night is for the body. | FIRST HALF: / FOR THE **BODY** |
+| 56 | THE STAGES | The last half is for memory and dreams. | THE LAST HALF: / FOR **MEMORY** AND DREAMS |
+| 57 | THE TWIST | Here's the twist. | HERE'S / THE **TWIST** |
+| 58 | THE TWIST | That restoration is not for your body. It is for your brain. | NOT FOR THE BODY; / FOR THE **BRAIN** |
+| 59 | THE TWIST | In deep sleep, the fluid around your brain opens wide. | THE FLUID AROUND IT / **OPENS WIDE** |
+| 60 | THE TWIST | The glymphatic system, a cleaning pathway, starts to flush. | THE **GLYMPHATIC** / SYSTEM FLUSHES |
+| 61 | THE TWIST | Brain cells make waste all day, including a protein called amyloid. | A PROTEIN CALLED / **AMYLOID** |
+| 62 | THE TWIST | During deep sleep, that waste is washed away. | DURING DEEP SLEEP: / WASTE **WASHED** AWAY |
+| 63 | THE TWIST | The same protein is one of the plaques seen in Alzheimer's. | THE SAME PROTEIN / IS SEEN IN **ALZHEIMER**'S |
+| 64 | THE TWIST | So your brain spends a third of its life cleaning. | A THIRD OF LIFE / SPENT **CLEANING** |
+| 65 | THE TWIST | And your body is almost completely paralysed. | THE BODY IS ALMOST / **PARALYSED** |
+| 66 | THE TWIST | The brainstem switches the muscles off. | THE BRAINSTEM SWITCHES / THE MUSCLES **OFF** |
+| 67 | THE TWIST | So you cannot act out your dreams. | SO YOU CANNOT ACT / OUT YOUR **DREAMS** |
+| 68 | THE TWIST | And the same switch that opens the cleaning closes the body. | THE SAME SWITCH / OPENS THE **CLEANING** |
+| 69 | THE TWIST | And the flow is driven by slow waves and pulses. | DRIVEN BY SLOW / WAVES AND **PULSES** |
+| 70 | THE TWIST | Sleep pills can get in the way of the flush. | SLEEP PILLS CAN / BLOCK THE **FLUSH** |
+| 71 | THE MEMORY | But it does one more thing, and it is not cleaning. | IT DOES ONE / MORE **THING** |
+| 72 | THE MEMORY | Sleep builds the memory of the day you just had. | SLEEP BUILDS THE / MEMORY OF **TODAY** |
+| 73 | THE MEMORY | The day's experiences replay in deep sleep. | THE DAY'S / **EXPERIENCES** REPLAY |
+| 74 | THE MEMORY | Your hippocampus replays them to your cortex. | THE HIPPOCAMPUS / REPLAYS TO THE / **CORTEX** |
+| 75 | THE MEMORY | Slow waves and spindles carry them into lasting stores. | SLOW WAVES AND / SPINDLES **CARRY** THEM |
+| 76 | THE MEMORY | So you practice, then sleep, and then you can do it. | PRACTICE, THEN SLEEP, / THEN YOU **CAN** |
+| 77 | THE MEMORY | That is why a skill needs a night, not just a lesson. | A SKILL NEEDS / A **NIGHT** |
+| 78 | THE MEMORY | And procedural memory grows in late REM. | PROCEDURAL MEMORY / GROWS IN **REM** |
+| 79 | THE MEMORY | Whereas facts and places need the slow waves of deep sleep. | FACTS AND PLACES / NEED **SLOW** WAVES |
+| 80 | THE MEMORY | And that is why you should sleep before the exam. | SLEEP BEFORE / THE **EXAM** |
+| 81 | THE MEMORY | The night before is already too late. | THE NIGHT BEFORE / IS ALREADY TOO **LATE** |
+| 82 | THE MEMORY | And that is why sleep is the price of learning. | SLEEP IS THE / PRICE OF **LEARNING** |
+| 83 | THE MEMORY | And the brain only keeps what it replayed. | ONLY KEEPS WHAT / IS **REPLAYED** |
+| 84 | THE MEMORY | So memory is not stored by studying harder. | NOT STORED BY / STUDYING **HARDER** |
+| 85 | THE DREAM | Now the strange part, and the part you remember. | NOW THE PART / YOU **REMEMBER** |
+| 86 | THE DREAM | You dream for about two hours every night. | YOU DREAM FOR / TWO **HOURS** EVERY NIGHT |
+| 87 | THE DREAM | Dreams are made in REM, while the cortex is awake. | DREAMS ARE MADE / IN **REM** |
+| 88 | THE DREAM | Your eyes move, and your cortex fires like it is awake. | EYES MOVE, CORTEX / FIRES LIKE **AWAKE** |
+| 89 | THE DREAM | But the body is switched off: it is called atonia. | THE BODY IS / **OFF**: ATONIA |
+| 90 | THE DREAM | Half awake inside REM, and that is sleep paralysis. | HALF AWAKE IN REM / IS **SLEEP PARALYSIS** |
+| 91 | THE DREAM | So the monster on your chest is a locked body. | THE MONSTER IS / A **LOCKED** BODY |
+| 92 | THE DREAM | And the old woman in the corner is your room firing early. | THE OLD WOMAN / IS YOUR **ROOM** |
+| 93 | THE DREAM | Most dreams fade within minutes of waking. | DREAMS FADE / WITHIN **MINUTES** |
+| 94 | THE DREAM | And you forget almost all of them. | ALMOST ALL OF THEM / **FORGOTTEN** |
+| 95 | THE DREAM | But you can train yourself to remember them. | YOU CAN **TRAIN** / TO REMEMBER THEM |
+| 96 | THE DREAM | And a dream journal works better than a screen. | A **JOURNAL** BEATS / A SCREEN |
+| 97 | THE DREAM | Lucid dreamers can signal with their eyes. | LUCID DREAMERS / SIGNAL WITH **EYES** |
+| 98 | THE DREAM | And some people even talk in their sleep. | SOME PEOPLE TALK / IN THEIR **SLEEP** |
+| 99 | THE NIGHT OWLS | But we do not all sleep the same way. | WE DO NOT ALL / SLEEP THE **SAME** WAY |
+| 100 | THE NIGHT OWLS | Your clock is set at birth, and by the light of your mornings. | THE CLOCK IS SET / BY YOUR **MORNINGS** |
+| 101 | THE NIGHT OWLS | The early birds and the night owls are called chronotypes. | EARLY BIRDS AND / NIGHT OWLS: / **CHRONOTYPES** |
+| 102 | THE NIGHT OWLS | And teenagers shift later by about two hours. | TEENAGERS SHIFT / ABOUT TWO **HOURS** LATER |
+| 103 | THE NIGHT OWLS | Their biology says get up late, and we send them to school early. | THEIR BIOLOGY SAYS / GET UP **LATE** |
+| 104 | THE NIGHT OWLS | So they lose sleep nearly every single weekday. | THEY LOSE SLEEP / EVERY **SINGLE** WEEKDAY |
+| 105 | THE NIGHT OWLS | And in districts that started later, attendance rose and grades improved. | LATER START TIMES / IMPROVED **GRADES** |
+| 106 | THE NIGHT OWLS | Because a tired teenager is not a lazy teenager. | A TIRED TEENAGER / IS NOT A **LAZY** ONE |
+| 107 | THE NIGHT OWLS | And their clock is already at its worst in the morning. | THE CLOCK IS / AT ITS **WORST** THEN |
+| 108 | THE NIGHT OWLS | So they are not being difficult, they are being shifted. | NOT **DIFFICULT** — / JUST SHIFTED |
+| 109 | THE NIGHT OWLS | And the same is true of every night-shift worker. | AND SO DOES EVERY / **NIGHT** SHIFT |
+| 110 | THE NIGHT OWLS | And of every one of us on Monday. | AND EVERY ONE / OF US ON **MONDAY** |
+| 111 | THE NIGHT OWLS | Some of us are forced into the wrong clock every week. | FORCED INTO / THE **WRONG** CLOCK |
+| 112 | THE NIGHT OWLS | And a late clock is still a body clock. | A LATE CLOCK / IS STILL A **BODY** CLOCK |
+| 113 | THE CRASH | Now the strange part: what happens when you do not sleep? | WHAT HAPPENS / WITHOUT **SLEEP**? |
+| 114 | THE CRASH | Seventeen hours awake is a car crash waiting for a driver. | SEVENTEEN HOURS / AWAKE: **IMPAIRED** |
+| 115 | THE CRASH | One large study compared it to a small amount of alcohol. | COMPARED TO / A SMALL AMOUNT / OF **ALCOHOL** |
+| 116 | THE CRASH | Around 0.05 percent, which is the legal limit in many places. | AROUND 0.05 PERCENT / THE **LEGAL** LIMIT |
+| 117 | THE CRASH | You miss things, and you notice less than you think. | YOU MISS THINGS / AND **NOTICE** LESS |
+| 118 | THE CRASH | Your brain falls asleep for two seconds while you are awake. | THE BRAIN FALLS / ASLEEP WHILE **AWAKE** |
+| 119 | THE CRASH | Those two seconds are the ones that crash the car. | TWO SECONDS / THAT **CRASH** THE CAR |
+| 120 | THE CRASH | The record holder stayed awake eleven days. | THE RECORD: / ELEVEN DAYS **AWAKE** |
+| 121 | THE CRASH | He recovered with about a day of sleep. | RECOVERED WITH / ABOUT A **DAY** OF SLEEP |
+| 122 | THE CRASH | So the debt was paid back, night by night. | PAID BACK NIGHT / BY **NIGHT** |
+| 123 | THE CRASH | And there is no way to store sleep in advance. | NO WAY TO / **STORE** SLEEP |
+| 124 | THE CRASH | Or to pay it off once and be done. | OR PAY IT OFF / ONCE AND BE **DONE** |
+| 125 | THE CRASH | So sleep is not a habit you can put off. | NOT A HABIT / YOU CAN **PUT** OFF |
+| 126 | THE CRASH | And your brain pays for a late night at the wheel. | A LATE NIGHT / IS PAID FOR / AT THE **WHEEL** |
+| 127 | THE ANIMALS | But the weirdest sleep is in the sea. | THE WEIRDEST SLEEP / IS IN THE **SEA** |
+| 128 | THE ANIMALS | Dolphins sleep with only half a brain. | DOLPHINS SLEEP / WITH HALF A **BRAIN** |
+| 129 | THE ANIMALS | The other half swims and watches the water. | THE OTHER HALF / SWIMS AND **WATCHES** |
+| 130 | THE ANIMALS | They swim with one eye open, one closed. | ONE EYE **OPEN**, / ONE EYE CLOSED |
+| 131 | THE ANIMALS | Giraffes sleep about thirty minutes a day. | GIRAFFES: THIRTY / **MINUTES** A DAY |
+| 132 | THE ANIMALS | Bats sleep more than twenty hours a day. | BATS: MORE THAN / TWENTY **HOURS** A DAY |
+| 133 | THE ANIMALS | Some birds sleep while they are gliding. | SOME BIRDS SLEEP / WHILE **GLIDING** |
+| 134 | THE ANIMALS | So sleep is not a human weakness. | SLEEP IS NOT / A **HUMAN** WEAKNESS |
+| 135 | THE ANIMALS | And the brain always needs a nightly reset. | THE BRAIN NEEDS / A **NIGHTLY** RESET |
+| 136 | THE ANIMALS | And this has been going on for hundreds of millions of years. | HUNDREDS OF MILLIONS / OF **YEARS** |
+| 137 | THE ANIMALS | And the first eyes on Earth were made for the first sleep. | THE FIRST EYES / THE FIRST **SLEEP** |
+| 138 | THE ANIMALS | So the ancestors of everything slept, and we do too. | THE ANCESTORS / ALL SLEPT **TOO** |
+| 139 | THE ANIMALS | It is older than every creature that has eyes. | OLDER THAN EVERY / CREATURE WITH **EYES** |
+| 140 | THE ANIMALS | And it has never needed to be learned. | NEVER NEEDED / TO BE **LEARNED** |
+| 141 | THE COST | Which brings us to tonight, and what one night costs. | WHAT DOES ONE / LOST NIGHT **COST**? |
+| 142 | THE COST | Most adults need seven to nine hours. | SEVEN TO NINE / HOURS FOR **ADULTS** |
+| 143 | THE COST | Too little sleep is linked to heart disease and weight gain. | TOO LITTLE SLEEP, / MORE **HEART** DISEASE |
+| 144 | THE COST | And too much sleep is linked to stroke. | TOO MUCH SLEEP / AND **STROKE** |
+| 145 | THE COST | Long naps make you wake up groggy. | LONG NAPS MAKE / YOU WAKE UP **GROGGY** |
+| 146 | THE COST | A short nap hides a few minutes, but not the debt. | A SHORT NAP DOES / NOT PAY THE **DEBT** |
+| 147 | THE COST | And a regular routine beats any pill. | A ROUTINE BEATS / ANY **PILL** |
+| 148 | THE COST | Keep the same wake time, even on weekends. | THE SAME WAKE TIME, / EVEN ON **WEEKENDS** |
+| 149 | THE COST | Keep the room dark, cool, and quiet. | DARK, COOL, / AND **QUIET** |
+| 150 | THE COST | And cut caffeine after noon. | CUT CAFFEINE / AFTER **NOON** |
+| 151 | THE COST | And that will change your memory tomorrow. | IT CHANGES YOUR / MEMORY **TOMORROW** |
+| 152 | THE COST | And the man who keeps the same wake time is the one who remembers more. | THE SAME WAKE TIME / IS THE WHOLE **TRICK** |
+| 153 | THE COST | So one night is not a payment, it is a repair. | ONE NIGHT IS / A **REPAIR** |
+| 154 | THE COST | And a body clock running late cannot be cheated. | THE CLOCK CANNOT / BE **CHEATED** |
+| 155 | THE ANSWER | So what does all this mean for tonight? | WHAT DOES IT MEAN / FOR **TONIGHT**? |
+| 156 | THE ANSWER | It means you cannot skip it, and you cannot store it. | YOU CANNOT SKIP / IT OR **STORE** IT |
+| 157 | THE ANSWER | You can only borrow it one night at a time. | YOU CAN ONLY / BORROW IT ONE / NIGHT AT A **TIME** |
+| 158 | THE ANSWER | And every night your brain is repaired and reset. | REPAIRED AND / RESET **EVERY** NIGHT |
+| 159 | THE ANSWER | That is the price of learning and memory. | THE PRICE OF / **LEARNING** AND MEMORY |
+| 160 | THE ANSWER | So a third of your life is not wasted. | A THIRD OF LIFE / IS NOT **WASTED** |
+| 161 | THE ANSWER | It is the part where the day is paid for. | THE PART WHERE / THE DAY IS **PAID** FOR |
+| 162 | THE ANSWER | And tonight is the third that pays for tomorrow. | THE THIRD THAT / PAYS FOR **TOMORROW** |
+| 163 | THE ANSWER | So is sleep the wasted third of your life? | THE WASTED / THIRD OF LIFE? |
+| 164 | THE ANSWER | Or is it the third that makes the other two worth having? | THE THIRD THAT / MAKES IT ALL / **WORTH** HAVING |
+| 165 | THE ANSWER | And one night is not a debt you can carry, it is a house you rebuild. | NOT A DEBT: / A **HOUSE** YOU REBUILD |
+| 166 | THE ANSWER | So tonight, when you sleep, you are learning how to remember tomorrow. | YOU ARE LEARNING / HOW TO **REMEMBER** |
+| 167 | THE ANSWER | You are not wasting tonight. You are building tomorrow. | NOT WASTING IT — / BUILDING **TOMORROW** |
+| 168 | THE ANSWER | And a third of your life is a third of your memory. | A THIRD OF LIFE / IS A THIRD OF / YOUR **MEMORY** |
+
+در تصویر این فیلم: ستون چپ تایپوگرافی متحرک با برچسب فصل در بالا و نوار پیشرفت نارنجی؛ پنل راست نمودار «هیپنوگرام» یک شب خواب است: پنج خط افقی برای مراحل AWAKE، REM، N1، N2، N3 با برچسب‌های آنتون، محور زمانی ۲۳:۰۰ تا ۰۷:۰۰، نوارهای نارنجی پنجره‌های REM، و خط پله‌ای مرکبی که با پیشرفت ویدیو از بیداری به N1 و N2 و N3 و REM در پنج چرخه‌ی ۹۶ دقیقه‌ای می‌رود و نقطه‌ی نارنجی «الآن» سرش را نشان می‌دهد؛ خواب عمیق در چرخه‌های اول بیشتر است و REM در چرخه‌های آخر.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -514,6 +692,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/sunset/timeline.ts` — خواندن ضربه‌های قسمت ۱۲ و مدت آن
 - `src/sunset/SunsetShort.tsx` — کامپوزیشن قسمت ۱۲
 - `src/sunset/components/Sunset.tsx` — غروب قسمت ۱۲: خورشید، پرتو، پراکندگی آبی، آسمان، گرد و غبار و آتش‌فشان
+- `src/sleeplong/narration.json` — روایت فیلم بلند قسمت ۱۳ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/sleeplong/timeline.ts` — فصل‌های فیلم بلند، مدت (حدود ۸ دقیقه) و اندازه‌ی افقی
+- `src/sleeplong/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم بلند خواب
+- `src/sleeplong/components/SleepStage.tsx` — هیپنوگرام شب: مرحله‌های AWAKE، REM، N1، N2، N3 و پنج چرخه‌ی ۹۶ دقیقه‌ای
+- `src/sleeplong/SleepLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۳ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -523,7 +706,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -536,8 +719,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/metal/` — روایت یکسره و تک‌خطی‌های قسمت ۱۰
 - `public/voice/autumn/` — روایت یکسره و تک‌خطی‌های قسمت ۱۱
 - `public/voice/sunset/` — روایت یکسره و تک‌خطی‌های قسمت ۱۲
+- `public/voice/sleeplong/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۳
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory.

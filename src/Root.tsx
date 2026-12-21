@@ -18,6 +18,8 @@ import { OnionShort } from "./onion/OnionShort";
 import { ONION_FRAMES } from "./onion/timeline";
 import { PopcornShort } from "./popcorn/PopcornShort";
 import { POPCORN_FRAMES } from "./popcorn/timeline";
+import { SleepLong } from "./sleeplong/SleepLong";
+import { SLEEP_FRAMES } from "./sleeplong/timeline";
 import { StomachShort } from "./stomach/StomachShort";
 import { STOMACH_FRAMES } from "./stomach/timeline";
 import { SunsetShort } from "./sunset/SunsetShort";
@@ -116,6 +118,14 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
+      />
+      <Composition
+        id="SleepLong"
+        component={SleepLong}
+        durationInFrames={SLEEP_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
       />
       <Composition
         id="TimeLong"
