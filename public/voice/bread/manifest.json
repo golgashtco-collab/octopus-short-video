@@ -1,0 +1,84 @@
+{
+  "lines": {
+    "10": {
+      "text": "Warm, it is fresh. Cold, it is hard.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "Toasting adds no water.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "It relaxes the starch back into order.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "So the fix only lasts while it is warm.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "Cool it down, and it hardens again.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "Freeze it fresh, and it works.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "For centuries, stale bread was the recipe.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "Bread soup, bread pudding, French toast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "It was never ruined.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "So is it old — or rearranged?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "Stale bread is not dry. It is rearranged.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "You see, bread does not just dry out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "The water inside it moves.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "It leaves the centre and walks to the crust.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Meanwhile, the starch recrystallises.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "Its molecules realign and lock together.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Now the strange part.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "Toast a slice, and it goes soft again.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "Sixty degrees, and the crystals melt.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
