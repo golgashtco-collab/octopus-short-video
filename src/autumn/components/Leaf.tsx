@@ -9,24 +9,26 @@ const LEAF =
 
 /** The yellows and oranges that were in the leaf all summer, under the green. */
 const CAROTENOIDS = [
-  { x: -80, y: 130, r: 10 },
-  { x: 60, y: 100, r: 12 },
-  { x: -20, y: 210, r: 9 },
-  { x: 110, y: 220, r: 11 },
-  { x: -110, y: 280, r: 10 },
-  { x: 30, y: 330, r: 12 },
-  { x: 120, y: 380, r: 9 },
-  { x: -70, y: 420, r: 11 },
+  { x: 510, y: 1010, r: 9 },
+  { x: 570, y: 1020, r: 10 },
+  { x: 472, y: 1080, r: 10 },
+  { x: 615, y: 1075, r: 9 },
+  { x: 458, y: 1140, r: 11 },
+  { x: 628, y: 1130, r: 10 },
+  { x: 482, y: 1210, r: 10 },
+  { x: 605, y: 1230, r: 9 },
+  { x: 500, y: 1290, r: 11 },
+  { x: 584, y: 1300, r: 9 },
 ];
 
 /** The brand new reds, made in autumn from sugar left in the leaf. */
 const REDS = [
-  { x: -90, y: 170, r: 15 },
-  { x: 36, y: 240, r: 19 },
-  { x: -30, y: 350, r: 17 },
-  { x: 96, y: 320, r: 14 },
-  { x: -112, y: 410, r: 13 },
-  { x: 58, y: 140, r: 12 },
+  { x: 492, y: 1098, r: 15 },
+  { x: 590, y: 1106, r: 18 },
+  { x: 472, y: 1178, r: 16 },
+  { x: 616, y: 1184, r: 14 },
+  { x: 502, y: 1256, r: 17 },
+  { x: 580, y: 1262, r: 13 },
 ];
 
 const FALLEN = [
@@ -136,8 +138,8 @@ export const Leaf: React.FC = () => {
         {CAROTENOIDS.map((d, i) => (
           <circle
             key={i}
-            cx={CX + d.x}
-            cy={1150 + d.y}
+            cx={d.x}
+            cy={d.y}
             r={d.r}
             fill={C.cream}
             opacity={0.35 + 0.55 * reveal}
@@ -154,15 +156,10 @@ export const Leaf: React.FC = () => {
               }
               return (
                 <g key={i} opacity={show}>
+                  <circle cx={d.x} cy={d.y} r={d.r} fill={C.ink} />
                   <circle
-                    cx={CX + d.x}
-                    cy={1150 + d.y}
-                    r={d.r}
-                    fill={C.ink}
-                  />
-                  <circle
-                    cx={CX + d.x}
-                    cy={1150 + d.y}
+                    cx={d.x}
+                    cy={d.y}
                     r={d.r + 6}
                     fill="none"
                     stroke={C.cream}
@@ -173,13 +170,7 @@ export const Leaf: React.FC = () => {
             })
           : null}
 
-        <circle
-          cx={CX}
-          cy={1150 + 120}
-          r={12}
-          fill={C.cream}
-          opacity={sugar}
-        />
+        <circle cx={CX} cy={1245} r={12} fill={C.cream} opacity={sugar} />
 
         {back > 0.01
           ? [0, 1, 2].map((i) => {
