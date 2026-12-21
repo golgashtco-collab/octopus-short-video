@@ -11,7 +11,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-22.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -65,33 +65,24 @@ jobs:
         run: |
           rm -f stills/*.png
           mkdir -p stills
-          for f in $(node -e "const n=require('./src/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still OctopusShort "stills/frame-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/hearts/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still OctopusHearts "stills/hearts-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/stomach/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still StomachShort "stills/stomach-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/ice/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still IceShort "stills/ice-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/wrinkle/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still WrinkleShort "stills/wrinkle-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/long/narration.json');const ids=['01','09','17','25','33','41','48'];console.log(ids.map(id=>{const l=n.find(x=>x.id===id);return Math.round((l.start+Math.min(2.6,(l.end-l.start)*0.6))*30)}).join(' '))"); do
-            npx remotion still TimeLong "stills/long-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/popcorn/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still PopcornShort "stills/popcorn-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/onion/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still OnionShort "stills/onion-$f.png" --frame=$f --image-format=png
-          done
-          for f in $(node -e "const n=require('./src/bread/narration.json');console.log(n.map(l=>Math.round((l.start+Math.min(1.2,(l.end-l.start)*0.6))*30)).join(' '))"); do
-            npx remotion still BreadShort "stills/bread-$f.png" --frame=$f --image-format=png
-          done
+          stills() {
+            comp="$1"
+            prefix="$2"
+            narr="$3"
+            beats="$4"
+            for f in $(node scripts/still-frames.mjs "$narr" "$beats"); do
+              npx remotion still "$comp" "stills/$prefix-$f.png" --frame=$f --image-format=png
+            done
+          }
+          stills OctopusShort frame src/narration.json 01,07,11,15,20
+          stills OctopusHearts hearts src/hearts/narration.json 01,07,11,15,20
+          stills StomachShort stomach src/stomach/narration.json 01,07,11,15,20
+          stills IceShort ice src/ice/narration.json 01,07,11,15,20
+          stills WrinkleShort wrinkle src/wrinkle/narration.json 01,07,11,15,20
+          stills TimeLong long src/long/narration.json 01,09,17,25,33,41,48
+          stills PopcornShort popcorn src/popcorn/narration.json 01,07,11,15,20
+          stills OnionShort onion src/onion/narration.json 01,07,11,15,20
+          stills BreadShort bread src/bread/narration.json 01,07,11,15,20
 
       - name: Render the channel logo and banner
         run: |
