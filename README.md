@@ -15,6 +15,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۶ | چرا زمان با سن تندتر می‌گذرد / why time feels faster as you get older | [`video/time-long.mp4`](video/time-long.mp4) | `TimeLong` | `stills/long-*.png` |
 | ۷ | چرا ذرت بوداده می‌ترکد / why popcorn pops | [`video/popcorn-short.mp4`](video/popcorn-short.mp4) | `PopcornShort` | `stills/popcorn-*.png` |
 | ۸ | چرا پیاز اشک‌مان می‌اندازد / why onions make you cry | [`video/onion-short.mp4`](video/onion-short.mp4) | `OnionShort` | `stills/onion-*.png` |
+| ۹ | چرا نان بیات می‌شود و تست برش می‌دهد / why bread goes stale and toast fixes it | [`video/bread-short.mp4`](video/bread-short.mp4) | `BreadShort` | `stills/bread-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -282,6 +283,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۸: یک پیاز با پوست مرکبی و حلقه‌های کرم و مرکز فیروزه‌ای وسط صحنه و دو چشم بالای آن که همیشه به پیاز نگاه می‌کنند؛ در ۰۴ پیاز با یک برش نارنجی به دو نیم می‌شود و نیمه‌ها جدا می‌شوند؛ از ۰۴ نقطه‌های نارنجی گاز از محل برش به سمت چشم‌ها بالا می‌روند؛ در ۰۸ خط‌های زیگزاگ نارنجی دور چشم‌ها می‌آیند (تحریک عصب) و در ۰۹ سه قطره‌ی فیروزه‌ای از هر چشم می‌ریزد و گاز محو می‌شود؛ در ۱۰–۱۴ یک حلقه‌ی نقطه‌چین نارنجی دور پیاز باز می‌شود (مثل سپر گاز) و نقطه‌های گاز دور آن می‌چرخند؛ در ۱۵ نقش‌های برفی فیروزه‌ای دور پیاز می‌آیند، در ۱۶ یک لایه‌ی آب فیروزه‌ای پایین صحنه را می‌گیرد (بریدن زیر آب)، در ۱۷ شعله‌های نارنجی زیر پیاز و رنگ گرم روی آن می‌آید (پختن)، و در ۱۸ دوباره قطره‌های آرام از چشم‌ها می‌ریزد بی‌آنکه گازی باشد.
 
+## قسمت ۹: چرا نان بیات می‌شود / Episode 9: why bread goes stale
+
+همان ساختار و همان صدا و موزیک؛ ۱۲۵ کلمه. منبع: ویکی‌پدیا «Staling» — بیات شدن فقط خشک شدن نیست؛ رطوبت از درون به پوسته می‌رود و نشاسته ژلاتینه‌زدایی و بازبلورین می‌شود (مولکول‌های آمیلوز و آمیلوپکتین دوباره مرتب می‌شوند)؛ نان درست بالای صفر درجه سریع‌تر بیات می‌شود و یخچال آن را سریع‌تر بیات می‌کند؛ نان بیات را می‌شود با گرم کردن تا ۶۰ درجه دوباره تا حدی تازه کرد؛ نان تازه‌ی فریزشده هم خوب باز می‌شود؛ پختن رطوبتی اضافه نمی‌کند و فقط بلورهای نشاسته را بازمی‌کند؛ پوسته‌ی بیات را قرن‌ها برای سوپ نان، پودینگ و تست فرانسه به کار می‌بردند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | Stale bread is not dry. It is rearranged. | STALE BREAD IS / NOT **DRY** |
+| 02 | You see, bread does not just dry out. | IT DOES NOT / JUST **DRY** OUT |
+| 03 | The water inside it moves. | THE WATER / **MOVES** |
+| 04 | It leaves the centre and walks to the crust. | FROM THE CENTRE, / TO THE **CRUST** |
+| 05 | Meanwhile, the starch recrystallises. | THE STARCH / **RECRYSTALLISES** |
+| 06 | Its molecules realign and lock together. | THE MOLECULES / **LOCK** TOGETHER |
+| 07 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | Toast a slice, and it goes soft again. | TOAST A SLICE: / IT GOES **SOFT** |
+| 09 | Sixty degrees, and the crystals melt. | SIXTY DEGREES: / THE CRYSTALS **MELT** |
+| 10 | Warm, it is fresh. Cold, it is hard. | WARM: FRESH / COLD: **HARD** |
+| 11 | Here's the twist. | HERE'S / THE **TWIST** |
+| 12 | Toasting adds no water. | TOASTING ADDS / NO **WATER** |
+| 13 | It relaxes the starch back into order. | IT RELAXES THE / STARCH BACK / INTO **ORDER** |
+| 14 | So the fix only lasts while it is warm. | THE FIX ONLY / LASTS WHILE / IT IS **WARM** |
+| 15 | Cool it down, and it hardens again. | COOL IT DOWN, / IT HARDENS **AGAIN** |
+| 16 | Freeze it fresh, and it works. | FREEZE IT FRESH: / IT **WORKS** |
+| 17 | For centuries, stale bread was the recipe. | STALE BREAD WAS / THE **RECIPE** |
+| 18 | Bread soup, bread pudding, French toast. | BREAD SOUP, / BREAD PUDDING, / FRENCH **TOAST** |
+| 19 | It was never ruined. | IT WAS NEVER / **RUINED** |
+| 20 | So is it old — or rearranged? | OLD — OR JUST / **REARRANGED**? |
+
+در تصویر قسمت ۹: یک برش نان با پوسته‌ی مرکبی و مغز کرم وسط صحنه؛ شش نقطه‌ی فیروزه‌ای آب در مغز که در ۰۳ تا ۰۴ به سمت پوسته می‌روند و در ۰۵ محو می‌شوند؛ هشت جفت خط مرکبی (بلور نشاسته) در ۰۵–۰۶ ظاهر می‌شوند؛ در ۰۸–۰۹ شعله‌های نارنجی زیر نان و رنگ گرم روی آن می‌آید و بلورها آب می‌شوند؛ در ۱۲ سه قطره‌ی آب از بالا به پوسته می‌رسند و برمی‌گردند (رطوبتی اضافه نمی‌شود)؛ در ۱۵ با سرد شدن بلورها برمی‌گردند؛ در ۱۶ نقش‌های برفی فیروزه‌ای دور نان؛ و در ۱۷–۱۸ سه غذای بیات (کاسه‌ی سوپ نان، پودینگ، تست فرانسه) پایین صحنه.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -378,6 +408,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/onion/timeline.ts` — خواندن ضربه‌های قسمت ۸ و مدت آن
 - `src/onion/OnionShort.tsx` — کامپوزیشن قسمت ۸
 - `src/onion/components/Onion.tsx` — پیاز قسمت ۸: برش، گاز اشک‌آور، چشم‌ها و اشک‌ها
+- `src/bread/narration.json` — روایت قسمت ۹، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/bread/timeline.ts` — خواندن ضربه‌های قسمت ۹ و مدت آن
+- `src/bread/BreadShort.tsx` — کامپوزیشن قسمت ۹
+- `src/bread/components/Bread.tsx` — نان قسمت ۹: پوسته، آب، بلورهای نشاسته، گرما و نان‌های بیات
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -387,7 +421,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -396,8 +430,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/long/` — روایت یکسره (۴۸ خط) قسمت ۶
 - `public/voice/popcorn/` — روایت یکسره و تک‌خطی‌های قسمت ۷
 - `public/voice/onion/` — روایت یکسره و تک‌خطی‌های قسمت ۸
+- `public/voice/bread/` — روایت یکسره و تک‌خطی‌های قسمت ۹
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling.

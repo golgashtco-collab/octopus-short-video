@@ -1,6 +1,8 @@
 import React from "react";
 import { Composition } from "remotion";
 import { BrandBanner, BrandLogo } from "./brand/Brand";
+import { BreadShort } from "./bread/BreadShort";
+import { BREAD_FRAMES } from "./bread/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { IceShort } from "./ice/IceShort";
@@ -73,6 +75,14 @@ export const RemotionRoot: React.FC = () => {
         id="OnionShort"
         component={OnionShort}
         durationInFrames={ONION_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="BreadShort"
+        component={BreadShort}
+        durationInFrames={BREAD_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.23,
+    "text": "Stale bread is not dry. It is rearranged.",
+    "screen": [
+      "STALE BREAD IS",
+      "NOT *DRY*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.35,
+    "end": 6.58,
+    "text": "You see, bread does not just dry out.",
+    "screen": [
+      "IT DOES NOT",
+      "JUST *DRY* OUT"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.7,
+    "end": 8.85,
+    "text": "The water inside it moves.",
+    "screen": [
+      "THE WATER",
+      "*MOVES*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 8.97,
+    "end": 12.56,
+    "text": "It leaves the centre and walks to the crust.",
+    "screen": [
+      "FROM THE CENTRE,",
+      "TO THE *CRUST*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 12.68,
+    "end": 14.47,
+    "text": "Meanwhile, the starch recrystallises.",
+    "screen": [
+      "THE STARCH",
+      "*RECRYSTALLISES*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 14.59,
+    "end": 17.1,
+    "text": "Its molecules realign and lock together.",
+    "screen": [
+      "THE MOLECULES",
+      "*LOCK* TOGETHER"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 17.72,
+    "end": 19.51,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 19.63,
+    "end": 22.86,
+    "text": "Toast a slice, and it goes soft again.",
+    "screen": [
+      "TOAST A SLICE:",
+      "IT GOES *SOFT*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 22.98,
+    "end": 25.49,
+    "text": "Sixty degrees, and the crystals melt.",
+    "screen": [
+      "SIXTY DEGREES:",
+      "THE CRYSTALS *MELT*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 25.61,
+    "end": 28.84,
+    "text": "Warm, it is fresh. Cold, it is hard.",
+    "screen": [
+      "WARM: FRESH",
+      "COLD: *HARD*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.96,
+    "end": 31.39,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 31.51,
+    "end": 33.3,
+    "text": "Toasting adds no water.",
+    "screen": [
+      "TOASTING ADDS",
+      "NO *WATER*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 33.42,
+    "end": 36.29,
+    "text": "It relaxes the starch back into order.",
+    "screen": [
+      "IT RELAXES THE",
+      "STARCH BACK",
+      "INTO *ORDER*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 36.41,
+    "end": 40.0,
+    "text": "So the fix only lasts while it is warm.",
+    "screen": [
+      "THE FIX ONLY",
+      "LASTS WHILE",
+      "IT IS *WARM*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 40.12,
+    "end": 42.99,
+    "text": "Cool it down, and it hardens again.",
+    "screen": [
+      "COOL IT DOWN,",
+      "IT HARDENS *AGAIN*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 43.11,
+    "end": 45.26,
+    "text": "Freeze it fresh, and it works.",
+    "screen": [
+      "FREEZE IT FRESH:",
+      "IT *WORKS*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 45.38,
+    "end": 48.25,
+    "text": "For centuries, stale bread was the recipe.",
+    "screen": [
+      "STALE BREAD WAS",
+      "THE *RECIPE*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 48.37,
+    "end": 50.88,
+    "text": "Bread soup, bread pudding, French toast.",
+    "screen": [
+      "BREAD SOUP,",
+      "BREAD PUDDING,",
+      "FRENCH *TOAST*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 51.0,
+    "end": 53.15,
+    "text": "It was never ruined.",
+    "screen": [
+      "IT WAS NEVER",
+      "*RUINED*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 54.07,
+    "end": 56.58,
+    "text": "So is it old — or rearranged?",
+    "screen": [
+      "OLD — OR JUST",
+      "*REARRANGED*?"
+    ]
+  }
+]
