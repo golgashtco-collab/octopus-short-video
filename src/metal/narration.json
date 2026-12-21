@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.51,
+    "end": 1.54,
     "text": "This metal is burning right now.",
     "screen": [
       "THIS METAL IS",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 2.63,
-    "end": 4.78,
+    "start": 1.66,
+    "end": 3.17,
     "text": "You see, aluminium loves oxygen.",
     "screen": [
       "ALUMINIUM LOVES",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 4.9,
-    "end": 7.41,
+    "start": 3.29,
+    "end": 5.74,
     "text": "A new oxide skin forms instantly.",
     "screen": [
       "A NEW OXIDE SKIN",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 7.53,
-    "end": 11.12,
+    "start": 5.86,
+    "end": 8,
     "text": "It is a few billionths of a metre thick.",
     "screen": [
       "A FEW BILLIONTHS",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 11.24,
-    "end": 14.47,
+    "start": 8.12,
+    "end": 10.45,
     "text": "It is hard, and seals the metal tight.",
     "screen": [
       "HARD — AND THE",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 14.59,
-    "end": 17.1,
+    "start": 10.57,
+    "end": 12.15,
     "text": "Scratch it, and the skin heals.",
     "screen": [
       "SCRATCH IT:",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 17.72,
-    "end": 19.51,
+    "start": 12.65,
+    "end": 13.59,
     "text": "Now the strange part.",
     "screen": [
       "NOW THE",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 19.63,
-    "end": 21.06,
+    "start": 13.71,
+    "end": 15.08,
     "text": "Aluminium never rusts.",
     "screen": [
       "ALUMINIUM NEVER",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 21.18,
-    "end": 24.05,
+    "start": 15.2,
+    "end": 17.96,
     "text": "Rust is iron's word. This is sapphire.",
     "screen": [
       "RUST IS IRON'S",
@@ -92,8 +92,8 @@
   },
   {
     "id": "10",
-    "start": 24.17,
-    "end": 27.4,
+    "start": 18.08,
+    "end": 20.24,
     "text": "And as a powder, it is rocket fuel.",
     "screen": [
       "AS A POWDER,",
@@ -102,8 +102,8 @@
   },
   {
     "id": "11",
-    "start": 28.52,
-    "end": 29.95,
+    "start": 21.24,
+    "end": 21.94,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -112,8 +112,8 @@
   },
   {
     "id": "12",
-    "start": 30.07,
-    "end": 33.3,
+    "start": 22.06,
+    "end": 24.65,
     "text": "You call it rust-proof. It is already burnt.",
     "screen": [
       "NOT RUST-PROOF —",
@@ -122,8 +122,8 @@
   },
   {
     "id": "13",
-    "start": 33.42,
-    "end": 35.57,
+    "start": 24.77,
+    "end": 26.04,
     "text": "Its ash is the armour.",
     "screen": [
       "ITS ASH IS",
@@ -132,8 +132,8 @@
   },
   {
     "id": "14",
-    "start": 35.69,
-    "end": 38.2,
+    "start": 26.16,
+    "end": 27.62,
     "text": "Every cut wears a new coat.",
     "screen": [
       "EVERY CUT",
@@ -142,8 +142,8 @@
   },
   {
     "id": "15",
-    "start": 38.32,
-    "end": 41.55,
+    "start": 27.74,
+    "end": 29.78,
     "text": "So a shiny can is the same burning metal.",
     "screen": [
       "A SHINY CAN IS",
@@ -153,8 +153,8 @@
   },
   {
     "id": "16",
-    "start": 41.67,
-    "end": 44.18,
+    "start": 29.9,
+    "end": 31.82,
     "text": "Aeroplanes wear the same armour.",
     "screen": [
       "AEROPLANES WEAR",
@@ -163,8 +163,8 @@
   },
   {
     "id": "17",
-    "start": 44.3,
-    "end": 46.81,
+    "start": 31.94,
+    "end": 33.98,
     "text": "But as a pure powder, it burns in air.",
     "screen": [
       "AS PURE POWDER,",
@@ -173,8 +173,8 @@
   },
   {
     "id": "18",
-    "start": 46.93,
-    "end": 49.44,
+    "start": 34.1,
+    "end": 36.98,
     "text": "Mixed with iron oxide, it welds railway tracks.",
     "screen": [
       "WITH IRON OXIDE,",
@@ -184,8 +184,8 @@
   },
   {
     "id": "19",
-    "start": 49.56,
-    "end": 51.71,
+    "start": 37.1,
+    "end": 38.71,
     "text": "So the oxide you see is not dirt.",
     "screen": [
       "THAT OXIDE IS",
@@ -194,8 +194,8 @@
   },
   {
     "id": "20",
-    "start": 52.63,
-    "end": 55.5,
+    "start": 39.51,
+    "end": 44.38,
     "text": "So is aluminium safe — or is it fire wearing armour?",
     "screen": [
       "SAFE — OR FIRE",
