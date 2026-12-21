@@ -67,6 +67,11 @@ const videos = {
     voice: "public/voice/bread",
     pauseBefore: { "07": 0.5, "11": 1.0, "20": 0.8 },
   },
+  metal: {
+    narration: "src/metal/narration.json",
+    voice: "public/voice/metal",
+    pauseBefore: { "07": 0.5, "11": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

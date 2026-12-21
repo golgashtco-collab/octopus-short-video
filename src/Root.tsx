@@ -9,6 +9,8 @@ import { IceShort } from "./ice/IceShort";
 import { ICE_FRAMES } from "./ice/timeline";
 import { TimeLong } from "./long/TimeLong";
 import { LONG_FRAMES } from "./long/timeline";
+import { MetalShort } from "./metal/MetalShort";
+import { METAL_FRAMES } from "./metal/timeline";
 import { OctopusShort } from "./OctopusShort";
 import { OnionShort } from "./onion/OnionShort";
 import { ONION_FRAMES } from "./onion/timeline";
@@ -83,6 +85,14 @@ export const RemotionRoot: React.FC = () => {
         id="BreadShort"
         component={BreadShort}
         durationInFrames={BREAD_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="MetalShort"
+        component={MetalShort}
+        durationInFrames={METAL_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

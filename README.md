@@ -16,6 +16,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۷ | چرا ذرت بوداده می‌ترکد / why popcorn pops | [`video/popcorn-short.mp4`](video/popcorn-short.mp4) | `PopcornShort` | `stills/popcorn-*.png` |
 | ۸ | چرا پیاز اشک‌مان می‌اندازد / why onions make you cry | [`video/onion-short.mp4`](video/onion-short.mp4) | `OnionShort` | `stills/onion-*.png` |
 | ۹ | چرا نان بیات می‌شود و تست برش می‌دهد / why bread goes stale and toast fixes it | [`video/bread-short.mp4`](video/bread-short.mp4) | `BreadShort` | `stills/bread-*.png` |
+| ۱۰ | چرا آلومینیوم زنگ نمی‌زند / why aluminium never rusts | [`video/metal-short.mp4`](video/metal-short.mp4) | `MetalShort` | `stills/metal-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -312,6 +313,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۹: یک برش نان با پوسته‌ی مرکبی و مغز کرم وسط صحنه؛ شش نقطه‌ی فیروزه‌ای آب در مغز که در ۰۳ تا ۰۴ به سمت پوسته می‌روند و در ۰۵ محو می‌شوند؛ هشت جفت خط مرکبی (بلور نشاسته) در ۰۵–۰۶ ظاهر می‌شوند؛ در ۰۸–۰۹ شعله‌های نارنجی زیر نان و رنگ گرم روی آن می‌آید و بلورها آب می‌شوند؛ در ۱۲ سه قطره‌ی آب از بالا به پوسته می‌رسند و برمی‌گردند (رطوبتی اضافه نمی‌شود)؛ در ۱۵ با سرد شدن بلورها برمی‌گردند؛ در ۱۶ نقش‌های برفی فیروزه‌ای دور نان؛ و در ۱۷–۱۸ سه غذای بیات (کاسه‌ی سوپ نان، پودینگ، تست فرانسه) پایین صحنه.
 
+## قسمت ۱۰: چرا آلومینیوم زنگ نمی‌زند / Episode 10: why aluminium never rusts
+
+همان ساختار و همان صدا و موزیک؛ ۱۲۲ کلمه. منبع: ویکی‌پدیا «Aluminium» — آلومینیوم میل شدید به اکسیژن دارد و در هوا لایه‌ی محافظ اکسید روی سطحش می‌سازد؛ این لایه فقط چند نانومتر (چند میلیاردم متر) ضخامت دارد، سخت است و فلز را از خوردگی می‌بندد؛ با خراش دوباره فوراً ساخته می‌شود؛ زنگ فقط مال آهن است؛ آلومینای همان لایه (کوروندوم) کانی یاقوت کبود است؛ پودر ریز آلومینیوم در هوا می‌سوزد و در سوخت موشک و واکنش ترمیت (با اکسید آهن، جوش دادن ریل) به کار می‌رود؛ اکسید سطحی «کثیفی» نیست، زنگ نزده‌ی همان فلز است.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This metal is burning right now. | THIS METAL IS / BURNING **RIGHT NOW** |
+| 02 | You see, aluminium loves oxygen. | ALUMINIUM LOVES / **OXYGEN** |
+| 03 | A new oxide skin forms instantly. | A NEW OXIDE SKIN / FORMS **INSTANTLY** |
+| 04 | It is a few billionths of a metre thick. | A FEW BILLIONTHS / OF A METRE **THICK** |
+| 05 | It is hard, and seals the metal tight. | HARD — AND THE / METAL IS **SEALED** |
+| 06 | Scratch it, and the skin heals. | SCRATCH IT: / THE SKIN **HEALS** |
+| 07 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | Aluminium never rusts. | ALUMINIUM NEVER / **RUSTS** |
+| 09 | Rust is iron's word. This is sapphire. | RUST IS IRON'S / WORD — THIS IS / **SAPPHIRE** |
+| 10 | And as a powder, it is rocket fuel. | AS A POWDER, / IT IS **ROCKET FUEL** |
+| 11 | Here's the twist. | HERE'S / THE **TWIST** |
+| 12 | You call it rust-proof. It is already burnt. | NOT RUST-PROOF — / **ALREADY BURNT** |
+| 13 | Its ash is the armour. | ITS ASH IS / THE **ARMOUR** |
+| 14 | Every cut wears a new coat. | EVERY CUT / WEARS A **NEW** COAT |
+| 15 | So a shiny can is the same burning metal. | A SHINY CAN IS / THE SAME BURNING / **METAL** |
+| 16 | Aeroplanes wear the same armour. | AEROPLANES WEAR / THE SAME **ARMOUR** |
+| 17 | But as a pure powder, it burns in air. | AS PURE POWDER, / IT **BURNS** |
+| 18 | Mixed with iron oxide, it welds railway tracks. | WITH IRON OXIDE, / IT WELDS RAILWAY / **TRACKS** |
+| 19 | So the oxide you see is not dirt. | THAT OXIDE IS / NOT **DIRT** |
+| 20 | So is aluminium safe — or is it fire wearing armour? | SAFE — OR FIRE / WEARING **ARMOUR**? |
+
+در تصویر قسمت ۱۰: یک ورق آلومینیومی فیروزه‌ای با گوشه‌های گرد وسط صحنه؛ در ۰۱ هاله‌ی نارنجی دورش (سوختن)؛ در ۰۲ نقطه‌های نارنجی اکسیژن از هوا به سطحش می‌رسند و در ۰۳–۰۵ لایه‌ی کرم دور فلز ضخیم می‌شود (پوسته‌ی اکسید و زره سخت با حلقه‌ی نقطه‌چین); در ۰۶ خط خراش مرکبی می‌آید و در ۰۷ لایه دوباره ترمیم می‌شود؛ در ۰۸–۰۹ لکه‌های نارنجی «زنگ» از سطحش برمی‌گردند و در ۰۹ یک یاقوت کبود فیروزه‌ای گوشه‌ی پایین؛ در ۱۰ یک موشک مرکبی با شعله‌ی نارنجی؛ در ۱۲ یک برش فیروزه‌ای (فلز تازه) روی لبه و در ۱۳–۱۴ لایه دوباره رویش می‌گیرد؛ در ۱۵ یک قوطی فیروزه‌ای، در ۱۶ یک هواپیمای مرکبی، در ۱۷ پودر فیروزه‌ای با شعله، و در ۱۸ دو ریل مرکبی با جوش نارنجی.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -412,6 +442,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/bread/timeline.ts` — خواندن ضربه‌های قسمت ۹ و مدت آن
 - `src/bread/BreadShort.tsx` — کامپوزیشن قسمت ۹
 - `src/bread/components/Bread.tsx` — نان قسمت ۹: پوسته، آب، بلورهای نشاسته، گرما و نان‌های بیات
+- `src/metal/narration.json` — روایت قسمت ۱۰، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/metal/timeline.ts` — خواندن ضربه‌های قسمت ۱۰ و مدت آن
+- `src/metal/MetalShort.tsx` — کامپوزیشن قسمت ۱۰
+- `src/metal/components/Metal.tsx` — آلومینیوم قسمت ۱۰: ورق فلز، پوسته‌ی اکسید، اکسیژن، یاقوت کبود، موشک، قوطی، هواپیما، پودر و ریل
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -421,7 +455,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -431,8 +465,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/popcorn/` — روایت یکسره و تک‌خطی‌های قسمت ۷
 - `public/voice/onion/` — روایت یکسره و تک‌خطی‌های قسمت ۸
 - `public/voice/bread/` — روایت یکسره و تک‌خطی‌های قسمت ۹
+- `public/voice/metal/` — روایت یکسره و تک‌خطی‌های قسمت ۱۰
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium.

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.51,
+    "text": "This metal is burning right now.",
+    "screen": [
+      "THIS METAL IS",
+      "BURNING *RIGHT NOW*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 2.63,
+    "end": 4.78,
+    "text": "You see, aluminium loves oxygen.",
+    "screen": [
+      "ALUMINIUM LOVES",
+      "*OXYGEN*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 4.9,
+    "end": 7.41,
+    "text": "A new oxide skin forms instantly.",
+    "screen": [
+      "A NEW OXIDE SKIN",
+      "FORMS *INSTANTLY*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 7.53,
+    "end": 11.12,
+    "text": "It is a few billionths of a metre thick.",
+    "screen": [
+      "A FEW BILLIONTHS",
+      "OF A METRE *THICK*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 11.24,
+    "end": 14.47,
+    "text": "It is hard, and seals the metal tight.",
+    "screen": [
+      "HARD — AND THE",
+      "METAL IS *SEALED*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 14.59,
+    "end": 17.1,
+    "text": "Scratch it, and the skin heals.",
+    "screen": [
+      "SCRATCH IT:",
+      "THE SKIN *HEALS*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 17.72,
+    "end": 19.51,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 19.63,
+    "end": 21.06,
+    "text": "Aluminium never rusts.",
+    "screen": [
+      "ALUMINIUM NEVER",
+      "*RUSTS*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 21.18,
+    "end": 24.05,
+    "text": "Rust is iron's word. This is sapphire.",
+    "screen": [
+      "RUST IS IRON'S",
+      "WORD — THIS IS",
+      "*SAPPHIRE*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 24.17,
+    "end": 27.4,
+    "text": "And as a powder, it is rocket fuel.",
+    "screen": [
+      "AS A POWDER,",
+      "IT IS *ROCKET FUEL*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 28.52,
+    "end": 29.95,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 30.07,
+    "end": 33.3,
+    "text": "You call it rust-proof. It is already burnt.",
+    "screen": [
+      "NOT RUST-PROOF —",
+      "*ALREADY BURNT*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 33.42,
+    "end": 35.57,
+    "text": "Its ash is the armour.",
+    "screen": [
+      "ITS ASH IS",
+      "THE *ARMOUR*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 35.69,
+    "end": 38.2,
+    "text": "Every cut wears a new coat.",
+    "screen": [
+      "EVERY CUT",
+      "WEARS A *NEW* COAT"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 38.32,
+    "end": 41.55,
+    "text": "So a shiny can is the same burning metal.",
+    "screen": [
+      "A SHINY CAN IS",
+      "THE SAME BURNING",
+      "*METAL*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 41.67,
+    "end": 44.18,
+    "text": "Aeroplanes wear the same armour.",
+    "screen": [
+      "AEROPLANES WEAR",
+      "THE SAME *ARMOUR*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 44.3,
+    "end": 46.81,
+    "text": "But as a pure powder, it burns in air.",
+    "screen": [
+      "AS PURE POWDER,",
+      "IT *BURNS*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 46.93,
+    "end": 49.44,
+    "text": "Mixed with iron oxide, it welds railway tracks.",
+    "screen": [
+      "WITH IRON OXIDE,",
+      "IT WELDS RAILWAY",
+      "*TRACKS*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 49.56,
+    "end": 51.71,
+    "text": "So the oxide you see is not dirt.",
+    "screen": [
+      "THAT OXIDE IS",
+      "NOT *DIRT*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 52.63,
+    "end": 55.5,
+    "text": "So is aluminium safe — or is it fire wearing armour?",
+    "screen": [
+      "SAFE — OR FIRE",
+      "WEARING *ARMOUR*?"
+    ]
+  }
+]

@@ -48,6 +48,7 @@ jobs:
           node scripts/generate-voice.mjs popcorn
           node scripts/generate-voice.mjs onion
           node scripts/generate-voice.mjs bread
+          node scripts/generate-voice.mjs metal
 
       - name: Render
         run: |
@@ -60,6 +61,7 @@ jobs:
           npx remotion render PopcornShort out/popcorn-short.mp4
           npx remotion render OnionShort out/onion-short.mp4
           npx remotion render BreadShort out/bread-short.mp4
+          npx remotion render MetalShort out/metal-short.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -83,6 +85,7 @@ jobs:
           stills PopcornShort popcorn src/popcorn/narration.json 01,07,11,15,20
           stills OnionShort onion src/onion/narration.json 01,07,11,15,20
           stills BreadShort bread src/bread/narration.json 01,07,11,15,20
+          stills MetalShort metal src/metal/narration.json 01,07,11,15,20
 
       - name: Render the channel logo and banner
         run: |
