@@ -17,6 +17,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۸ | چرا پیاز اشک‌مان می‌اندازد / why onions make you cry | [`video/onion-short.mp4`](video/onion-short.mp4) | `OnionShort` | `stills/onion-*.png` |
 | ۹ | چرا نان بیات می‌شود و تست برش می‌دهد / why bread goes stale and toast fixes it | [`video/bread-short.mp4`](video/bread-short.mp4) | `BreadShort` | `stills/bread-*.png` |
 | ۱۰ | چرا آلومینیوم زنگ نمی‌زند / why aluminium never rusts | [`video/metal-short.mp4`](video/metal-short.mp4) | `MetalShort` | `stills/metal-*.png` |
+| ۱۱ | چرا برگ‌ها در پاییز رنگ عوض می‌کنند / why leaves change colour in autumn | [`video/autumn-short.mp4`](video/autumn-short.mp4) | `AutumnShort` | `stills/autumn-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -342,6 +343,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۱۰: یک ورق آلومینیومی فیروزه‌ای با گوشه‌های گرد وسط صحنه؛ در ۰۱ هاله‌ی نارنجی دورش (سوختن)؛ در ۰۲ نقطه‌های نارنجی اکسیژن از هوا به سطحش می‌رسند و در ۰۳–۰۵ لایه‌ی کرم دور فلز ضخیم می‌شود (پوسته‌ی اکسید و زره سخت با حلقه‌ی نقطه‌چین); در ۰۶ خط خراش مرکبی می‌آید و در ۰۷ لایه دوباره ترمیم می‌شود؛ در ۰۸–۰۹ لکه‌های نارنجی «زنگ» از سطحش برمی‌گردند و در ۰۹ یک یاقوت کبود فیروزه‌ای گوشه‌ی پایین؛ در ۱۰ یک موشک مرکبی با شعله‌ی نارنجی؛ در ۱۲ یک برش فیروزه‌ای (فلز تازه) روی لبه و در ۱۳–۱۴ لایه دوباره رویش می‌گیرد؛ در ۱۵ یک قوطی فیروزه‌ای، در ۱۶ یک هواپیمای مرکبی، در ۱۷ پودر فیروزه‌ای با شعله، و در ۱۸ دو ریل مرکبی با جوش نارنجی.
 
+## قسمت ۱۱: چرا برگ‌ها در پاییز رنگ عوض می‌کنند / Episode 11: why leaves change colour in autumn
+
+همان ساختار و همان صدا و موزیک؛ ۱۲۸ کلمه. منبع: ویکی‌پدیا «Autumn leaf color» — رنگ سبز برگ از کلروفیل است که رنگ همه‌ی رنگدانه‌های دیگر را زیر خود پنهان می‌کند؛ کاروتنوئیدها (زرد و نارنجی) همیشه در برگ‌اند و با فروریختن کلروفیل در پایان تابستان آشکار می‌شوند؛ آنتوسیانین‌ها (قرمز و بنفش) تازه در پاییز از شکسته شدن قند در نور روشن ساخته می‌شوند؛ «روزهای روشن و خنک و شب‌های سرد ولی نه یخ‌زده» بهترین رنگ‌ها را می‌سازند؛ پیش از افتادن برگ، لایه‌ی چوب‌پنبه در پای دمبرگ رگ‌ها را می‌بندد و درخت مواد مغذی‌اش را برمی‌گرداند؛ برگ‌های افتاده هم به خاک برمی‌گردند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | The orange in this leaf was always there. | THE ORANGE WAS / ALWAYS **THERE** |
+| 02 | You see, the green is chlorophyll. | THE GREEN IS / **CHLOROPHYLL** |
+| 03 | It hides every other colour all summer. | IT HIDES EVERY / OTHER **COLOUR** |
+| 04 | Then the days get shorter and colder. | SHORTER DAYS, / **COLDER** NIGHTS |
+| 05 | The tree stops making chlorophyll. | THE TREE STOPS / MAKING **CHLOROPHYLL** |
+| 06 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 07 | The yellows and oranges reappear. | THE YELLOWS AND / ORANGES **REAPPEAR** |
+| 08 | Some trees then make brand new reds. | SOME TREES MAKE / BRAND NEW **REDS** |
+| 09 | From sugar left in the leaf. | FROM SUGAR LEFT / IN THE **LEAF** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | The tree is not losing its leaves. | NOT **LOSING** / ITS LEAVES |
+| 12 | It is pulling its nutrients back. | IT IS PULLING / ITS **NUTRIENTS** BACK |
+| 13 | Then it seals the stem with cork. | IT SEALS THE / STEM WITH **CORK** |
+| 14 | And lets the leaf go. | AND LETS THE / LEAF **GO** |
+| 15 | A sunny day and a cold night make the best reds. | SUNNY DAY, COLD / NIGHT: BEST **REDS** |
+| 16 | And every fallen leaf feeds the soil. | FALLEN LEAVES FEED / THE **SOIL** |
+| 17 | Nothing is wasted. | NOTHING IS / **WASTED** |
+| 18 | The colour is the tree shutting down for winter. | THE TREE SHUTTING / DOWN FOR **WINTER** |
+| 19 | So the leaf is giving everything back. | IT GIVES EVERYTHING / **BACK** |
+| 20 | So is this dying — or paying the tree back? | DYING — OR PAYING / THE TREE **BACK**? |
+
+در تصویر قسمت ۱۱: یک برگ آویزان از شاخه‌ی مرکبی؛ در ۰۱–۰۴ سبز است و نقطه‌های کرم/نارنجی رنگدانه‌ها کمرنگ از زیرش دیده می‌شود؛ در ۰۵–۰۷ سبز کنار می‌رود و برگ نارنجی با نقطه‌های زرد روشن می‌شود؛ در ۰۸–۰۹ نقطه‌های مرکبیِ قرمز تازه ظاهر می‌شوند و یک دانه‌ی قند کرم در برگ می‌درخشد؛ در ۱۱–۱۲ سه نقطه‌ی فیروزه‌ای مواد مغذی از برگ به سمت شاخه بالا می‌روند؛ در ۱۳ حلقه‌ی چوب‌پنبه‌ی کرم روی دمبرگ بسته می‌شود؛ در ۱۴ برگ می‌افتد روی خط زمین؛ در ۱۵ خورشید نارنجی و ماه کرم بالا می‌آیند؛ در ۱۶ برگ‌های ریز افتاده دور آن روی خط خاک؛ و در ۱۷–۲۰ برگ روی زمین می‌ماند و آرام محو می‌شود.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -446,6 +476,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/metal/timeline.ts` — خواندن ضربه‌های قسمت ۱۰ و مدت آن
 - `src/metal/MetalShort.tsx` — کامپوزیشن قسمت ۱۰
 - `src/metal/components/Metal.tsx` — آلومینیوم قسمت ۱۰: ورق فلز، پوسته‌ی اکسید، اکسیژن، یاقوت کبود، موشک، قوطی، هواپیما، پودر و ریل
+- `src/autumn/narration.json` — روایت قسمت ۱۱، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/autumn/timeline.ts` — خواندن ضربه‌های قسمت ۱۱ و مدت آن
+- `src/autumn/AutumnShort.tsx` — کامپوزیشن قسمت ۱۱
+- `src/autumn/components/Leaf.tsx` — برگ قسمت ۱۱: شاخه، کلروفیل، رنگدانه‌ها، قند، چوب‌پنبه و افتادن
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -455,7 +489,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -466,8 +500,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/onion/` — روایت یکسره و تک‌خطی‌های قسمت ۸
 - `public/voice/bread/` — روایت یکسره و تک‌خطی‌های قسمت ۹
 - `public/voice/metal/` — روایت یکسره و تک‌خطی‌های قسمت ۱۰
+- `public/voice/autumn/` — روایت یکسره و تک‌خطی‌های قسمت ۱۱
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color.

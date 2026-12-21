@@ -14,6 +14,7 @@
     "voice:onion": "node scripts/generate-voice.mjs onion",
     "voice:bread": "node scripts/generate-voice.mjs bread",
     "voice:metal": "node scripts/generate-voice.mjs metal",
+    "voice:autumn": "node scripts/generate-voice.mjs autumn",
     "render": "remotion render OctopusShort out/octopus-short.mp4",
     "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4",
     "render:stomach": "remotion render StomachShort out/stomach-short.mp4",
@@ -23,7 +24,8 @@
     "render:popcorn": "remotion render PopcornShort out/popcorn-short.mp4",
     "render:onion": "remotion render OnionShort out/onion-short.mp4",
     "render:bread": "remotion render BreadShort out/bread-short.mp4",
-    "render:metal": "remotion render MetalShort out/metal-short.mp4"
+    "render:metal": "remotion render MetalShort out/metal-short.mp4",
+    "render:autumn": "remotion render AutumnShort out/autumn-short.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
