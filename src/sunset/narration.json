@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 3.95,
+    "end": 3,
     "text": "This sunset is not red. It is what is left.",
     "screen": [
       "NOT RED —",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 4.07,
-    "end": 7.3,
+    "start": 3.12,
+    "end": 5.02,
     "text": "You see, sunlight is every colour at once.",
     "screen": [
       "EVERY COLOUR,",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 7.42,
-    "end": 10.29,
+    "start": 5.14,
+    "end": 6.99,
     "text": "The air scatters blue light the most.",
     "screen": [
       "BLUE SCATTERS",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 10.41,
-    "end": 12.56,
+    "start": 7.11,
+    "end": 8.67,
     "text": "Blue is shaken out first.",
     "screen": [
       "BLUE IS SHAKEN",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 12.68,
-    "end": 15.19,
+    "start": 8.79,
+    "end": 10.28,
     "text": "At noon, the beam is short.",
     "screen": [
       "AT NOON, THE BEAM",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 15.31,
-    "end": 18.9,
+    "start": 10.4,
+    "end": 12.39,
     "text": "A little blue is lost, so the sky is blue.",
     "screen": [
       "A LITTLE BLUE LOST:",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 19.52,
-    "end": 21.31,
+    "start": 12.89,
+    "end": 13.99,
     "text": "Now the strange part.",
     "screen": [
       "NOW THE",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 21.43,
-    "end": 24.3,
+    "start": 14.11,
+    "end": 16.03,
     "text": "At sunset, the light crosses more air.",
     "screen": [
       "THE LIGHT CROSSES",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 24.42,
-    "end": 27.29,
+    "start": 16.15,
+    "end": 17.61,
     "text": "The blue is scattered away.",
     "screen": [
       "THE BLUE IS",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 28.41,
-    "end": 29.84,
+    "start": 18.61,
+    "end": 19.31,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 29.96,
-    "end": 32.47,
+    "start": 19.43,
+    "end": 20.94,
     "text": "The sun did not turn red.",
     "screen": [
       "THE SUN DID NOT",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 32.59,
-    "end": 35.1,
+    "start": 21.06,
+    "end": 22.91,
     "text": "Red is what survived the trip.",
     "screen": [
       "RED IS WHAT",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 35.22,
-    "end": 37.37,
+    "start": 23.03,
+    "end": 24.47,
     "text": "All that blue was thrown away.",
     "screen": [
       "ALL THAT BLUE WAS",
@@ -131,8 +131,8 @@
   },
   {
     "id": "14",
-    "start": 37.49,
-    "end": 40.72,
+    "start": 24.59,
+    "end": 26.58,
     "text": "Where blue is lost, the sky is blue.",
     "screen": [
       "WHERE BLUE IS LOST,",
@@ -141,8 +141,8 @@
   },
   {
     "id": "15",
-    "start": 40.84,
-    "end": 43.71,
+    "start": 26.7,
+    "end": 28.91,
     "text": "A sunset is just what is left.",
     "screen": [
       "A SUNSET IS",
@@ -151,8 +151,8 @@
   },
   {
     "id": "16",
-    "start": 43.83,
-    "end": 46.34,
+    "start": 29.03,
+    "end": 30.81,
     "text": "Dust and smoke make it stronger.",
     "screen": [
       "DUST AND SMOKE",
@@ -161,8 +161,8 @@
   },
   {
     "id": "17",
-    "start": 46.46,
-    "end": 49.33,
+    "start": 30.93,
+    "end": 33.5,
     "text": "After a big volcano, everyone sees it.",
     "screen": [
       "AFTER A *VOLCANO*,",
@@ -171,8 +171,8 @@
   },
   {
     "id": "18",
-    "start": 49.45,
-    "end": 51.6,
+    "start": 33.62,
+    "end": 36.24,
     "text": "Sunlight was always every colour.",
     "screen": [
       "SUNLIGHT WAS ALWAYS",
@@ -181,8 +181,8 @@
   },
   {
     "id": "19",
-    "start": 51.72,
-    "end": 53.51,
+    "start": 36.36,
+    "end": 37.63,
     "text": "Nothing was painted red.",
     "screen": [
       "NOTHING WAS",
@@ -191,8 +191,8 @@
   },
   {
     "id": "20",
-    "start": 54.43,
-    "end": 58.38,
+    "start": 38.43,
+    "end": 40.81,
     "text": "So is it red — or just what is left?",
     "screen": [
       "RED — OR IS IT",
