@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.95,
+    "text": "This sunset is not red. It is what is left.",
+    "screen": [
+      "NOT RED —",
+      "JUST WHAT IS *LEFT*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 4.07,
+    "end": 7.3,
+    "text": "You see, sunlight is every colour at once.",
+    "screen": [
+      "EVERY COLOUR,",
+      "ALL AT *ONCE*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 7.42,
+    "end": 10.29,
+    "text": "The air scatters blue light the most.",
+    "screen": [
+      "BLUE SCATTERS",
+      "THE *MOST*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 10.41,
+    "end": 12.56,
+    "text": "Blue is shaken out first.",
+    "screen": [
+      "BLUE IS SHAKEN",
+      "OUT *FIRST*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 12.68,
+    "end": 15.19,
+    "text": "At noon, the beam is short.",
+    "screen": [
+      "AT NOON, THE BEAM",
+      "IS *SHORT*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 15.31,
+    "end": 18.9,
+    "text": "A little blue is lost, so the sky is blue.",
+    "screen": [
+      "A LITTLE BLUE LOST:",
+      "THE SKY IS *BLUE*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 19.52,
+    "end": 21.31,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 21.43,
+    "end": 24.3,
+    "text": "At sunset, the light crosses more air.",
+    "screen": [
+      "THE LIGHT CROSSES",
+      "MORE *AIR*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 24.42,
+    "end": 27.29,
+    "text": "The blue is scattered away.",
+    "screen": [
+      "THE BLUE IS",
+      "SCATTERED *AWAY*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 28.41,
+    "end": 29.84,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.96,
+    "end": 32.47,
+    "text": "The sun did not turn red.",
+    "screen": [
+      "THE SUN DID NOT",
+      "TURN *RED*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.59,
+    "end": 35.1,
+    "text": "Red is what survived the trip.",
+    "screen": [
+      "RED IS WHAT",
+      "SURVIVED THE *TRIP*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 35.22,
+    "end": 37.37,
+    "text": "All that blue was thrown away.",
+    "screen": [
+      "ALL THAT BLUE WAS",
+      "THROWN *AWAY*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 37.49,
+    "end": 40.72,
+    "text": "Where blue is lost, the sky is blue.",
+    "screen": [
+      "WHERE BLUE IS LOST,",
+      "THE SKY IS *BLUE*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 40.84,
+    "end": 43.71,
+    "text": "A sunset is just what is left.",
+    "screen": [
+      "A SUNSET IS",
+      "JUST WHAT IS *LEFT*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 43.83,
+    "end": 46.34,
+    "text": "Dust and smoke make it stronger.",
+    "screen": [
+      "DUST AND SMOKE",
+      "MAKE IT *STRONGER*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 46.46,
+    "end": 49.33,
+    "text": "After a big volcano, everyone sees it.",
+    "screen": [
+      "AFTER A *VOLCANO*,",
+      "EVERYONE SEES IT"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 49.45,
+    "end": 51.6,
+    "text": "Sunlight was always every colour.",
+    "screen": [
+      "SUNLIGHT WAS ALWAYS",
+      "EVERY *COLOUR*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 51.72,
+    "end": 53.51,
+    "text": "Nothing was painted red.",
+    "screen": [
+      "NOTHING WAS",
+      "PAINTED *RED*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 54.43,
+    "end": 58.38,
+    "text": "So is it red — or just what is left?",
+    "screen": [
+      "RED — OR IS IT",
+      "JUST *WHAT IS LEFT*?"
+    ]
+  }
+]

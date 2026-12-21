@@ -18,6 +18,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۹ | چرا نان بیات می‌شود و تست برش می‌دهد / why bread goes stale and toast fixes it | [`video/bread-short.mp4`](video/bread-short.mp4) | `BreadShort` | `stills/bread-*.png` |
 | ۱۰ | چرا آلومینیوم زنگ نمی‌زند / why aluminium never rusts | [`video/metal-short.mp4`](video/metal-short.mp4) | `MetalShort` | `stills/metal-*.png` |
 | ۱۱ | چرا برگ‌ها در پاییز رنگ عوض می‌کنند / why leaves change colour in autumn | [`video/autumn-short.mp4`](video/autumn-short.mp4) | `AutumnShort` | `stills/autumn-*.png` |
+| ۱۲ | چرا غروب سرخ است / why sunsets turn red | [`video/sunset-short.mp4`](video/sunset-short.mp4) | `SunsetShort` | `stills/sunset-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -372,6 +373,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۱۱: یک برگ آویزان از شاخه‌ی مرکبی؛ در ۰۱–۰۴ سبز است و نقطه‌های کرم/نارنجی رنگدانه‌ها کمرنگ از زیرش دیده می‌شود؛ در ۰۵–۰۷ سبز کنار می‌رود و برگ نارنجی با نقطه‌های زرد روشن می‌شود؛ در ۰۸–۰۹ نقطه‌های مرکبیِ قرمز تازه ظاهر می‌شوند و یک دانه‌ی قند کرم در برگ می‌درخشد؛ در ۱۱–۱۲ سه نقطه‌ی فیروزه‌ای مواد مغذی از برگ به سمت شاخه بالا می‌روند؛ در ۱۳ حلقه‌ی چوب‌پنبه‌ی کرم روی دمبرگ بسته می‌شود؛ در ۱۴ برگ می‌افتد روی خط زمین؛ در ۱۵ خورشید نارنجی و ماه کرم بالا می‌آیند؛ در ۱۶ برگ‌های ریز افتاده دور آن روی خط خاک؛ و در ۱۷–۲۰ برگ روی زمین می‌ماند و آرام محو می‌شود.
 
+## قسمت ۱۲: چرا غروب سرخ است / Episode 12: why sunsets turn red
+
+همان ساختار و همان صدا و موزیک؛ ۱۳۰ کلمه. منبع: ویکی‌پدیا «Rayleigh scattering» — نور خورشید همه‌ی رنگ‌ها را با هم دارد؛ هوا نور آبی را چندین برابر بیشتر از قرمز پراکنده می‌کند (شدت پراکندگی با λ⁻⁴)؛ نیم‌روز مسیر نور در هوا کوتاه است، کمی آبی پراکنده می‌شود و آسمان آبی است؛ هنگام غروب مسیر نور بسیار بلندتر است و بیشتر آبی از مسیر مستقیم بیرون پراکنده می‌شود و زرد و نارنجی و قرمز می‌ماند؛ گرد و غبار و دود آن را شدیدتر می‌کند؛ بعد از آتش‌فشان‌های بزرگ (مثل تامبورا) غبار سولفات سال‌ها آسمان جهان را سرخ‌تر می‌کند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This sunset is not red. It is what is left. | NOT RED — / JUST WHAT IS **LEFT** |
+| 02 | You see, sunlight is every colour at once. | EVERY COLOUR, / ALL AT **ONCE** |
+| 03 | The air scatters blue light the most. | BLUE SCATTERS / THE **MOST** |
+| 04 | Blue is shaken out first. | BLUE IS SHAKEN / OUT **FIRST** |
+| 05 | At noon, the beam is short. | AT NOON, THE BEAM / IS **SHORT** |
+| 06 | A little blue is lost, so the sky is blue. | A LITTLE BLUE LOST: / THE SKY IS **BLUE** |
+| 07 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | At sunset, the light crosses more air. | THE LIGHT CROSSES / MORE **AIR** |
+| 09 | The blue is scattered away. | THE BLUE IS / SCATTERED **AWAY** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | The sun did not turn red. | THE SUN DID NOT / TURN **RED** |
+| 12 | Red is what survived the trip. | RED IS WHAT / SURVIVED THE **TRIP** |
+| 13 | All that blue was thrown away. | ALL THAT BLUE WAS / THROWN **AWAY** |
+| 14 | Where blue is lost, the sky is blue. | WHERE BLUE IS LOST, / THE SKY IS **BLUE** |
+| 15 | A sunset is just what is left. | A SUNSET IS / JUST WHAT IS **LEFT** |
+| 16 | Dust and smoke make it stronger. | DUST AND SMOKE / MAKE IT **STRONGER** |
+| 17 | After a big volcano, everyone sees it. | AFTER A **VOLCANO**, / EVERYONE SEES IT |
+| 18 | Sunlight was always every colour. | SUNLIGHT WAS ALWAYS / EVERY **COLOUR** |
+| 19 | Nothing was painted red. | NOTHING WAS / PAINTED **RED** |
+| 20 | So is it red — or just what is left? | RED — OR IS IT / JUST **WHAT IS LEFT**? |
+
+در تصویر قسمت ۱۲: خورشید نارنجی سمت راست و یک نوار آسمان فیروزه‌ای بالای صحنه؛ در ۰۳–۰۶ پرتوی کرم کوتاه از خورشید به سمت چپ می‌آید و نقطه‌های فیروزه‌ای از آن به بالا پراکنده می‌شوند و نوار آسمان پررنگ می‌شود؛ در ۰۸–۰۹ پرتو بلندتر می‌شود، سرخ روشن می‌شود و هاله‌ی نارنجی دور خورشید بزرگ می‌شود و آسمان کم‌رنگ می‌شود؛ در ۱۳ یک دسته‌ی فیروزه‌ای «دور ریخته‌شده» بالای صحنه می‌نشیند؛ در ۱۶ نقطه‌های مرکبی گرد و دود روی پرتو می‌آیند؛ در ۱۷ کوه آتش‌فشان مرکبی با دود نارنجی گوشه‌ی پایین ظاهر می‌شود.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -480,6 +510,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/autumn/timeline.ts` — خواندن ضربه‌های قسمت ۱۱ و مدت آن
 - `src/autumn/AutumnShort.tsx` — کامپوزیشن قسمت ۱۱
 - `src/autumn/components/Leaf.tsx` — برگ قسمت ۱۱: شاخه، کلروفیل، رنگدانه‌ها، قند، چوب‌پنبه و افتادن
+- `src/sunset/narration.json` — روایت قسمت ۱۲، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/sunset/timeline.ts` — خواندن ضربه‌های قسمت ۱۲ و مدت آن
+- `src/sunset/SunsetShort.tsx` — کامپوزیشن قسمت ۱۲
+- `src/sunset/components/Sunset.tsx` — غروب قسمت ۱۲: خورشید، پرتو، پراکندگی آبی، آسمان، گرد و غبار و آتش‌فشان
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -489,7 +523,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -501,8 +535,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/bread/` — روایت یکسره و تک‌خطی‌های قسمت ۹
 - `public/voice/metal/` — روایت یکسره و تک‌خطی‌های قسمت ۱۰
 - `public/voice/autumn/` — روایت یکسره و تک‌خطی‌های قسمت ۱۱
+- `public/voice/sunset/` — روایت یکسره و تک‌خطی‌های قسمت ۱۲
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering.

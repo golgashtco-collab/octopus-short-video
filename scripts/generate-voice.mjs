@@ -77,6 +77,11 @@ const videos = {
     voice: "public/voice/autumn",
     pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
   },
+  sunset: {
+    narration: "src/sunset/narration.json",
+    voice: "public/voice/sunset",
+    pauseBefore: { "07": 0.5, "10": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

@@ -50,6 +50,7 @@ jobs:
           node scripts/generate-voice.mjs bread
           node scripts/generate-voice.mjs metal
           node scripts/generate-voice.mjs autumn
+          node scripts/generate-voice.mjs sunset
 
       - name: Render
         run: |
@@ -64,6 +65,7 @@ jobs:
           npx remotion render BreadShort out/bread-short.mp4
           npx remotion render MetalShort out/metal-short.mp4
           npx remotion render AutumnShort out/autumn-short.mp4
+          npx remotion render SunsetShort out/sunset-short.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -89,6 +91,7 @@ jobs:
           stills BreadShort bread src/bread/narration.json 01,07,11,15,20
           stills MetalShort metal src/metal/narration.json 01,07,11,15,20
           stills AutumnShort autumn src/autumn/narration.json 01,07,11,15,20
+          stills SunsetShort sunset src/sunset/narration.json 01,07,11,15,20
 
       - name: Render the channel logo and banner
         run: |
@@ -110,9 +113,9 @@ jobs:
           cp out/bread-short.mp4 video/bread-short.mp4
           cp out/metal-short.mp4 video/metal-short.mp4
           cp out/autumn-short.mp4 video/autumn-short.mp4
-          cp out/autumn-short.mp4 video/autumn-short.mp4
+          cp out/sunset-short.mp4 video/sunset-short.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push
