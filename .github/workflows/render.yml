@@ -105,8 +105,9 @@ jobs:
           cp out/popcorn-short.mp4 video/popcorn-short.mp4
           cp out/onion-short.mp4 video/onion-short.mp4
           cp out/bread-short.mp4 video/bread-short.mp4
+          cp out/metal-short.mp4 video/metal-short.mp4
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push
