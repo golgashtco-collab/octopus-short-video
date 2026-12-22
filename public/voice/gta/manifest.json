@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "The studio merged and condensed Florida and Georgia into a smaller shape.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "And every place on that map has a real place behind it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "The Everglades are there, and the Florida Keys are there.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "And the map is about twice the size of the last game's world.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "So is Vice City a copy of Miami, or a copy of Florida?",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "So start with the city itself, in the east of the map.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "Vice City is Miami: Art Deco hotels, beaches, and a cruise port.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "Ocean Beach is built from South Beach, street by street.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "And the Stockyard is Wynwood, whose walls are covered in murals.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "Beside it, Vice Beach is a separate city with its own police.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "That is Miami Beach, which really does have its own police department.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "Then the wetlands: the Grassrivers, with mangroves and alligators.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "That is the Everglades, a slow river sixty miles wide.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "Not a swamp in the old sense: a flooded grassland.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "And south of it, the Leonida Keys run out into the sea.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "They are the Florida Keys, about a hundred and fifty kilometres from Cuba.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "In the north is Mount Kalaga National Park, with bears and panthers.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "Mount Kalaga takes its river from the Suwannee and its forest from Apalachicola.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "So every region on the map has a real address.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "But the map is not a photograph of Florida.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "It is an edit, and the edits are the interesting part.",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "The state has five counties, and each one has a real cousin.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "Vice-Dale County is Miami-Dade County, renamed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "The other four are Kelly, Mariana, Leonard, and Lummox.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "Ambrosia is Clewiston, on the shore of Lake Okeechobee.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "In the game it is factories, refineries, and a motorcycle club.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "Port Gellhorn is Panama City, in the Florida Panhandle.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "Before the game it was a tourist town; in the game it is declining.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "Its river comes from the Suwannee, its forest from Apalachicola.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "And its canyons come from Providence Canyon, in Georgia.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "The studio even took a town from Bat Cave, North Carolina.",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "And the name Leonida is a portmanteau of León and Florida.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "So the map is a translation, and every name is a clue.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "And the translation was not made in an office.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "It began in 2015, when a small team was sent to Miami.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "They went to the Everglades, the Keys, and the city.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "They rode along with police officers in South Beach.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "They sat in nightclubs and spoke to the people who run them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "They spoke to former criminals and to firearms dealers.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "And they checked every account against books and news reports.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "More than fifty street artists painted the game's walls.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "A stylist from Miami shaped the way the city dresses.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "The writers built the cast out of those meetings.",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "And the research did not stop at the scenery.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "It went into the way a street corner feels at night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "An academic who studies virtual cities called it implied expansiveness.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "So the map is a translation made by people who went there.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "You think the game exaggerates Florida, and makes it strange.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "It does not exaggerate it. It collects it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "The game parodies the 2020s, and it parodies Florida Man.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "Florida Man is not a character. He is a headline.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "Since 2013, the internet has collected news stories that begin with his name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "And in Leonida, he is called Leonida Man.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "The game has an app called Snapmatic, and it parodies social media.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "And a second app, WAiNK, scans a car and reads its security.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "Its locks, its alarm, its tracker, and what it is worth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "Police wear body cameras, and they remember what you wore.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "So the satire is not the exaggeration. It is the fidelity.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "A critic called the game's social media a faithful re-creation.",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "So the game did not invent Florida's madness. It moved in.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "But a place is not a map. A place is the people in it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "The game has more than six hundred thousand unique animations for its people.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "And the studio did not generate those people by machine.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "Each one was made separately, then retargeted to a body.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "So the man at the bus stop moves differently from the woman at the desk.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "And the crowd reacts, with its own behaviour and variation.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "There are more than a hundred and seventy animal species in the state.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "Sixty-two of those species are birds.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "Flamingos, manatees, and pelicans, which belong there.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "And green iguanas, cane toads, and rhesus macaques, which do not.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "In the Grassrivers you can count birds through binoculars.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "Game Informer counted the species, and wrote about them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "So the animals are Florida's animals, and the invasive ones too.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "So is the wildlife a decoration, or is it the place?",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "Now the strange part, and the part that moves.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "The game has a weather system built for Florida's tropical climate.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "Dynamic clouds, local storms, tropical storms, and hurricanes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "The weather is local: rain in one place, and sun in another.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "And after the rain, the surfaces stay wet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "Puddles and reflections carry the memory of the storm.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "The studio worked with The Weather Channel to build it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "So the sky is not a picture. It is a simulation.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "And the real Florida has the same weather, with real consequences.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "It has the longest coastline in the contiguous United States: about 2,170 kilometres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "And it is the only state that borders the Gulf and the Atlantic.",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "It is the third-most populous state: over twenty-three million people.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "So the game's sky is the copy, and the real sky is the original.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "So which sky is more beautiful: the one you watch, or the one above you?",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "And the size is where the comparison breaks.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "Rockstar says this map is about twice the size of the last one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "And the land is compared to three older worlds put together.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "Grand Theft Auto IV, Grand Theft Auto V, and Red Dead Redemption II.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "But measured by its printed scale, the land is about thirty-three square miles.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "That is about eighty-six square kilometres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "And the real Florida is a hundred and seventy thousand square kilometres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "So the real state is about two thousand times the game's land.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "The game has more than six thousand eight hundred points of interest.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "And the whole map is built to be walked, not crossed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "So the scale is not a copy of Florida's size.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "It is Florida's density, with the distance taken out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "So the game's Florida is not smaller. It is closer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "And that is the trick of every open world.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "But there is one thing the comparison keeps showing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "The game's Florida is a kinder place than the real one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "In the real Keys, the coral reefs have been bleaching.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "In the Leonida Keys, the coral is healthy and colourful.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "The game's Grassrivers are full of birds and animals.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "While the real Everglades lost much of their habitat in the last century.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "And the game's state has almost no industrial pollution.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "And rain in the game leaves puddles, not a flood.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "The game has a beauty that the real state has to compete with.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "A critic said it is so lifelike that it beggars belief.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "And another said it is more like a place than a game.",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "But that is what satire does: it shows you what you wanted.",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "And the game's Florida is the Florida you would choose.",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "So is the game lying about Florida, or doing it a favour?",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "And the price of that kindness is why it took so long.",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "Grand Theft Auto V came out in 2013, and this one in 2026.",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "That is thirteen years between two games in one series.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "It was delayed to May 2026, and then to November 2026.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "The studio said it needed more time to polish the game.",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "The budget was reported at over a billion dollars, which the studio partly disputed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "It sold thirty-two and a half million copies before release.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "That made it the most pre-ordered game in history.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "And on the first day it made three point seven nine billion dollars.",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "The biggest entertainment launch in history.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "But it runs at thirty frames per second on every console.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "And the reviews gave it a ninety-eight and a ninety-nine.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "It won eight of the nine awards it was nominated for.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "So what costs more: making a state, or finishing it?",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "And on the day of the release, the world took the day off.",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "Workers asked for paid leave on the nineteenth of November.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "Some of them said the reason was a visit from uncle Jason and aunt Lucia.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "One company measured thirty-two percent more leave requests.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "In Australia, leave requests rose twenty-nine percent.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "And one newspaper said the day would cost Australia seventy million dollars.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "So players changed their console's region to New Zealand to play early.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "About two million players used that trick.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "And New Zealand turned the trick into a tourism advertisement.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "In Greensboro, calls about car theft dropped by a third.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "And calls about robbery dropped by half.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "And police departments reminded everyone that it is only a game.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "So it is not only a game about Florida. It is part of Florida.",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "So why is one state a holiday for the whole world?",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So what does all this mean for the real Florida?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "It means the game is not a mirror, and it is not a lie.",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "It is a translation: Florida, kept and edited.",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "Every real place has a fictional twin, and the twin is smaller.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "And the twin is not the place. It is what we see in it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "The Everglades became Grassrivers, and Miami became Vice City.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "And Florida Man became a character in a story.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "And millions of people, for one day, treated a state as a story.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "They played it, and then they looked out of the window.",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "And the next time you fly over Florida, the game will be there.",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "So the real Florida is still larger, and it is still stranger.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "And a game can only give you the part it could carry.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "So is Vice City a parody of Florida?",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "Or is Florida already the place the game was trying to build?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "This state has a governor, a flag, and hurricanes, and it does not exist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "It is called Leonida, and its biggest city is Vice City.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "Vice City is the game's version of Miami, in Florida.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "You see, this is not a story about a map.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "The game was not designed on a blank page in an office.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "Rockstar went to Florida, and came back with a copy of it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Now the strange part.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "The state in the game is not Florida with a new name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "It is Florida, folded, trimmed, and squeezed into one map.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
