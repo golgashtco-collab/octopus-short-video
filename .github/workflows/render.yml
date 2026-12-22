@@ -11,7 +11,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-22.04
-    timeout-minutes: 160
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
 
@@ -57,6 +57,7 @@ jobs:
 
       - name: Render
         run: |
+          npx remotion render GtaLong out/gta-long.mp4
           npx remotion render OctopusShort out/octopus-short.mp4
           npx remotion render OctopusHearts out/octopus-hearts.mp4
           npx remotion render StomachShort out/stomach-short.mp4
@@ -71,7 +72,6 @@ jobs:
           npx remotion render SunsetShort out/sunset-short.mp4
           npx remotion render SleepLong out/sleep-long.mp4
           npx remotion render FreezeShort out/freeze-short.mp4
-          npx remotion render GtaLong out/gta-long.mp4
 
       - name: Render review stills at the beats
         run: |
