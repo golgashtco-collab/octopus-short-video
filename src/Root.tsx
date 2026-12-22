@@ -5,6 +5,8 @@ import { AUTUMN_FRAMES } from "./autumn/timeline";
 import { BrandBanner, BrandLogo } from "./brand/Brand";
 import { BreadShort } from "./bread/BreadShort";
 import { BREAD_FRAMES } from "./bread/timeline";
+import { FreezeShort } from "./freeze/FreezeShort";
+import { FREEZE_FRAMES } from "./freeze/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { IceShort } from "./ice/IceShort";
@@ -91,6 +93,14 @@ export const RemotionRoot: React.FC = () => {
         id="BreadShort"
         component={BreadShort}
         durationInFrames={BREAD_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="FreezeShort"
+        component={FreezeShort}
+        durationInFrames={FREEZE_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

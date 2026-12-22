@@ -90,6 +90,11 @@ const videos = {
       "99": 2.5, "113": 2.5, "127": 2.5, "141": 2.5, "155": 2.5,
     },
   },
+  freeze: {
+    narration: "src/freeze/narration.json",
+    voice: "public/voice/freeze",
+    pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

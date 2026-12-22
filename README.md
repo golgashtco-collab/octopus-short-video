@@ -20,6 +20,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۱ | چرا برگ‌ها در پاییز رنگ عوض می‌کنند / why leaves change colour in autumn | [`video/autumn-short.mp4`](video/autumn-short.mp4) | `AutumnShort` | `stills/autumn-*.png` |
 | ۱۲ | چرا غروب سرخ است / why sunsets turn red | [`video/sunset-short.mp4`](video/sunset-short.mp4) | `SunsetShort` | `stills/sunset-*.png` |
 | ۱۳ | چرا می‌خوابیم / why we sleep (long film, 16:9, ۷ دقیقه) | [`video/sleep-long.mp4`](video/sleep-long.mp4) | `SleepLong` | `stills/sleeplong-*.png` |
+| ۱۴ | چرا بستنی سرمان را می‌زند / brain freeze | [`video/freeze-short.mp4`](video/freeze-short.mp4) | `FreezeShort` | `stills/freeze-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -580,6 +581,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: ستون چپ تایپوگرافی متحرک با برچسب فصل در بالا و نوار پیشرفت نارنجی؛ پنل راست نمودار «هیپنوگرام» یک شب خواب است: پنج خط افقی برای مراحل AWAKE، REM، N1، N2، N3 با برچسب‌های آنتون، محور زمانی ۲۳:۰۰ تا ۰۷:۰۰، نوارهای نارنجی پنجره‌های REM، و خط پله‌ای مرکبی که با پیشرفت ویدیو از بیداری به N1 و N2 و N3 و REM در پنج چرخه‌ی ۹۶ دقیقه‌ای می‌رود و نقطه‌ی نارنجی «الآن» سرش را نشان می‌دهد؛ خواب عمیق در چرخه‌های اول بیشتر است و REM در چرخه‌های آخر.
 
+## قسمت ۱۴: چرا بستنی سرمان را می‌زند / Episode 14: brain freeze
+
+همان ساختار و همان صدا و موزیک؛ ۱۳۶ کلمه. منبع: ویکی‌پدیا «Cold-stimulus headache» — سرما زدن سقف دهان (پالات) باعث انقباض و بعد گشاد شدن سریع رگ‌های خونی می‌شود و عصب سه‌قلویی (trigeminal) آن را حس می‌کند و مغز درد را «ارجاعی» به پیشانی می‌خواند (مثل درد ارجاعی سکته‌ی قلبی)؛ درد ۲۰ ثانیه تا ۲ دقیقه طول می‌کشد؛ فشار زبان به سقف دهان یا نوشیدن آب گرم آن را قطع می‌کند؛ در یک مطالعه خوردن سریع (زیر ۵ ثانیه) ۲۷٪ و خوردن آرام (بیش از ۳۰ ثانیه) ۱۲٪ سردرد داد؛ در مطالعه‌ی دیگر ۱۷٪ بیماران میگرنی و ۴۶٪ دانشجویان با خوردن بستنی سردرد گرفتند؛ کودکان بیشتر از بزرگسالان؛ از تماس ناگهانی سر با سرما (شیرجه در آب سرد یا اسکیت روی یخ) و حتی در گربه‌ها هم دیده شده.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This ice cream is a headache you eat. | A HEADACHE / YOU **EAT** |
+| 02 | You see, it starts on the roof of your mouth. | THE ROOF OF / YOUR **MOUTH** |
+| 03 | The cold tightens the vessels. | THE COLD TIGHTENS / THE **VESSELS** |
+| 04 | Then they spring back open. | THEY **SPRING** BACK / OPEN |
+| 05 | The trigeminal nerve feels that rush. | THE **TRIGEMINAL** / NERVE FEELS THAT |
+| 06 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 07 | The nerve feels your forehead too. | THE NERVE FEELS / YOUR **FOREHEAD** |
+| 08 | So your brain reads the pain as coming from there. | THE BRAIN READS IT / AS **COMING** FROM THERE |
+| 09 | The pain is not in your head. It is referred. | NOT YOUR HEAD — / **REFERRED** PAIN |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | You can stop it without waiting. | YOU CAN STOP IT / WITHOUT **WAITING** |
+| 12 | Press your tongue to your mouth's roof. | THE TONGUE TO THE / **MOUTH'S** ROOF |
+| 13 | Drink something warm, and it fades. | SOMETHING **WARM**, / AND IT FADES |
+| 14 | Eat it slowly, and it never comes. | EAT IT **SLOWLY**, / IT NEVER COMES |
+| 15 | In a study, fast eaters got it 27 percent of the time. | FAST EATERS: / **27%** OF THE TIME |
+| 16 | Slow eaters only 12 percent. | SLOW EATERS: / ONLY **12%** |
+| 17 | And children get it more than adults. | CHILDREN GET IT / MORE THAN **ADULTS** |
+| 18 | Some even get it just from ice skating. | JUST FROM **ICE** / SKATING |
+| 19 | And cats get it too. | **CATS** GET IT TOO |
+| 20 | So is brain freeze in your head — or in your mouth? | IN YOUR HEAD — / OR IN YOUR **MOUTH**? |
+
+در تصویر قسمت ۱۴: یک قوس مرکبی بالای صحنه (پیشانی) که خط‌چین نارنجی عصب از سقف دهان به آن می‌رود؛ در ۰۲ نقطه‌های فیروزه‌ای سرما از بستنی به سقف دهان بالا می‌روند؛ در ۰۳ دو رگ نارنجی به هم نزدیک می‌شوند (انقباض) و در ۰۴ با سرعت باز می‌شوند؛ در ۰۵ و ۰۸ نقطه‌های نارنجی روی عصب و پیشانی روشن می‌شوند (درد ارجاعی)؛ در ۱۰–۱۴ زبان کرم به سقف دهان فشار می‌آورد، نقطه‌های گرم نارنجی در ۱۳ و نقطه‌های آرام فیروزه‌ای در ۱۴؛ و پایین صحنه میله‌های ۲۷٪ (نارنجی) و ۱۲٪ (فیروزه‌ای)، دو دایره‌ی کودک و بزرگسال در ۱۷ و گوش‌های گربه در ۱۹.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -697,6 +727,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/sleeplong/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم بلند خواب
 - `src/sleeplong/components/SleepStage.tsx` — هیپنوگرام شب: مرحله‌های AWAKE، REM، N1، N2، N3 و پنج چرخه‌ی ۹۶ دقیقه‌ای
 - `src/sleeplong/SleepLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۳ (1920×1080)
+- `src/freeze/narration.json` — روایت قسمت ۱۴، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/freeze/timeline.ts` — خواندن ضربه‌های قسمت ۱۴ و مدت آن
+- `src/freeze/FreezeShort.tsx` — کامپوزیشن قسمت ۱۴
+- `src/freeze/components/BrainFreeze.tsx` — قسمت ۱۴: بستنی، سقف دهان، رگ‌ها، عصب سه‌قلویی، پیشانی، زبان، میله‌های ۲۷٪/۱۲٪، کودک و بزرگسال و گربه
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -706,7 +740,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -720,8 +754,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/autumn/` — روایت یکسره و تک‌خطی‌های قسمت ۱۱
 - `public/voice/sunset/` — روایت یکسره و تک‌خطی‌های قسمت ۱۲
 - `public/voice/sleeplong/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۳
+- `public/voice/freeze/` — روایت یکسره و تک‌خطی‌های قسمت ۱۴
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache.

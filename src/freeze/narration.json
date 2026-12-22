@@ -1,0 +1,201 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.12,
+    "text": "This ice cream is a headache you eat.",
+    "screen": [
+      "A HEADACHE",
+      "YOU *EAT*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.24,
+    "end": 6.7,
+    "text": "You see, it starts on the roof of your mouth.",
+    "screen": [
+      "THE ROOF OF",
+      "YOUR *MOUTH*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.82,
+    "end": 8.92,
+    "text": "The cold tightens the vessels.",
+    "screen": [
+      "THE COLD TIGHTENS",
+      "THE *VESSELS*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 9.04,
+    "end": 11.14,
+    "text": "Then they spring back open.",
+    "screen": [
+      "THEY *SPRING* BACK",
+      "OPEN"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 11.26,
+    "end": 13.7,
+    "text": "The trigeminal nerve feels that rush.",
+    "screen": [
+      "THE *TRIGEMINAL*",
+      "NERVE FEELS THAT"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 14.32,
+    "end": 16.08,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 16.2,
+    "end": 18.64,
+    "text": "The nerve feels your forehead too.",
+    "screen": [
+      "THE NERVE FEELS",
+      "YOUR *FOREHEAD*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 18.76,
+    "end": 21.54,
+    "text": "So your brain reads the pain as coming from there.",
+    "screen": [
+      "THE BRAIN READS IT",
+      "AS *COMING* FROM THERE"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 21.66,
+    "end": 25.46,
+    "text": "The pain is not in your head. It is referred.",
+    "screen": [
+      "NOT YOUR HEAD —",
+      "*REFERRED* PAIN"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 26.58,
+    "end": 28.0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 28.12,
+    "end": 30.56,
+    "text": "You can stop it without waiting.",
+    "screen": [
+      "YOU CAN STOP IT",
+      "WITHOUT *WAITING*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 30.68,
+    "end": 33.46,
+    "text": "Press your tongue to your mouth's roof.",
+    "screen": [
+      "THE TONGUE TO THE",
+      "*MOUTH'S* ROOF"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 33.58,
+    "end": 36.36,
+    "text": "Drink something warm, and it fades.",
+    "screen": [
+      "SOMETHING *WARM*,",
+      "AND IT FADES"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 36.48,
+    "end": 39.26,
+    "text": "Eat it slowly, and it never comes.",
+    "screen": [
+      "EAT IT *SLOWLY*,",
+      "IT NEVER COMES"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 39.38,
+    "end": 43.18,
+    "text": "In a study, fast eaters got it 27 percent of the time.",
+    "screen": [
+      "FAST EATERS:",
+      "*27%* OF THE TIME"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 43.3,
+    "end": 45.4,
+    "text": "Slow eaters only 12 percent.",
+    "screen": [
+      "SLOW EATERS:",
+      "ONLY *12%*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 45.52,
+    "end": 48.3,
+    "text": "And children get it more than adults.",
+    "screen": [
+      "CHILDREN GET IT",
+      "MORE THAN *ADULTS*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 48.42,
+    "end": 51.54,
+    "text": "Some even get it just from ice skating.",
+    "screen": [
+      "JUST FROM *ICE*",
+      "SKATING"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 51.66,
+    "end": 53.76,
+    "text": "And cats get it too.",
+    "screen": [
+      "*CATS* GET IT TOO"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 54.68,
+    "end": 58.82,
+    "text": "So is brain freeze in your head — or in your mouth?",
+    "screen": [
+      "IN YOUR HEAD —",
+      "OR IN YOUR *MOUTH*?"
+    ]
+  }
+]
