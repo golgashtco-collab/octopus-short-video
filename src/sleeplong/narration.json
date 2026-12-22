@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 3.97,
+    "end": 3.41,
     "text": "You will spend about twenty-five years of your life asleep and unconscious.",
     "screen": [
       "TWENTY-FIVE YEARS",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 4.09,
-    "end": 8.06,
+    "start": 3.53,
+    "end": 6.19,
     "text": "That is roughly a third of everything you will ever do.",
     "screen": [
       "A THIRD OF",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 8.18,
-    "end": 12.15,
+    "start": 6.31,
+    "end": 8.81,
     "text": "And yet you have probably never asked what it is for.",
     "screen": [
       "NEVER ASKED",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 12.27,
-    "end": 16.88,
+    "start": 8.93,
+    "end": 13.15,
     "text": "You see, sleep is not rest, and your body does not need it.",
     "screen": [
       "SLEEP IS",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 17.0,
-    "end": 20.97,
+    "start": 13.27,
+    "end": 16.1,
     "text": "Your muscles rest perfectly well while you lie on a sofa.",
     "screen": [
       "THE MUSCLES REST",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 21.09,
-    "end": 24.74,
+    "start": 16.22,
+    "end": 19.24,
     "text": "But one organ goes offline for eight hours every night.",
     "screen": [
       "ONE ORGAN GOES",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 24.86,
-    "end": 26.59,
+    "start": 19.36,
+    "end": 20.58,
     "text": "Now the strange part.",
     "screen": [
       "NOW THE",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 26.71,
-    "end": 30.68,
+    "start": 20.7,
+    "end": 23.39,
     "text": "You lose consciousness on purpose, and you do it every night.",
     "screen": [
       "YOU LOSE IT",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 30.8,
-    "end": 35.41,
+    "start": 23.51,
+    "end": 26.34,
     "text": "It is tightly controlled, and it can kill you if it goes wrong.",
     "screen": [
       "TIGHTLY CONTROLLED —",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 35.53,
-    "end": 39.18,
+    "start": 26.46,
+    "end": 28.5,
     "text": "So what is your brain doing for all those hours?",
     "screen": [
       "WHAT IS THE BRAIN",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 39.3,
-    "end": 42.31,
+    "start": 28.62,
+    "end": 30.78,
     "text": "And why does it shut itself down at all?",
     "screen": [
       "WHY SHUT IT",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 42.43,
-    "end": 45.44,
+    "start": 30.9,
+    "end": 32.34,
     "text": "And the answer is not what it looks like.",
     "screen": [
       "NOT WHAT IT",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 45.56,
-    "end": 49.51,
+    "start": 32.46,
+    "end": 35.8,
     "text": "Every animal sleeps, and every one of them can die without it.",
     "screen": [
       "EVERY ANIMAL",
@@ -132,8 +132,8 @@
   },
   {
     "id": "14",
-    "start": 49.63,
-    "end": 52.93,
+    "start": 35.92,
+    "end": 39.06,
     "text": "So tonight, while you sleep, something is being repaired.",
     "screen": [
       "SOMETHING IS",
@@ -142,8 +142,8 @@
   },
   {
     "id": "15",
-    "start": 54.25,
-    "end": 58.55,
+    "start": 41.56,
+    "end": 45.64,
     "text": "You see, there are two separate systems that make you sleep.",
     "screen": [
       "TWO SEPARATE",
@@ -152,8 +152,8 @@
   },
   {
     "id": "16",
-    "start": 58.67,
-    "end": 62.97,
+    "start": 45.76,
+    "end": 49.1,
     "text": "The first is pressure, and it builds up while you are awake.",
     "screen": [
       "THE PRESSURE",
@@ -162,8 +162,8 @@
   },
   {
     "id": "17",
-    "start": 63.09,
-    "end": 67.69,
+    "start": 49.22,
+    "end": 53.35,
     "text": "Every hour awake, a chemical called adenosine climbs in your brain.",
     "screen": [
       "A CHEMICAL",
@@ -172,8 +172,8 @@
   },
   {
     "id": "18",
-    "start": 67.81,
-    "end": 71.76,
+    "start": 53.47,
+    "end": 56.83,
     "text": "It gathers in the cortex and slows your brain cells down.",
     "screen": [
       "IT SLOWS YOUR",
@@ -182,8 +182,8 @@
   },
   {
     "id": "19",
-    "start": 71.88,
-    "end": 75.53,
+    "start": 56.95,
+    "end": 59.97,
     "text": "The more it builds, the more sleep pressure you carry.",
     "screen": [
       "THE MORE PRESSURE,",
@@ -192,8 +192,8 @@
   },
   {
     "id": "20",
-    "start": 75.65,
-    "end": 78.65,
+    "start": 60.09,
+    "end": 63.14,
     "text": "Caffeine blocks the receptor where adenosine would land.",
     "screen": [
       "CAFFEINE BLOCKS",
@@ -202,8 +202,8 @@
   },
   {
     "id": "21",
-    "start": 78.77,
-    "end": 82.07,
+    "start": 63.26,
+    "end": 66.91,
     "text": "So coffee hides the tiredness, not the pressure underneath.",
     "screen": [
       "COFFEE HIDES",
@@ -212,8 +212,8 @@
   },
   {
     "id": "22",
-    "start": 82.19,
-    "end": 86.14,
+    "start": 67.03,
+    "end": 69.21,
     "text": "And when it wears off, all of that debt comes back.",
     "screen": [
       "WHEN IT WEARS OFF,",
@@ -222,8 +222,8 @@
   },
   {
     "id": "23",
-    "start": 86.26,
-    "end": 90.86,
+    "start": 69.33,
+    "end": 72.57,
     "text": "About half of the caffeine you drink is still there after five hours.",
     "screen": [
       "HALF-LIFE: ABOUT",
@@ -232,8 +232,8 @@
   },
   {
     "id": "24",
-    "start": 90.98,
-    "end": 94.63,
+    "start": 72.69,
+    "end": 74.99,
     "text": "So an afternoon coffee is still there at midnight.",
     "screen": [
       "AFTERNOON COFFEE",
@@ -242,8 +242,8 @@
   },
   {
     "id": "25",
-    "start": 94.75,
-    "end": 97.75,
+    "start": 75.11,
+    "end": 77.15,
     "text": "And sleep pressure cannot be argued away.",
     "screen": [
       "THE PRESSURE CANNOT",
@@ -252,8 +252,8 @@
   },
   {
     "id": "26",
-    "start": 97.87,
-    "end": 101.82,
+    "start": 77.27,
+    "end": 79.21,
     "text": "You can only sleep it off, hour for hour.",
     "screen": [
       "YOU CAN ONLY",
@@ -262,8 +262,8 @@
   },
   {
     "id": "27",
-    "start": 101.94,
-    "end": 105.24,
+    "start": 79.33,
+    "end": 81.87,
     "text": "Sleep pressure is not a feeling. It is a molecule.",
     "screen": [
       "NOT A FEELING:",
@@ -272,8 +272,8 @@
   },
   {
     "id": "28",
-    "start": 105.36,
-    "end": 108.66,
+    "start": 81.99,
+    "end": 83.57,
     "text": "And in the morning, it has been washed out.",
     "screen": [
       "IN THE MORNING,",
@@ -282,8 +282,8 @@
   },
   {
     "id": "29",
-    "start": 109.98,
-    "end": 112.98,
+    "start": 86.07,
+    "end": 88.23,
     "text": "But pressure is only half of the story.",
     "screen": [
       "ONLY HALF",
@@ -292,8 +292,8 @@
   },
   {
     "id": "30",
-    "start": 113.1,
-    "end": 117.4,
+    "start": 88.35,
+    "end": 91.11,
     "text": "The second system is a clock, and it is set every morning.",
     "screen": [
       "A CLOCK, SET",
@@ -302,8 +302,8 @@
   },
   {
     "id": "31",
-    "start": 117.52,
-    "end": 121.47,
+    "start": 91.23,
+    "end": 94.57,
     "text": "It sits in the brain and is called the circadian rhythm.",
     "screen": [
       "THE CIRCADIAN",
@@ -312,8 +312,8 @@
   },
   {
     "id": "32",
-    "start": 121.59,
-    "end": 125.24,
+    "start": 94.69,
+    "end": 97.11,
     "text": "Light hits your eye and resets it forward every day.",
     "screen": [
       "LIGHT RESETS",
@@ -322,8 +322,8 @@
   },
   {
     "id": "33",
-    "start": 125.36,
-    "end": 128.66,
+    "start": 97.23,
+    "end": 101.45,
     "text": "Not any light: special cells detect blue light, not brightness.",
     "screen": [
       "SPECIAL CELLS SEE",
@@ -332,8 +332,8 @@
   },
   {
     "id": "34",
-    "start": 128.78,
-    "end": 132.08,
+    "start": 101.57,
+    "end": 103.78,
     "text": "They tell the pineal gland to stop making melatonin.",
     "screen": [
       "THE PINEAL GLAND",
@@ -342,8 +342,8 @@
   },
   {
     "id": "35",
-    "start": 132.2,
-    "end": 136.15,
+    "start": 103.9,
+    "end": 106.95,
     "text": "Melatonin is the dark signal that opens the gate to sleep.",
     "screen": [
       "MELATONIN IS",
@@ -352,8 +352,8 @@
   },
   {
     "id": "36",
-    "start": 136.27,
-    "end": 140.57,
+    "start": 107.07,
+    "end": 109.95,
     "text": "So if it is dark at the right time, your clock resets.",
     "screen": [
       "RIGHT DARK, RIGHT",
@@ -362,8 +362,8 @@
   },
   {
     "id": "37",
-    "start": 140.69,
-    "end": 143.39,
+    "start": 110.07,
+    "end": 111.73,
     "text": "And your body temperature dips with it.",
     "screen": [
       "BODY TEMPERATURE",
@@ -372,8 +372,8 @@
   },
   {
     "id": "38",
-    "start": 143.51,
-    "end": 146.51,
+    "start": 111.85,
+    "end": 113.48,
     "text": "And cortisol rises before you wake.",
     "screen": [
       "CORTISOL RISES",
@@ -382,8 +382,8 @@
   },
   {
     "id": "39",
-    "start": 146.63,
-    "end": 150.58,
+    "start": 113.6,
+    "end": 116.12,
     "text": "But a blue screen at midnight pushes that clock late.",
     "screen": [
       "BLUE SCREENS",
@@ -392,8 +392,8 @@
   },
   {
     "id": "40",
-    "start": 150.7,
-    "end": 155.0,
+    "start": 116.24,
+    "end": 118.66,
     "text": "So the clock is not set by when you slept last night.",
     "screen": [
       "THE CLOCK IS NOT",
@@ -402,8 +402,8 @@
   },
   {
     "id": "41",
-    "start": 155.12,
-    "end": 158.77,
+    "start": 118.78,
+    "end": 121.3,
     "text": "Jet lag is the clock and the light disagreeing.",
     "screen": [
       "JET LAG:",
@@ -412,8 +412,8 @@
   },
   {
     "id": "42",
-    "start": 158.89,
-    "end": 162.84,
+    "start": 121.42,
+    "end": 123.87,
     "text": "And night shifts set your clock at the wrong hour.",
     "screen": [
       "NIGHT SHIFTS SET",
@@ -422,8 +422,8 @@
   },
   {
     "id": "43",
-    "start": 164.16,
-    "end": 168.76,
+    "start": 126.37,
+    "end": 129.75,
     "text": "You see, sleep is not one thing. It is a cycle of stages.",
     "screen": [
       "SLEEP IS NOT",
@@ -432,8 +432,8 @@
   },
   {
     "id": "44",
-    "start": 168.88,
-    "end": 173.48,
+    "start": 129.87,
+    "end": 132.44,
     "text": "Every cycle takes about ninety minutes, and then it repeats.",
     "screen": [
       "EVERY CYCLE",
@@ -442,8 +442,8 @@
   },
   {
     "id": "45",
-    "start": 173.6,
-    "end": 177.55,
+    "start": 132.56,
+    "end": 135.27,
     "text": "It starts with light sleep, stage one, where you drift.",
     "screen": [
       "LIGHT SLEEP:",
@@ -452,8 +452,8 @@
   },
   {
     "id": "46",
-    "start": 177.67,
-    "end": 180.97,
+    "start": 135.39,
+    "end": 137.6,
     "text": "Stage two takes about half of your night.",
     "screen": [
       "STAGE TWO TAKES",
@@ -462,8 +462,8 @@
   },
   {
     "id": "47",
-    "start": 181.09,
-    "end": 184.74,
+    "start": 137.72,
+    "end": 141.06,
     "text": "Then deep sleep: slow waves, growth, and repair.",
     "screen": [
       "DEEP SLEEP:",
@@ -473,8 +473,8 @@
   },
   {
     "id": "48",
-    "start": 184.86,
-    "end": 188.16,
+    "start": 141.18,
+    "end": 143.68,
     "text": "And then REM sleep, where your eyes move fast.",
     "screen": [
       "THEN REM:",
@@ -483,8 +483,8 @@
   },
   {
     "id": "49",
-    "start": 188.28,
-    "end": 192.23,
+    "start": 143.8,
+    "end": 145.79,
     "text": "Four to six cycles is a good night.",
     "screen": [
       "FOUR TO SIX CYCLES",
@@ -493,8 +493,8 @@
   },
   {
     "id": "50",
-    "start": 192.35,
-    "end": 195.05,
+    "start": 145.91,
+    "end": 147.69,
     "text": "Early in the night you get more deep sleep.",
     "screen": [
       "EARLY NIGHT:",
@@ -503,8 +503,8 @@
   },
   {
     "id": "51",
-    "start": 195.17,
-    "end": 198.47,
+    "start": 147.81,
+    "end": 150.52,
     "text": "Towards morning, REM takes more space.",
     "screen": [
       "TOWARDS MORNING:",
@@ -513,8 +513,8 @@
   },
   {
     "id": "52",
-    "start": 198.59,
-    "end": 201.89,
+    "start": 150.64,
+    "end": 152.97,
     "text": "Wake in the middle of deep sleep, and you feel terrible.",
     "screen": [
       "WAKE IN DEEP SLEEP:",
@@ -523,8 +523,8 @@
   },
   {
     "id": "53",
-    "start": 202.01,
-    "end": 205.96,
+    "start": 153.09,
+    "end": 155.39,
     "text": "And wake at the end of REM, and you feel fine.",
     "screen": [
       "WAKE AT THE END OF",
@@ -533,8 +533,8 @@
   },
   {
     "id": "54",
-    "start": 206.08,
-    "end": 209.73,
+    "start": 155.51,
+    "end": 158.17,
     "text": "So the stages are the shape of the night.",
     "screen": [
       "THE STAGES ARE",
@@ -543,8 +543,8 @@
   },
   {
     "id": "55",
-    "start": 209.85,
-    "end": 213.8,
+    "start": 158.29,
+    "end": 160.21,
     "text": "The first half of the night is for the body.",
     "screen": [
       "FIRST HALF:",
@@ -553,8 +553,8 @@
   },
   {
     "id": "56",
-    "start": 213.92,
-    "end": 217.87,
+    "start": 160.33,
+    "end": 162.47,
     "text": "The last half is for memory and dreams.",
     "screen": [
       "THE LAST HALF:",
@@ -563,8 +563,8 @@
   },
   {
     "id": "57",
-    "start": 219.19,
-    "end": 220.69,
+    "start": 164.97,
+    "end": 165.59,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -573,8 +573,8 @@
   },
   {
     "id": "58",
-    "start": 220.81,
-    "end": 225.11,
+    "start": 165.71,
+    "end": 169.19,
     "text": "That restoration is not for your body. It is for your brain.",
     "screen": [
       "NOT FOR THE BODY;",
@@ -583,8 +583,8 @@
   },
   {
     "id": "59",
-    "start": 225.23,
-    "end": 228.88,
+    "start": 169.31,
+    "end": 172.33,
     "text": "In deep sleep, the fluid around your brain opens wide.",
     "screen": [
       "THE FLUID AROUND IT",
@@ -593,8 +593,8 @@
   },
   {
     "id": "60",
-    "start": 229.0,
-    "end": 232.0,
+    "start": 172.45,
+    "end": 175.5,
     "text": "The glymphatic system, a cleaning pathway, starts to flush.",
     "screen": [
       "THE *GLYMPHATIC*",
@@ -603,8 +603,8 @@
   },
   {
     "id": "61",
-    "start": 232.12,
-    "end": 235.77,
+    "start": 175.62,
+    "end": 179.17,
     "text": "Brain cells make waste all day, including a protein called amyloid.",
     "screen": [
       "A PROTEIN CALLED",
@@ -613,8 +613,8 @@
   },
   {
     "id": "62",
-    "start": 235.89,
-    "end": 238.59,
+    "start": 179.29,
+    "end": 181.62,
     "text": "During deep sleep, that waste is washed away.",
     "screen": [
       "DURING DEEP SLEEP:",
@@ -623,8 +623,8 @@
   },
   {
     "id": "63",
-    "start": 238.71,
-    "end": 242.01,
+    "start": 181.74,
+    "end": 184.26,
     "text": "The same protein is one of the plaques seen in Alzheimer's.",
     "screen": [
       "THE SAME PROTEIN",
@@ -633,8 +633,8 @@
   },
   {
     "id": "64",
-    "start": 242.13,
-    "end": 245.78,
+    "start": 184.38,
+    "end": 187.67,
     "text": "So your brain spends a third of its life cleaning.",
     "screen": [
       "A THIRD OF LIFE",
@@ -643,8 +643,8 @@
   },
   {
     "id": "65",
-    "start": 245.9,
-    "end": 248.6,
+    "start": 187.79,
+    "end": 190.05,
     "text": "And your body is almost completely paralysed.",
     "screen": [
       "THE BODY IS ALMOST",
@@ -653,8 +653,8 @@
   },
   {
     "id": "66",
-    "start": 248.72,
-    "end": 251.72,
+    "start": 190.17,
+    "end": 191.85,
     "text": "The brainstem switches the muscles off.",
     "screen": [
       "THE BRAINSTEM SWITCHES",
@@ -663,8 +663,8 @@
   },
   {
     "id": "67",
-    "start": 251.84,
-    "end": 255.14,
+    "start": 191.97,
+    "end": 193.87,
     "text": "So you cannot act out your dreams.",
     "screen": [
       "SO YOU CANNOT ACT",
@@ -673,8 +673,8 @@
   },
   {
     "id": "68",
-    "start": 255.26,
-    "end": 259.21,
+    "start": 193.99,
+    "end": 196.68,
     "text": "And the same switch that opens the cleaning closes the body.",
     "screen": [
       "THE SAME SWITCH",
@@ -683,8 +683,8 @@
   },
   {
     "id": "69",
-    "start": 259.33,
-    "end": 262.03,
+    "start": 196.8,
+    "end": 199.34,
     "text": "And the flow is driven by slow waves and pulses.",
     "screen": [
       "DRIVEN BY SLOW",
@@ -693,8 +693,8 @@
   },
   {
     "id": "70",
-    "start": 262.15,
-    "end": 265.45,
+    "start": 199.46,
+    "end": 201.48,
     "text": "Sleep pills can get in the way of the flush.",
     "screen": [
       "SLEEP PILLS CAN",
@@ -703,8 +703,8 @@
   },
   {
     "id": "71",
-    "start": 266.77,
-    "end": 270.72,
+    "start": 203.98,
+    "end": 206.16,
     "text": "But it does one more thing, and it is not cleaning.",
     "screen": [
       "IT DOES ONE",
@@ -713,8 +713,8 @@
   },
   {
     "id": "72",
-    "start": 270.84,
-    "end": 274.79,
+    "start": 206.28,
+    "end": 208.82,
     "text": "Sleep builds the memory of the day you just had.",
     "screen": [
       "SLEEP BUILDS THE",
@@ -723,8 +723,8 @@
   },
   {
     "id": "73",
-    "start": 274.91,
-    "end": 277.61,
+    "start": 208.94,
+    "end": 210.93,
     "text": "The day's experiences replay in deep sleep.",
     "screen": [
       "THE DAY'S",
@@ -733,8 +733,8 @@
   },
   {
     "id": "74",
-    "start": 277.73,
-    "end": 280.43,
+    "start": 211.05,
+    "end": 213.14,
     "text": "Your hippocampus replays them to your cortex.",
     "screen": [
       "THE HIPPOCAMPUS",
@@ -744,8 +744,8 @@
   },
   {
     "id": "75",
-    "start": 280.55,
-    "end": 283.85,
+    "start": 213.26,
+    "end": 216,
     "text": "Slow waves and spindles carry them into lasting stores.",
     "screen": [
       "SLOW WAVES AND",
@@ -754,8 +754,8 @@
   },
   {
     "id": "76",
-    "start": 283.97,
-    "end": 287.92,
+    "start": 216.12,
+    "end": 219.14,
     "text": "So you practice, then sleep, and then you can do it.",
     "screen": [
       "PRACTICE, THEN SLEEP,",
@@ -764,8 +764,8 @@
   },
   {
     "id": "77",
-    "start": 288.04,
-    "end": 291.99,
+    "start": 219.26,
+    "end": 221.54,
     "text": "That is why a skill needs a night, not just a lesson.",
     "screen": [
       "A SKILL NEEDS",
@@ -774,8 +774,8 @@
   },
   {
     "id": "78",
-    "start": 292.11,
-    "end": 294.81,
+    "start": 221.66,
+    "end": 224.71,
     "text": "And procedural memory grows in late REM.",
     "screen": [
       "PROCEDURAL MEMORY",
@@ -784,8 +784,8 @@
   },
   {
     "id": "79",
-    "start": 294.93,
-    "end": 298.58,
+    "start": 224.83,
+    "end": 228.12,
     "text": "Whereas facts and places need the slow waves of deep sleep.",
     "screen": [
       "FACTS AND PLACES",
@@ -794,8 +794,8 @@
   },
   {
     "id": "80",
-    "start": 298.7,
-    "end": 302.35,
+    "start": 228.24,
+    "end": 230.42,
     "text": "And that is why you should sleep before the exam.",
     "screen": [
       "SLEEP BEFORE",
@@ -804,8 +804,8 @@
   },
   {
     "id": "81",
-    "start": 302.47,
-    "end": 305.77,
+    "start": 230.54,
+    "end": 232.08,
     "text": "The night before is already too late.",
     "screen": [
       "THE NIGHT BEFORE",
@@ -814,8 +814,8 @@
   },
   {
     "id": "82",
-    "start": 305.89,
-    "end": 309.54,
+    "start": 232.2,
+    "end": 234.34,
     "text": "And that is why sleep is the price of learning.",
     "screen": [
       "SLEEP IS THE",
@@ -824,8 +824,8 @@
   },
   {
     "id": "83",
-    "start": 309.66,
-    "end": 312.96,
+    "start": 234.46,
+    "end": 236.26,
     "text": "And the brain only keeps what it replayed.",
     "screen": [
       "ONLY KEEPS WHAT",
@@ -834,8 +834,8 @@
   },
   {
     "id": "84",
-    "start": 313.08,
-    "end": 316.08,
+    "start": 236.38,
+    "end": 239.19,
     "text": "So memory is not stored by studying harder.",
     "screen": [
       "NOT STORED BY",
@@ -844,8 +844,8 @@
   },
   {
     "id": "85",
-    "start": 317.4,
-    "end": 320.7,
+    "start": 241.69,
+    "end": 243.85,
     "text": "Now the strange part, and the part you remember.",
     "screen": [
       "NOW THE PART",
@@ -854,8 +854,8 @@
   },
   {
     "id": "86",
-    "start": 320.82,
-    "end": 324.12,
+    "start": 243.97,
+    "end": 245.77,
     "text": "You dream for about two hours every night.",
     "screen": [
       "YOU DREAM FOR",
@@ -864,8 +864,8 @@
   },
   {
     "id": "87",
-    "start": 324.24,
-    "end": 327.54,
+    "start": 245.89,
+    "end": 248.34,
     "text": "Dreams are made in REM, while the cortex is awake.",
     "screen": [
       "DREAMS ARE MADE",
@@ -874,8 +874,8 @@
   },
   {
     "id": "88",
-    "start": 327.66,
-    "end": 331.31,
+    "start": 248.46,
+    "end": 251.03,
     "text": "Your eyes move, and your cortex fires like it is awake.",
     "screen": [
       "EYES MOVE, CORTEX",
@@ -884,8 +884,8 @@
   },
   {
     "id": "89",
-    "start": 331.43,
-    "end": 335.38,
+    "start": 251.15,
+    "end": 253.77,
     "text": "But the body is switched off: it is called atonia.",
     "screen": [
       "THE BODY IS",
@@ -894,8 +894,8 @@
   },
   {
     "id": "90",
-    "start": 335.5,
-    "end": 338.8,
+    "start": 253.89,
+    "end": 258.26,
     "text": "Half awake inside REM, and that is sleep paralysis.",
     "screen": [
       "HALF AWAKE IN REM",
@@ -904,8 +904,8 @@
   },
   {
     "id": "91",
-    "start": 338.92,
-    "end": 342.22,
+    "start": 258.38,
+    "end": 260.76,
     "text": "So the monster on your chest is a locked body.",
     "screen": [
       "THE MONSTER IS",
@@ -914,8 +914,8 @@
   },
   {
     "id": "92",
-    "start": 342.34,
-    "end": 345.34,
+    "start": 260.88,
+    "end": 263.88,
     "text": "And the old woman in the corner is your room firing early.",
     "screen": [
       "THE OLD WOMAN",
@@ -924,8 +924,8 @@
   },
   {
     "id": "93",
-    "start": 345.46,
-    "end": 349.41,
+    "start": 264,
+    "end": 266.54,
     "text": "Most dreams fade within minutes of waking.",
     "screen": [
       "DREAMS FADE",
@@ -934,8 +934,8 @@
   },
   {
     "id": "94",
-    "start": 349.53,
-    "end": 352.83,
+    "start": 266.66,
+    "end": 268.08,
     "text": "And you forget almost all of them.",
     "screen": [
       "ALMOST ALL OF THEM",
@@ -944,8 +944,8 @@
   },
   {
     "id": "95",
-    "start": 352.95,
-    "end": 355.95,
+    "start": 268.2,
+    "end": 269.9,
     "text": "But you can train yourself to remember them.",
     "screen": [
       "YOU CAN *TRAIN*",
@@ -954,8 +954,8 @@
   },
   {
     "id": "96",
-    "start": 356.07,
-    "end": 358.77,
+    "start": 270.02,
+    "end": 272.49,
     "text": "And a dream journal works better than a screen.",
     "screen": [
       "A *JOURNAL* BEATS",
@@ -964,8 +964,8 @@
   },
   {
     "id": "97",
-    "start": 358.89,
-    "end": 361.89,
+    "start": 272.61,
+    "end": 274.89,
     "text": "Lucid dreamers can signal with their eyes.",
     "screen": [
       "LUCID DREAMERS",
@@ -974,8 +974,8 @@
   },
   {
     "id": "98",
-    "start": 362.01,
-    "end": 364.71,
+    "start": 275.01,
+    "end": 276.59,
     "text": "And some people even talk in their sleep.",
     "screen": [
       "SOME PEOPLE TALK",
@@ -984,8 +984,8 @@
   },
   {
     "id": "99",
-    "start": 366.03,
-    "end": 369.33,
+    "start": 279.09,
+    "end": 280.65,
     "text": "But we do not all sleep the same way.",
     "screen": [
       "WE DO NOT ALL",
@@ -994,8 +994,8 @@
   },
   {
     "id": "100",
-    "start": 369.45,
-    "end": 372.75,
+    "start": 280.77,
+    "end": 283.55,
     "text": "Your clock is set at birth, and by the light of your mornings.",
     "screen": [
       "THE CLOCK IS SET",
@@ -1004,8 +1004,8 @@
   },
   {
     "id": "101",
-    "start": 372.87,
-    "end": 376.52,
+    "start": 283.67,
+    "end": 287.01,
     "text": "The early birds and the night owls are called chronotypes.",
     "screen": [
       "EARLY BIRDS AND",
@@ -1015,8 +1015,8 @@
   },
   {
     "id": "102",
-    "start": 376.64,
-    "end": 379.34,
+    "start": 287.13,
+    "end": 289.65,
     "text": "And teenagers shift later by about two hours.",
     "screen": [
       "TEENAGERS SHIFT",
@@ -1025,8 +1025,8 @@
   },
   {
     "id": "103",
-    "start": 379.46,
-    "end": 382.46,
+    "start": 289.77,
+    "end": 293.01,
     "text": "Their biology says get up late, and we send them to school early.",
     "screen": [
       "THEIR BIOLOGY SAYS",
@@ -1035,8 +1035,8 @@
   },
   {
     "id": "104",
-    "start": 382.58,
-    "end": 385.88,
+    "start": 293.13,
+    "end": 295.84,
     "text": "So they lose sleep nearly every single weekday.",
     "screen": [
       "THEY LOSE SLEEP",
@@ -1045,8 +1045,8 @@
   },
   {
     "id": "105",
-    "start": 386.0,
-    "end": 389.0,
+    "start": 295.96,
+    "end": 299.9,
     "text": "And in districts that started later, attendance rose and grades improved.",
     "screen": [
       "LATER START TIMES",
@@ -1055,8 +1055,8 @@
   },
   {
     "id": "106",
-    "start": 389.12,
-    "end": 391.82,
+    "start": 300.02,
+    "end": 302.2,
     "text": "Because a tired teenager is not a lazy teenager.",
     "screen": [
       "A TIRED TEENAGER",
@@ -1065,8 +1065,8 @@
   },
   {
     "id": "107",
-    "start": 391.94,
-    "end": 394.94,
+    "start": 302.32,
+    "end": 304.29,
     "text": "And their clock is already at its worst in the morning.",
     "screen": [
       "THE CLOCK IS",
@@ -1075,8 +1075,8 @@
   },
   {
     "id": "108",
-    "start": 395.06,
-    "end": 399.01,
+    "start": 304.41,
+    "end": 306.69,
     "text": "So they are not being difficult, they are being shifted.",
     "screen": [
       "NOT *DIFFICULT* —",
@@ -1085,8 +1085,8 @@
   },
   {
     "id": "109",
-    "start": 399.13,
-    "end": 402.43,
+    "start": 306.81,
+    "end": 309.07,
     "text": "And the same is true of every night-shift worker.",
     "screen": [
       "AND SO DOES EVERY",
@@ -1095,8 +1095,8 @@
   },
   {
     "id": "110",
-    "start": 402.55,
-    "end": 405.85,
+    "start": 309.19,
+    "end": 310.63,
     "text": "And of every one of us on Monday.",
     "screen": [
       "AND EVERY ONE",
@@ -1105,8 +1105,8 @@
   },
   {
     "id": "111",
-    "start": 405.97,
-    "end": 408.97,
+    "start": 310.75,
+    "end": 312.96,
     "text": "Some of us are forced into the wrong clock every week.",
     "screen": [
       "FORCED INTO",
@@ -1115,8 +1115,8 @@
   },
   {
     "id": "112",
-    "start": 409.09,
-    "end": 412.09,
+    "start": 313.08,
+    "end": 314.74,
     "text": "And a late clock is still a body clock.",
     "screen": [
       "A LATE CLOCK",
@@ -1125,8 +1125,8 @@
   },
   {
     "id": "113",
-    "start": 413.41,
-    "end": 417.06,
+    "start": 317.24,
+    "end": 320.46,
     "text": "Now the strange part: what happens when you do not sleep?",
     "screen": [
       "WHAT HAPPENS",
@@ -1135,8 +1135,8 @@
   },
   {
     "id": "114",
-    "start": 417.18,
-    "end": 420.83,
+    "start": 320.58,
+    "end": 323.89,
     "text": "Seventeen hours awake is a car crash waiting for a driver.",
     "screen": [
       "SEVENTEEN HOURS",
@@ -1145,8 +1145,8 @@
   },
   {
     "id": "115",
-    "start": 420.95,
-    "end": 424.9,
+    "start": 324.01,
+    "end": 326.75,
     "text": "One large study compared it to a small amount of alcohol.",
     "screen": [
       "COMPARED TO",
@@ -1156,8 +1156,8 @@
   },
   {
     "id": "116",
-    "start": 425.02,
-    "end": 428.97,
+    "start": 326.87,
+    "end": 330.49,
     "text": "Around 0.05 percent, which is the legal limit in many places.",
     "screen": [
       "AROUND 0.05 PERCENT",
@@ -1166,8 +1166,8 @@
   },
   {
     "id": "117",
-    "start": 429.09,
-    "end": 432.74,
+    "start": 330.61,
+    "end": 333.27,
     "text": "You miss things, and you notice less than you think.",
     "screen": [
       "YOU MISS THINGS",
@@ -1176,8 +1176,8 @@
   },
   {
     "id": "118",
-    "start": 432.86,
-    "end": 436.81,
+    "start": 333.39,
+    "end": 336.08,
     "text": "Your brain falls asleep for two seconds while you are awake.",
     "screen": [
       "THE BRAIN FALLS",
@@ -1186,8 +1186,8 @@
   },
   {
     "id": "119",
-    "start": 436.93,
-    "end": 440.58,
+    "start": 336.2,
+    "end": 338.5,
     "text": "Those two seconds are the ones that crash the car.",
     "screen": [
       "TWO SECONDS",
@@ -1196,8 +1196,8 @@
   },
   {
     "id": "120",
-    "start": 440.7,
-    "end": 443.4,
+    "start": 338.62,
+    "end": 340.64,
     "text": "The record holder stayed awake eleven days.",
     "screen": [
       "THE RECORD:",
@@ -1206,8 +1206,8 @@
   },
   {
     "id": "121",
-    "start": 443.52,
-    "end": 446.52,
+    "start": 340.76,
+    "end": 342.73,
     "text": "He recovered with about a day of sleep.",
     "screen": [
       "RECOVERED WITH",
@@ -1216,8 +1216,8 @@
   },
   {
     "id": "122",
-    "start": 446.64,
-    "end": 449.94,
+    "start": 342.85,
+    "end": 345.56,
     "text": "So the debt was paid back, night by night.",
     "screen": [
       "PAID BACK NIGHT",
@@ -1226,8 +1226,8 @@
   },
   {
     "id": "123",
-    "start": 450.06,
-    "end": 453.36,
+    "start": 345.68,
+    "end": 347.82,
     "text": "And there is no way to store sleep in advance.",
     "screen": [
       "NO WAY TO",
@@ -1236,8 +1236,8 @@
   },
   {
     "id": "124",
-    "start": 453.48,
-    "end": 456.48,
+    "start": 347.94,
+    "end": 349.57,
     "text": "Or to pay it off once and be done.",
     "screen": [
       "OR PAY IT OFF",
@@ -1246,8 +1246,8 @@
   },
   {
     "id": "125",
-    "start": 456.6,
-    "end": 459.9,
+    "start": 349.69,
+    "end": 351.87,
     "text": "So sleep is not a habit you can put off.",
     "screen": [
       "NOT A HABIT",
@@ -1256,8 +1256,8 @@
   },
   {
     "id": "126",
-    "start": 460.02,
-    "end": 463.97,
+    "start": 351.99,
+    "end": 354.2,
     "text": "And your brain pays for a late night at the wheel.",
     "screen": [
       "A LATE NIGHT",
@@ -1267,8 +1267,8 @@
   },
   {
     "id": "127",
-    "start": 465.29,
-    "end": 468.29,
+    "start": 356.7,
+    "end": 359.22,
     "text": "But the weirdest sleep is in the sea.",
     "screen": [
       "THE WEIRDEST SLEEP",
@@ -1277,8 +1277,8 @@
   },
   {
     "id": "128",
-    "start": 468.41,
-    "end": 471.11,
+    "start": 359.34,
+    "end": 361.36,
     "text": "Dolphins sleep with only half a brain.",
     "screen": [
       "DOLPHINS SLEEP",
@@ -1287,8 +1287,8 @@
   },
   {
     "id": "129",
-    "start": 471.23,
-    "end": 474.23,
+    "start": 361.48,
+    "end": 363.47,
     "text": "The other half swims and watches the water.",
     "screen": [
       "THE OTHER HALF",
@@ -1297,8 +1297,8 @@
   },
   {
     "id": "130",
-    "start": 474.35,
-    "end": 477.35,
+    "start": 363.59,
+    "end": 365.41,
     "text": "They swim with one eye open, one closed.",
     "screen": [
       "ONE EYE *OPEN*,",
@@ -1307,8 +1307,8 @@
   },
   {
     "id": "131",
-    "start": 477.47,
-    "end": 479.87,
+    "start": 365.53,
+    "end": 368.1,
     "text": "Giraffes sleep about thirty minutes a day.",
     "screen": [
       "GIRAFFES: THIRTY",
@@ -1317,8 +1317,8 @@
   },
   {
     "id": "132",
-    "start": 479.99,
-    "end": 482.69,
+    "start": 368.22,
+    "end": 370.52,
     "text": "Bats sleep more than twenty hours a day.",
     "screen": [
       "BATS: MORE THAN",
@@ -1327,8 +1327,8 @@
   },
   {
     "id": "133",
-    "start": 482.81,
-    "end": 485.51,
+    "start": 370.64,
+    "end": 372.85,
     "text": "Some birds sleep while they are gliding.",
     "screen": [
       "SOME BIRDS SLEEP",
@@ -1337,8 +1337,8 @@
   },
   {
     "id": "134",
-    "start": 485.63,
-    "end": 488.33,
+    "start": 372.97,
+    "end": 374.77,
     "text": "So sleep is not a human weakness.",
     "screen": [
       "SLEEP IS NOT",
@@ -1347,8 +1347,8 @@
   },
   {
     "id": "135",
-    "start": 488.45,
-    "end": 491.75,
+    "start": 374.89,
+    "end": 376.67,
     "text": "And the brain always needs a nightly reset.",
     "screen": [
       "THE BRAIN NEEDS",
@@ -1357,8 +1357,8 @@
   },
   {
     "id": "136",
-    "start": 491.87,
-    "end": 495.82,
+    "start": 376.79,
+    "end": 379.57,
     "text": "And this has been going on for hundreds of millions of years.",
     "screen": [
       "HUNDREDS OF MILLIONS",
@@ -1367,8 +1367,8 @@
   },
   {
     "id": "137",
-    "start": 495.94,
-    "end": 499.59,
+    "start": 379.69,
+    "end": 382.04,
     "text": "And the first eyes on Earth were made for the first sleep.",
     "screen": [
       "THE FIRST EYES",
@@ -1377,8 +1377,8 @@
   },
   {
     "id": "138",
-    "start": 499.71,
-    "end": 503.36,
+    "start": 382.16,
+    "end": 384.58,
     "text": "So the ancestors of everything slept, and we do too.",
     "screen": [
       "THE ANCESTORS",
@@ -1387,8 +1387,8 @@
   },
   {
     "id": "139",
-    "start": 503.48,
-    "end": 506.78,
+    "start": 384.7,
+    "end": 387.24,
     "text": "It is older than every creature that has eyes.",
     "screen": [
       "OLDER THAN EVERY",
@@ -1397,8 +1397,8 @@
   },
   {
     "id": "140",
-    "start": 506.9,
-    "end": 509.9,
+    "start": 387.36,
+    "end": 389.02,
     "text": "And it has never needed to be learned.",
     "screen": [
       "NEVER NEEDED",
@@ -1407,8 +1407,8 @@
   },
   {
     "id": "141",
-    "start": 511.22,
-    "end": 515.17,
+    "start": 391.52,
+    "end": 394.81,
     "text": "Which brings us to tonight, and what one night costs.",
     "screen": [
       "WHAT DOES ONE",
@@ -1417,8 +1417,8 @@
   },
   {
     "id": "142",
-    "start": 515.29,
-    "end": 517.99,
+    "start": 394.93,
+    "end": 397.02,
     "text": "Most adults need seven to nine hours.",
     "screen": [
       "SEVEN TO NINE",
@@ -1427,8 +1427,8 @@
   },
   {
     "id": "143",
-    "start": 518.11,
-    "end": 522.06,
+    "start": 397.14,
+    "end": 400,
     "text": "Too little sleep is linked to heart disease and weight gain.",
     "screen": [
       "TOO LITTLE SLEEP,",
@@ -1437,8 +1437,8 @@
   },
   {
     "id": "144",
-    "start": 522.18,
-    "end": 525.18,
+    "start": 400.12,
+    "end": 401.82,
     "text": "And too much sleep is linked to stroke.",
     "screen": [
       "TOO MUCH SLEEP",
@@ -1447,8 +1447,8 @@
   },
   {
     "id": "145",
-    "start": 525.3,
-    "end": 528.0,
+    "start": 401.94,
+    "end": 404.12,
     "text": "Long naps make you wake up groggy.",
     "screen": [
       "LONG NAPS MAKE",
@@ -1457,8 +1457,8 @@
   },
   {
     "id": "146",
-    "start": 528.12,
-    "end": 532.07,
+    "start": 404.24,
+    "end": 407.24,
     "text": "A short nap hides a few minutes, but not the debt.",
     "screen": [
       "A SHORT NAP DOES",
@@ -1467,8 +1467,8 @@
   },
   {
     "id": "147",
-    "start": 532.19,
-    "end": 534.89,
+    "start": 407.36,
+    "end": 409.11,
     "text": "And a regular routine beats any pill.",
     "screen": [
       "A ROUTINE BEATS",
@@ -1477,8 +1477,8 @@
   },
   {
     "id": "148",
-    "start": 535.01,
-    "end": 538.01,
+    "start": 409.23,
+    "end": 411.63,
     "text": "Keep the same wake time, even on weekends.",
     "screen": [
       "THE SAME WAKE TIME,",
@@ -1487,8 +1487,8 @@
   },
   {
     "id": "149",
-    "start": 538.13,
-    "end": 540.83,
+    "start": 411.75,
+    "end": 413.86,
     "text": "Keep the room dark, cool, and quiet.",
     "screen": [
       "DARK, COOL,",
@@ -1497,8 +1497,8 @@
   },
   {
     "id": "150",
-    "start": 540.95,
-    "end": 543.0,
+    "start": 413.98,
+    "end": 415.88,
     "text": "And cut caffeine after noon.",
     "screen": [
       "CUT CAFFEINE",
@@ -1507,8 +1507,8 @@
   },
   {
     "id": "151",
-    "start": 543.12,
-    "end": 545.82,
+    "start": 416,
+    "end": 418.04,
     "text": "And that will change your memory tomorrow.",
     "screen": [
       "IT CHANGES YOUR",
@@ -1517,8 +1517,8 @@
   },
   {
     "id": "152",
-    "start": 545.94,
-    "end": 550.89,
+    "start": 418.16,
+    "end": 421.78,
     "text": "And the man who keeps the same wake time is the one who remembers more.",
     "screen": [
       "THE SAME WAKE TIME",
@@ -1527,8 +1527,8 @@
   },
   {
     "id": "153",
-    "start": 551.01,
-    "end": 554.66,
+    "start": 421.9,
+    "end": 424.49,
     "text": "So one night is not a payment, it is a repair.",
     "screen": [
       "ONE NIGHT IS",
@@ -1537,8 +1537,8 @@
   },
   {
     "id": "154",
-    "start": 554.78,
-    "end": 558.08,
+    "start": 424.61,
+    "end": 426.6,
     "text": "And a body clock running late cannot be cheated.",
     "screen": [
       "THE CLOCK CANNOT",
@@ -1547,8 +1547,8 @@
   },
   {
     "id": "155",
-    "start": 559.4,
-    "end": 562.4,
+    "start": 429.1,
+    "end": 430.68,
     "text": "So what does all this mean for tonight?",
     "screen": [
       "WHAT DOES IT MEAN",
@@ -1557,8 +1557,8 @@
   },
   {
     "id": "156",
-    "start": 562.52,
-    "end": 566.47,
+    "start": 430.8,
+    "end": 433.37,
     "text": "It means you cannot skip it, and you cannot store it.",
     "screen": [
       "YOU CANNOT SKIP",
@@ -1567,8 +1567,8 @@
   },
   {
     "id": "157",
-    "start": 566.59,
-    "end": 570.24,
+    "start": 433.49,
+    "end": 435.51,
     "text": "You can only borrow it one night at a time.",
     "screen": [
       "YOU CAN ONLY",
@@ -1578,8 +1578,8 @@
   },
   {
     "id": "158",
-    "start": 570.36,
-    "end": 573.66,
+    "start": 435.63,
+    "end": 438.1,
     "text": "And every night your brain is repaired and reset.",
     "screen": [
       "REPAIRED AND",
@@ -1588,8 +1588,8 @@
   },
   {
     "id": "159",
-    "start": 573.78,
-    "end": 576.78,
+    "start": 438.22,
+    "end": 439.85,
     "text": "That is the price of learning and memory.",
     "screen": [
       "THE PRICE OF",
@@ -1598,8 +1598,8 @@
   },
   {
     "id": "160",
-    "start": 576.9,
-    "end": 580.2,
+    "start": 439.97,
+    "end": 441.65,
     "text": "So a third of your life is not wasted.",
     "screen": [
       "A THIRD OF LIFE",
@@ -1608,8 +1608,8 @@
   },
   {
     "id": "161",
-    "start": 580.32,
-    "end": 583.97,
+    "start": 441.77,
+    "end": 443.64,
     "text": "It is the part where the day is paid for.",
     "screen": [
       "THE PART WHERE",
@@ -1618,8 +1618,8 @@
   },
   {
     "id": "162",
-    "start": 584.09,
-    "end": 587.39,
+    "start": 443.76,
+    "end": 445.78,
     "text": "And tonight is the third that pays for tomorrow.",
     "screen": [
       "THE THIRD THAT",
@@ -1628,8 +1628,8 @@
   },
   {
     "id": "163",
-    "start": 587.51,
-    "end": 590.81,
+    "start": 445.9,
+    "end": 447.53,
     "text": "So is sleep the wasted third of your life?",
     "screen": [
       "THE WASTED",
@@ -1638,8 +1638,8 @@
   },
   {
     "id": "164",
-    "start": 590.93,
-    "end": 595.23,
+    "start": 447.65,
+    "end": 450.6,
     "text": "Or is it the third that makes the other two worth having?",
     "screen": [
       "THE THIRD THAT",
@@ -1649,8 +1649,8 @@
   },
   {
     "id": "165",
-    "start": 595.35,
-    "end": 600.6,
+    "start": 450.72,
+    "end": 453.91,
     "text": "And one night is not a debt you can carry, it is a house you rebuild.",
     "screen": [
       "NOT A DEBT:",
@@ -1659,8 +1659,8 @@
   },
   {
     "id": "166",
-    "start": 600.72,
-    "end": 605.02,
+    "start": 454.03,
+    "end": 458.16,
     "text": "So tonight, when you sleep, you are learning how to remember tomorrow.",
     "screen": [
       "YOU ARE LEARNING",
@@ -1669,8 +1669,8 @@
   },
   {
     "id": "167",
-    "start": 605.14,
-    "end": 608.44,
+    "start": 458.28,
+    "end": 461.4,
     "text": "You are not wasting tonight. You are building tomorrow.",
     "screen": [
       "NOT WASTING IT —",
@@ -1679,8 +1679,8 @@
   },
   {
     "id": "168",
-    "start": 608.56,
-    "end": 612.51,
+    "start": 461.52,
+    "end": 464.42,
     "text": "And a third of your life is a third of your memory.",
     "screen": [
       "A THIRD OF LIFE",

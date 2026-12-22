@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "So what is your brain doing for all those hours?",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "And why does it shut itself down at all?",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "And the answer is not what it looks like.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "Every animal sleeps, and every one of them can die without it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "So tonight, while you sleep, something is being repaired.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "You see, there are two separate systems that make you sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "The first is pressure, and it builds up while you are awake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "Every hour awake, a chemical called adenosine climbs in your brain.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "It gathers in the cortex and slows your brain cells down.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "The more it builds, the more sleep pressure you carry.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "Caffeine blocks the receptor where adenosine would land.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "So coffee hides the tiredness, not the pressure underneath.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "And when it wears off, all of that debt comes back.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "About half of the caffeine you drink is still there after five hours.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "So an afternoon coffee is still there at midnight.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "And sleep pressure cannot be argued away.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "You can only sleep it off, hour for hour.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "Sleep pressure is not a feeling. It is a molecule.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "And in the morning, it has been washed out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "But pressure is only half of the story.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "The second system is a clock, and it is set every morning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "It sits in the brain and is called the circadian rhythm.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "Light hits your eye and resets it forward every day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "Not any light: special cells detect blue light, not brightness.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "They tell the pineal gland to stop making melatonin.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "Melatonin is the dark signal that opens the gate to sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "So if it is dark at the right time, your clock resets.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "And your body temperature dips with it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "And cortisol rises before you wake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "But a blue screen at midnight pushes that clock late.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "So the clock is not set by when you slept last night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "Jet lag is the clock and the light disagreeing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "And night shifts set your clock at the wrong hour.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "You see, sleep is not one thing. It is a cycle of stages.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "Every cycle takes about ninety minutes, and then it repeats.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "It starts with light sleep, stage one, where you drift.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "Stage two takes about half of your night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "Then deep sleep: slow waves, growth, and repair.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "And then REM sleep, where your eyes move fast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "Four to six cycles is a good night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "Early in the night you get more deep sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "Towards morning, REM takes more space.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "Wake in the middle of deep sleep, and you feel terrible.",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "And wake at the end of REM, and you feel fine.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "So the stages are the shape of the night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "The first half of the night is for the body.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "The last half is for memory and dreams.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "That restoration is not for your body. It is for your brain.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "In deep sleep, the fluid around your brain opens wide.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "The glymphatic system, a cleaning pathway, starts to flush.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "Brain cells make waste all day, including a protein called amyloid.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "During deep sleep, that waste is washed away.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "The same protein is one of the plaques seen in Alzheimer's.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "So your brain spends a third of its life cleaning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "And your body is almost completely paralysed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "The brainstem switches the muscles off.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "So you cannot act out your dreams.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "And the same switch that opens the cleaning closes the body.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "And the flow is driven by slow waves and pulses.",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "Sleep pills can get in the way of the flush.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "But it does one more thing, and it is not cleaning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "Sleep builds the memory of the day you just had.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "The day's experiences replay in deep sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "Your hippocampus replays them to your cortex.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "Slow waves and spindles carry them into lasting stores.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "So you practice, then sleep, and then you can do it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "That is why a skill needs a night, not just a lesson.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "And procedural memory grows in late REM.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "Whereas facts and places need the slow waves of deep sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "And that is why you should sleep before the exam.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "The night before is already too late.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "And that is why sleep is the price of learning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "And the brain only keeps what it replayed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "So memory is not stored by studying harder.",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "Now the strange part, and the part you remember.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "You dream for about two hours every night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "Dreams are made in REM, while the cortex is awake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "Your eyes move, and your cortex fires like it is awake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "But the body is switched off: it is called atonia.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "Half awake inside REM, and that is sleep paralysis.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "So the monster on your chest is a locked body.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "And the old woman in the corner is your room firing early.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "Most dreams fade within minutes of waking.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "And you forget almost all of them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "But you can train yourself to remember them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "And a dream journal works better than a screen.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "Lucid dreamers can signal with their eyes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "And some people even talk in their sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "But we do not all sleep the same way.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "Your clock is set at birth, and by the light of your mornings.",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "The early birds and the night owls are called chronotypes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "And teenagers shift later by about two hours.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "Their biology says get up late, and we send them to school early.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "So they lose sleep nearly every single weekday.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "And in districts that started later, attendance rose and grades improved.",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "Because a tired teenager is not a lazy teenager.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "And their clock is already at its worst in the morning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "So they are not being difficult, they are being shifted.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "And the same is true of every night-shift worker.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "And of every one of us on Monday.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "Some of us are forced into the wrong clock every week.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "And a late clock is still a body clock.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "Now the strange part: what happens when you do not sleep?",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "Seventeen hours awake is a car crash waiting for a driver.",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "One large study compared it to a small amount of alcohol.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "Around 0.05 percent, which is the legal limit in many places.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "You miss things, and you notice less than you think.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "Your brain falls asleep for two seconds while you are awake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "Those two seconds are the ones that crash the car.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "The record holder stayed awake eleven days.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "He recovered with about a day of sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "So the debt was paid back, night by night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "And there is no way to store sleep in advance.",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "Or to pay it off once and be done.",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "So sleep is not a habit you can put off.",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "And your brain pays for a late night at the wheel.",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "But the weirdest sleep is in the sea.",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "Dolphins sleep with only half a brain.",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "The other half swims and watches the water.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "They swim with one eye open, one closed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "Giraffes sleep about thirty minutes a day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "Bats sleep more than twenty hours a day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "Some birds sleep while they are gliding.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "So sleep is not a human weakness.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "And the brain always needs a nightly reset.",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "And this has been going on for hundreds of millions of years.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "And the first eyes on Earth were made for the first sleep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "So the ancestors of everything slept, and we do too.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "It is older than every creature that has eyes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "And it has never needed to be learned.",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "Which brings us to tonight, and what one night costs.",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "Most adults need seven to nine hours.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "Too little sleep is linked to heart disease and weight gain.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "And too much sleep is linked to stroke.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "Long naps make you wake up groggy.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "A short nap hides a few minutes, but not the debt.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "And a regular routine beats any pill.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "Keep the same wake time, even on weekends.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "Keep the room dark, cool, and quiet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "And cut caffeine after noon.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "And that will change your memory tomorrow.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "And the man who keeps the same wake time is the one who remembers more.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "So one night is not a payment, it is a repair.",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "And a body clock running late cannot be cheated.",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So what does all this mean for tonight?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "It means you cannot skip it, and you cannot store it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "You can only borrow it one night at a time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "And every night your brain is repaired and reset.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "That is the price of learning and memory.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "So a third of your life is not wasted.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "It is the part where the day is paid for.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "And tonight is the third that pays for tomorrow.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "So is sleep the wasted third of your life?",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "Or is it the third that makes the other two worth having?",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "And one night is not a debt you can carry, it is a house you rebuild.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "So tonight, when you sleep, you are learning how to remember tomorrow.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "You are not wasting tonight. You are building tomorrow.",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "And a third of your life is a third of your memory.",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "You will spend about twenty-five years of your life asleep and unconscious.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "That is roughly a third of everything you will ever do.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "And yet you have probably never asked what it is for.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "You see, sleep is not rest, and your body does not need it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Your muscles rest perfectly well while you lie on a sofa.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "But one organ goes offline for eight hours every night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Now the strange part.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "You lose consciousness on purpose, and you do it every night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "It is tightly controlled, and it can kill you if it goes wrong.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
