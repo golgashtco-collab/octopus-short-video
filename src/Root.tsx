@@ -7,6 +7,8 @@ import { BreadShort } from "./bread/BreadShort";
 import { BREAD_FRAMES } from "./bread/timeline";
 import { FreezeShort } from "./freeze/FreezeShort";
 import { FREEZE_FRAMES } from "./freeze/timeline";
+import { GtaLong } from "./gta/GtaLong";
+import { GTA_FRAMES } from "./gta/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { IceShort } from "./ice/IceShort";
@@ -133,6 +135,14 @@ export const RemotionRoot: React.FC = () => {
         id="SleepLong"
         component={SleepLong}
         durationInFrames={SLEEP_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="GtaLong"
+        component={GtaLong}
+        durationInFrames={GTA_FRAMES}
         fps={FPS}
         width={1920}
         height={1080}

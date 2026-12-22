@@ -21,6 +21,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۲ | چرا غروب سرخ است / why sunsets turn red | [`video/sunset-short.mp4`](video/sunset-short.mp4) | `SunsetShort` | `stills/sunset-*.png` |
 | ۱۳ | چرا می‌خوابیم / why we sleep (long film, 16:9, ۷ دقیقه) | [`video/sleep-long.mp4`](video/sleep-long.mp4) | `SleepLong` | `stills/sleeplong-*.png` |
 | ۱۴ | چرا بستنی سرمان را می‌زند / brain freeze | [`video/freeze-short.mp4`](video/freeze-short.mp4) | `FreezeShort` | `stills/freeze-*.png` |
+| ۱۵ | لئونیدا در برابر فلوریدای واقعی / GTA VI, the game's state against the real Florida (long film, 16:9, ۸ دقیقه) | [`video/gta-long.mp4`](video/gta-long.mp4) | `GtaLong` | `stills/gta-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -610,6 +611,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۱۴: یک قوس مرکبی بالای صحنه (پیشانی) که خط‌چین نارنجی عصب از سقف دهان به آن می‌رود؛ در ۰۲ نقطه‌های فیروزه‌ای سرما از بستنی به سقف دهان بالا می‌روند؛ در ۰۳ دو رگ نارنجی به هم نزدیک می‌شوند (انقباض) و در ۰۴ با سرعت باز می‌شوند؛ در ۰۵ و ۰۸ نقطه‌های نارنجی روی عصب و پیشانی روشن می‌شوند (درد ارجاعی)؛ در ۱۰–۱۴ زبان کرم به سقف دهان فشار می‌آورد، نقطه‌های گرم نارنجی در ۱۳ و نقطه‌های آرام فیروزه‌ای در ۱۴؛ و پایین صحنه میله‌های ۲۷٪ (نارنجی) و ۱۲٪ (فیروزه‌ای)، دو دایره‌ی کودک و بزرگسال در ۱۷ و گوش‌های گربه در ۱۹.
 
+## قسمت ۱۵: لئونیدا در برابر فلوریدای واقعی / Episode 15: GTA VI, the game's state against the real Florida (long film)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه، حدود ۸ دقیقه. ایده: مقایسه‌ی بازی با واقعیت — لئونیدا و وایس‌سیتی در برابر فلوریدا و میامی. منبع: ویکی‌پدیا «Grand Theft Auto VI»، «Leonida»، «Florida»، «Miami»، «Florida Keys»، «Everglades»، «Florida Man» و «American alligator» — لئونیدا ایالت خیالی بر پایه‌ی فلوریدا و وایس‌سیتی نسخه‌ی خیالی میامی است؛ استودیو بخش‌های جدا از فلوریدا و جورجیای همسایه را در ایالتی فشرده‌تر ادغام کرد؛ پنج شهرستان (Vice-Dale ↔ Miami-Dade، و Kelly، Mariana، Leonard، Lummox)؛ Ocean Beach ↔ South Beach، Stockyard ↔ Wynwood، Grassrivers ↔ Everglades، Leonida Keys ↔ Florida Keys (۱۵۰ کیلومتر از کوبا)، Ambrosia ↔ Clewiston و Lake Okeechobee، Mount Kalaga ↔ Suwannee و Apalachicola و Providence Canyon، Port Gellhorn ↔ Panama City و Florida Panhandle، و شهری از Bat Cave در کارولینای شمالی؛ نام Leonida ترکیبی از León و Florida؛ تحقیق میدانی از ۲۰۱۵ (سفر به اورگلیدز و کیز، هم‌سفری با پلیس South Beach، باشگاه‌ها، گفت‌وگو با مجرمان سابق و فروشندگان اسلحه، بررسی با کتاب‌ها و گزارش‌های خبری، بیش از ۵۰ هنرمند خیابانی، یک استایلیست میامی، و «implied expansiveness» به گفته‌ی یک پژوهشگر)؛ طنز فرهنگ ۲۰۲۰s و Florida Man → Leonida Man، اپ‌های Snapmatic و WAiNK، و دوربین بدن پلیس؛ بیش از ۶۰۰٬۰۰۰ انیمیشن NPC بدون تولید رویه‌ای، بیش از ۱۷۰ گونه‌ی جانوری و ۶۲ گونه پرنده (از جمله گونه‌های مهاجم)؛ آب‌وهوا با ابرهای پویا، طوفان‌های محلی، طوفان استوایی و طوفان دریایی و همکاری با The Weather Channel؛ نقشه حدود دو برابر GTA V و هم‌اندازه‌ی GTA IV + V + Red Dead Redemption II، حدود ۳۳ مایل مربع (۸۶ کیلومتر مربع) بر پایه‌ی مقیاس چاپی و بیش از ۶٬۸۰۰ نقطه‌ی جذاب؛ فلوریدا با ۱۷۰٬۳۱۰ کیلومتر مربع، بیش از ۲۳ میلیون نفر، ۲٬۱۷۰ کیلومتر خط ساحلی و تنها ایالتی که هم به خلیج مکزیک و هم به اقیانوس اطلس می‌رسد؛ مرجان سالم در Leonida Keys در برابر سفیدشدگی مرجان‌های واقعی و نبود آلودگی صنعتی در بازی؛ تاخیر به May 2026 و سپس ۱۹ نوامبر ۲۰۲۶، بودجه‌ی گزارش‌شده بیش از یک میلیارد دلار (که استودیو بخشی را رد کرد)، ۳۲٫۵ میلیون پیش‌خرید، ۳٫۷۹ میلیارد دلار در ۲۴ ساعت نخست، ۳۰ فریم بر ثانیه، امتیازهای ۹۸ و ۹۹ و ۸ جایزه از ۹ نامزدی Game Awards؛ درخواست مرخصی ۳۲٪ (و ۲۹٪ در استرالیا)، «uncle Jason and aunt Lucia»، هزینه‌ی ۷۰ میلیون دلاری برای اقتصاد استرالیا، ترفند نیوزیلند با ۲ میلیون بازیکن و تبدیل آن به تبلیغ گردشگری، و کاهش ۳۳٪ و ۵۰٪ تماس‌های ۹۱۱ در Greensboro؛ هشدار پلیس‌ها که هنوز یک بازی است.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE QUESTION | This state has a governor, a flag, and hurricanes, and it does not exist. | A STATE THAT / DOES NOT **EXIST** |
+| 02 | THE QUESTION | It is called Leonida, and its biggest city is Vice City. | LEONIDA, AND ITS / BIGGEST CITY IS **VICE CITY** |
+| 03 | THE QUESTION | Vice City is the game's version of Miami, in Florida. | THE GAME'S VERSION / OF **MIAMI** |
+| 04 | THE QUESTION | You see, this is not a story about a map. | NOT A STORY / ABOUT A **MAP** |
+| 05 | THE QUESTION | The game was not designed on a blank page in an office. | NOT DESIGNED ON / A **BLANK** PAGE |
+| 06 | THE QUESTION | Rockstar went to Florida, and came back with a copy of it. | WENT TO FLORIDA / AND **CAME BACK** |
+| 07 | THE QUESTION | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | THE QUESTION | The state in the game is not Florida with a new name. | NOT FLORIDA WITH / A NEW **NAME** |
+| 09 | THE QUESTION | It is Florida, folded, trimmed, and squeezed into one map. | FLORIDA, **FOLDED**, / TRIMMED, SQUEEZED |
+| 10 | THE QUESTION | The studio merged and condensed Florida and Georgia into a smaller shape. | MERGED INTO A / **SMALLER** SHAPE |
+| 11 | THE QUESTION | And every place on that map has a real place behind it. | EVERY PLACE HAS / A **REAL** ONE BEHIND IT |
+| 12 | THE QUESTION | The Everglades are there, and the Florida Keys are there. | THE EVERGLADES / AND THE **KEYS** |
+| 13 | THE QUESTION | And the map is about twice the size of the last game's world. | TWICE THE SIZE / OF THE **LAST** WORLD |
+| 14 | THE QUESTION | So is Vice City a copy of Miami, or a copy of Florida? | A COPY OF MIAMI, / OR OF **FLORIDA**? |
+| 15 | THE MAP | So start with the city itself, in the east of the map. | START WITH / THE **CITY** ITSELF |
+| 16 | THE MAP | Vice City is Miami: Art Deco hotels, beaches, and a cruise port. | ART DECO, BEACHES, / A **CRUISE** PORT |
+| 17 | THE MAP | Ocean Beach is built from South Beach, street by street. | OCEAN BEACH / IS **SOUTH BEACH** |
+| 18 | THE MAP | And the Stockyard is Wynwood, whose walls are covered in murals. | THE STOCKYARD / IS **WYNWOOD** |
+| 19 | THE MAP | Beside it, Vice Beach is a separate city with its own police. | VICE BEACH, / ITS OWN **POLICE** |
+| 20 | THE MAP | That is Miami Beach, which really does have its own police department. | MIAMI BEACH HAS / ITS OWN **POLICE** TOO |
+| 21 | THE MAP | Then the wetlands: the Grassrivers, with mangroves and alligators. | GRASSRIVERS, / WITH **ALLIGATORS** |
+| 22 | THE MAP | That is the Everglades, a slow river sixty miles wide. | AN EVERGLADES RIVER / **SIXTY** MILES WIDE |
+| 23 | THE MAP | Not a swamp in the old sense: a flooded grassland. | NOT A SWAMP: / A **FLOODED** GRASSLAND |
+| 24 | THE MAP | And south of it, the Leonida Keys run out into the sea. | THE LEONIDA KEYS / RUN OUT TO **SEA** |
+| 25 | THE MAP | They are the Florida Keys, about a hundred and fifty kilometres from Cuba. | THE FLORIDA KEYS, / **150** KM FROM CUBA |
+| 26 | THE MAP | In the north is Mount Kalaga National Park, with bears and panthers. | MOUNT KALAGA: / **BEARS** AND PANTHERS |
+| 27 | THE MAP | Mount Kalaga takes its river from the Suwannee and its forest from Apalachicola. | SUWANNEE RIVER, / **APALACHICOLA** FOREST |
+| 28 | THE MAP | So every region on the map has a real address. | EVERY REGION HAS / A REAL **ADDRESS** |
+| 29 | THE EDIT | But the map is not a photograph of Florida. | NOT A **PHOTOGRAPH** / OF FLORIDA |
+| 30 | THE EDIT | It is an edit, and the edits are the interesting part. | IT IS AN **EDIT** |
+| 31 | THE EDIT | The state has five counties, and each one has a real cousin. | FIVE COUNTIES, / EACH WITH A **COUSIN** |
+| 32 | THE EDIT | Vice-Dale County is Miami-Dade County, renamed. | VICE-DALE / IS **MIAMI-DADE** |
+| 33 | THE EDIT | The other four are Kelly, Mariana, Leonard, and Lummox. | KELLY, MARIANA, / LEONARD, **LUMMOX** |
+| 34 | THE EDIT | Ambrosia is Clewiston, on the shore of Lake Okeechobee. | AMBROSIA / IS **CLEWISTON** |
+| 35 | THE EDIT | In the game it is factories, refineries, and a motorcycle club. | FACTORIES, / REFINERIES, A **CLUB** |
+| 36 | THE EDIT | Port Gellhorn is Panama City, in the Florida Panhandle. | PORT GELLHORN / IS **PANAMA CITY** |
+| 37 | THE EDIT | Before the game it was a tourist town; in the game it is declining. | A **DECLINING** / TOURIST TOWN |
+| 38 | THE EDIT | Its river comes from the Suwannee, its forest from Apalachicola. | SUWANNEE RIVER, / **APALACHICOLA** FOREST |
+| 39 | THE EDIT | And its canyons come from Providence Canyon, in Georgia. | THE **CANYONS** ARE / FROM GEORGIA |
+| 40 | THE EDIT | The studio even took a town from Bat Cave, North Carolina. | A TOWN FROM / **BAT CAVE**, NC |
+| 41 | THE EDIT | And the name Leonida is a portmanteau of León and Florida. | LEÓN + FLORIDA / = **LEONIDA** |
+| 42 | THE EDIT | So the map is a translation, and every name is a clue. | EVERY NAME / IS A **CLUE** |
+| 43 | THE RESEARCH | And the translation was not made in an office. | NOT MADE IN / AN **OFFICE** |
+| 44 | THE RESEARCH | It began in 2015, when a small team was sent to Miami. | IT BEGAN IN / **2015** |
+| 45 | THE RESEARCH | They went to the Everglades, the Keys, and the city. | THE EVERGLADES, / THE **KEYS**, THE CITY |
+| 46 | THE RESEARCH | They rode along with police officers in South Beach. | RIDE-ALONGS / IN **SOUTH BEACH** |
+| 47 | THE RESEARCH | They sat in nightclubs and spoke to the people who run them. | THEY SAT IN / **NIGHTCLUBS** |
+| 48 | THE RESEARCH | They spoke to former criminals and to firearms dealers. | FORMER **CRIMINALS** / AND GUN DEALERS |
+| 49 | THE RESEARCH | And they checked every account against books and news reports. | CHECKED AGAINST / **BOOKS** AND THE NEWS |
+| 50 | THE RESEARCH | More than fifty street artists painted the game's walls. | **FIFTY** STREET / ARTISTS PAINTED |
+| 51 | THE RESEARCH | A stylist from Miami shaped the way the city dresses. | A MIAMI **STYLIST** / SHAPED THE CLOTHES |
+| 52 | THE RESEARCH | The writers built the cast out of those meetings. | THE **CAST** CAME / OUT OF THOSE MEETINGS |
+| 53 | THE RESEARCH | And the research did not stop at the scenery. | NOT JUST THE / **SCENERY** |
+| 54 | THE RESEARCH | It went into the way a street corner feels at night. | HOW A **CORNER** / FEELS AT NIGHT |
+| 55 | THE RESEARCH | An academic who studies virtual cities called it implied expansiveness. | IMPLIED / **EXPANSIVENESS** |
+| 56 | THE RESEARCH | So the map is a translation made by people who went there. | MADE BY PEOPLE / WHO **WENT** THERE |
+| 57 | THE TWIST | Here's the twist. | HERE'S / THE **TWIST** |
+| 58 | THE TWIST | You think the game exaggerates Florida, and makes it strange. | YOU THINK IT / **EXAGGERATES** |
+| 59 | THE TWIST | It does not exaggerate it. It collects it. | IT DOES NOT / **EXAGGERATE** — IT COLLECTS |
+| 60 | THE TWIST | The game parodies the 2020s, and it parodies Florida Man. | IT PARODIES / **FLORIDA MAN** |
+| 61 | THE TWIST | Florida Man is not a character. He is a headline. | FLORIDA MAN IS / A **HEADLINE** |
+| 62 | THE TWIST | Since 2013, the internet has collected news stories that begin with his name. | THE NEWS DECIDED / HE WAS **ONE** MAN |
+| 63 | THE TWIST | And in Leonida, he is called Leonida Man. | IN LEONIDA, HE IS / **LEONIDA MAN** |
+| 64 | THE TWIST | The game has an app called Snapmatic, and it parodies social media. | SNAPMATIC / PARODIES **SOCIAL** MEDIA |
+| 65 | THE TWIST | And a second app, WAiNK, scans a car and reads its security. | WAiNK **SCANS** / THE CAR |
+| 66 | THE TWIST | Its locks, its alarm, its tracker, and what it is worth. | LOCKS, ALARM, / **TRACKER**, VALUE |
+| 67 | THE TWIST | Police wear body cameras, and they remember what you wore. | BODY CAMERAS / REMEMBER YOUR **SHIRT** |
+| 68 | THE TWIST | So the satire is not the exaggeration. It is the fidelity. | THE SATIRE / IS THE **FIDELITY** |
+| 69 | THE TWIST | A critic called the game's social media a faithful re-creation. | A **FAITHFUL** / RE-CREATION |
+| 70 | THE TWIST | So the game did not invent Florida's madness. It moved in. | IT DID NOT / **INVENT** IT — IT MOVED IN |
+| 71 | THE CROWD | But a place is not a map. A place is the people in it. | A PLACE IS / THE **PEOPLE** IN IT |
+| 72 | THE CROWD | The game has more than six hundred thousand unique animations for its people. | **600,000** UNIQUE / ANIMATIONS |
+| 73 | THE CROWD | And the studio did not generate those people by machine. | NOT GENERATED / BY **MACHINE** |
+| 74 | THE CROWD | Each one was made separately, then retargeted to a body. | MADE **SEPARATELY**, / THEN RETARGETED |
+| 75 | THE CROWD | So the man at the bus stop moves differently from the woman at the desk. | THE BUS STOP / MOVES **DIFFERENTLY** |
+| 76 | THE CROWD | And the crowd reacts, with its own behaviour and variation. | THE CROWD IS / **WATCHING** BACK |
+| 77 | THE CROWD | There are more than a hundred and seventy animal species in the state. | **170** ANIMAL / SPECIES |
+| 78 | THE CROWD | Sixty-two of those species are birds. | SIXTY-TWO / ARE **BIRDS** |
+| 79 | THE CROWD | Flamingos, manatees, and pelicans, which belong there. | FLAMINGOS, / **MANATEES**, PELICANS |
+| 80 | THE CROWD | And green iguanas, cane toads, and rhesus macaques, which do not. | IGUANAS, TOADS, / **MACAQUES** — INVASIVE |
+| 81 | THE CROWD | In the Grassrivers you can count birds through binoculars. | COUNT BIRDS / THROUGH **BINOCULARS** |
+| 82 | THE CROWD | Game Informer counted the species, and wrote about them. | **GAME INFORMER** / COUNTED THEM |
+| 83 | THE CROWD | So the animals are Florida's animals, and the invasive ones too. | THE **INVASIVE** / ONES TOO |
+| 84 | THE CROWD | So is the wildlife a decoration, or is it the place? | DECORATION — / OR THE **PLACE**? |
+| 85 | THE WEATHER | Now the strange part, and the part that moves. | NOW THE PART / THAT **MOVES** |
+| 86 | THE WEATHER | The game has a weather system built for Florida's tropical climate. | A WEATHER SYSTEM / FOR THE **TROPICS** |
+| 87 | THE WEATHER | Dynamic clouds, local storms, tropical storms, and hurricanes. | CLOUDS, STORMS, / **HURRICANES** |
+| 88 | THE WEATHER | The weather is local: rain in one place, and sun in another. | RAIN HERE, / SUN **THERE** |
+| 89 | THE WEATHER | And after the rain, the surfaces stay wet. | AFTER THE RAIN, / THE **WET** STAYS |
+| 90 | THE WEATHER | Puddles and reflections carry the memory of the storm. | PUDDLES **REMEMBER** / THE STORM |
+| 91 | THE WEATHER | The studio worked with The Weather Channel to build it. | THE WEATHER / **CHANNEL** HELPED |
+| 92 | THE WEATHER | So the sky is not a picture. It is a simulation. | THE SKY IS / A **SIMULATION** |
+| 93 | THE WEATHER | And the real Florida has the same weather, with real consequences. | REAL FLORIDA HAS / **REAL** CONSEQUENCES |
+| 94 | THE WEATHER | It has the longest coastline in the contiguous United States: about 2,170 kilometres. | **2,170** KM OF / COASTLINE |
+| 95 | THE WEATHER | And it is the only state that borders the Gulf and the Atlantic. | THE GULF AND / THE **ATLANTIC** |
+| 96 | THE WEATHER | It is the third-most populous state: over twenty-three million people. | OVER **23 MILLION** / PEOPLE |
+| 97 | THE WEATHER | So the game's sky is the copy, and the real sky is the original. | THE COPY AND / THE **ORIGINAL** |
+| 98 | THE WEATHER | So which sky is more beautiful: the one you watch, or the one above you? | WHICH SKY / IS **MORE** BEAUTIFUL? |
+| 99 | THE SCALE | And the size is where the comparison breaks. | WHERE THE / COMPARISON **BREAKS** |
+| 100 | THE SCALE | Rockstar says this map is about twice the size of the last one. | **TWICE** THE / LAST MAP |
+| 101 | THE SCALE | And the land is compared to three older worlds put together. | THREE OLD WORLDS / **PUT TOGETHER** |
+| 102 | THE SCALE | Grand Theft Auto IV, Grand Theft Auto V, and Red Dead Redemption II. | GTA IV, GTA V, / **RED DEAD II** |
+| 103 | THE SCALE | But measured by its printed scale, the land is about thirty-three square miles. | **33 SQUARE** / MILES |
+| 104 | THE SCALE | That is about eighty-six square kilometres. | ABOUT **86** / SQUARE KILOMETRES |
+| 105 | THE SCALE | And the real Florida is a hundred and seventy thousand square kilometres. | REAL FLORIDA: / **170,310** KM² |
+| 106 | THE SCALE | So the real state is about two thousand times the game's land. | ABOUT **2,000** / LEONIDAS |
+| 107 | THE SCALE | The game has more than six thousand eight hundred points of interest. | **6,800** POINTS / OF INTEREST |
+| 108 | THE SCALE | And the whole map is built to be walked, not crossed. | BUILT TO BE / **WALKED**, NOT CROSSED |
+| 109 | THE SCALE | So the scale is not a copy of Florida's size. | NOT THE SIZE / OF **FLORIDA** |
+| 110 | THE SCALE | It is Florida's density, with the distance taken out. | THE **DENSITY**, / DISTANCE TAKEN OUT |
+| 111 | THE SCALE | So the game's Florida is not smaller. It is closer. | NOT SMALLER — / **CLOSER** |
+| 112 | THE SCALE | And that is the trick of every open world. | THE TRICK OF / EVERY **OPEN WORLD** |
+| 113 | THE KINDNESS | But there is one thing the comparison keeps showing. | ONE THING KEEPS / **SHOWING** |
+| 114 | THE KINDNESS | The game's Florida is a kinder place than the real one. | A **KINDER** / PLACE |
+| 115 | THE KINDNESS | In the real Keys, the coral reefs have been bleaching. | REAL REEFS ARE / **BLEACHING** |
+| 116 | THE KINDNESS | In the Leonida Keys, the coral is healthy and colourful. | LEONIDA'S CORAL / IS **HEALTHY** |
+| 117 | THE KINDNESS | The game's Grassrivers are full of birds and animals. | GRASSRIVERS ARE / **FULL** OF LIFE |
+| 118 | THE KINDNESS | While the real Everglades lost much of their habitat in the last century. | THE REAL ONE LOST / ITS **HABITAT** |
+| 119 | THE KINDNESS | And the game's state has almost no industrial pollution. | ALMOST NO / **POLLUTION** |
+| 120 | THE KINDNESS | And rain in the game leaves puddles, not a flood. | PUDDLES, / NOT A **FLOOD** |
+| 121 | THE KINDNESS | The game has a beauty that the real state has to compete with. | THE REAL STATE / HAS **COMPETITION** |
+| 122 | THE KINDNESS | A critic said it is so lifelike that it beggars belief. | SO **LIFELIKE** IT / BEGGARS BELIEF |
+| 123 | THE KINDNESS | And another said it is more like a place than a game. | MORE LIKE A PLACE / THAN A **GAME** |
+| 124 | THE KINDNESS | But that is what satire does: it shows you what you wanted. | SATIRE SHOWS YOU / WHAT YOU **WANTED** |
+| 125 | THE KINDNESS | And the game's Florida is the Florida you would choose. | THE FLORIDA YOU / WOULD **CHOOSE** |
+| 126 | THE KINDNESS | So is the game lying about Florida, or doing it a favour? | A **LIE**, OR / A FAVOUR? |
+| 127 | THE PRICE | And the price of that kindness is why it took so long. | THE PRICE IS WHY / IT TOOK **SO LONG** |
+| 128 | THE PRICE | Grand Theft Auto V came out in 2013, and this one in 2026. | **2013** AND 2026 |
+| 129 | THE PRICE | That is thirteen years between two games in one series. | **THIRTEEN** YEARS / BETWEEN TWO GAMES |
+| 130 | THE PRICE | It was delayed to May 2026, and then to November 2026. | MAY, THEN / **NOVEMBER** 2026 |
+| 131 | THE PRICE | The studio said it needed more time to polish the game. | MORE TIME / FOR **POLISH** |
+| 132 | THE PRICE | The budget was reported at over a billion dollars, which the studio partly disputed. | OVER **$1 BILLION** / REPORTED |
+| 133 | THE PRICE | It sold thirty-two and a half million copies before release. | **32.5 MILLION** / BEFORE RELEASE |
+| 134 | THE PRICE | That made it the most pre-ordered game in history. | THE MOST / **PRE-ORDERED** GAME |
+| 135 | THE PRICE | And on the first day it made three point seven nine billion dollars. | **$3.79 BILLION** / IN ONE DAY |
+| 136 | THE PRICE | The biggest entertainment launch in history. | THE BIGGEST / **LAUNCH** EVER |
+| 137 | THE PRICE | But it runs at thirty frames per second on every console. | **30 FRAMES** / PER SECOND |
+| 138 | THE PRICE | And the reviews gave it a ninety-eight and a ninety-nine. | SCORES OF **98** / AND 99 |
+| 139 | THE PRICE | It won eight of the nine awards it was nominated for. | EIGHT OUT OF / **NINE** AWARDS |
+| 140 | THE PRICE | So what costs more: making a state, or finishing it? | MAKING IT, OR / **FINISHING** IT? |
+| 141 | THE HOLIDAY | And on the day of the release, the world took the day off. | THE WORLD TOOK / THE DAY **OFF** |
+| 142 | THE HOLIDAY | Workers asked for paid leave on the nineteenth of November. | PAID **LEAVE** / FOR NOVEMBER 19 |
+| 143 | THE HOLIDAY | Some of them said the reason was a visit from uncle Jason and aunt Lucia. | UNCLE **JASON** / AND AUNT LUCIA |
+| 144 | THE HOLIDAY | One company measured thirty-two percent more leave requests. | **32%** MORE / LEAVE REQUESTS |
+| 145 | THE HOLIDAY | In Australia, leave requests rose twenty-nine percent. | **29%** IN / AUSTRALIA |
+| 146 | THE HOLIDAY | And one newspaper said the day would cost Australia seventy million dollars. | A **$70M** DAY / FOR AUSTRALIA |
+| 147 | THE HOLIDAY | So players changed their console's region to New Zealand to play early. | THE **NEW ZEALAND** / TRICK |
+| 148 | THE HOLIDAY | About two million players used that trick. | **TWO MILLION** / PLAYERS |
+| 149 | THE HOLIDAY | And New Zealand turned the trick into a tourism advertisement. | NEW ZEALAND MADE / IT **TOURISM** |
+| 150 | THE HOLIDAY | In Greensboro, calls about car theft dropped by a third. | 911 CALLS ABOUT / **CAR THEFT** DOWN 33% |
+| 151 | THE HOLIDAY | And calls about robbery dropped by half. | ROBBERY CALLS / DOWN **50%** |
+| 152 | THE HOLIDAY | And police departments reminded everyone that it is only a game. | POLICE: IT IS / STILL A **GAME** |
+| 153 | THE HOLIDAY | So it is not only a game about Florida. It is part of Florida. | IT IS PART OF / **FLORIDA** NOW |
+| 154 | THE HOLIDAY | So why is one state a holiday for the whole world? | WHY IS ONE STATE / A **HOLIDAY**? |
+| 155 | THE ANSWER | So what does all this mean for the real Florida? | WHAT DOES IT MEAN / FOR **REAL** FLORIDA? |
+| 156 | THE ANSWER | It means the game is not a mirror, and it is not a lie. | NOT A MIRROR, / NOT A **LIE** |
+| 157 | THE ANSWER | It is a translation: Florida, kept and edited. | A **TRANSLATION** / OF FLORIDA |
+| 158 | THE ANSWER | Every real place has a fictional twin, and the twin is smaller. | EVERY PLACE HAS / A **TWIN** |
+| 159 | THE ANSWER | And the twin is not the place. It is what we see in it. | THE TWIN IS WHAT / WE **SEE** IN IT |
+| 160 | THE ANSWER | The Everglades became Grassrivers, and Miami became Vice City. | THE **EVERGLADES** / BECAME GRASSRIVERS |
+| 161 | THE ANSWER | And Florida Man became a character in a story. | FLORIDA MAN / BECAME A **CHARACTER** |
+| 162 | THE ANSWER | And millions of people, for one day, treated a state as a story. | MILLIONS TREATED / A STATE AS A **STORY** |
+| 163 | THE ANSWER | They played it, and then they looked out of the window. | THEY LOOKED OUT / AND **COMPARED** |
+| 164 | THE ANSWER | And the next time you fly over Florida, the game will be there. | FLY OVER FLORIDA / AND THE **GAME** IS THERE |
+| 165 | THE ANSWER | So the real Florida is still larger, and it is still stranger. | STILL LARGER, / STILL **STRANGER** |
+| 166 | THE ANSWER | And a game can only give you the part it could carry. | ONLY THE PART / IT COULD **CARRY** |
+| 167 | THE ANSWER | So is Vice City a parody of Florida? | A PARODY OF / FLORIDA? |
+| 168 | THE ANSWER | Or is Florida already the place the game was trying to build? | OR WAS FLORIDA / ALREADY **BUILT**? |
+
+در تصویر این فیلم: ستون چپ همان تایپوگرافی متحرک با برچسب فصل در بالا و نوار پیشرفت نارنجی است. پنل راست یک کارت نقشه است با دو نقشه‌ی شماتیک از یک ایالت در یک کادر صد واحدی: سمت چپ «LEONIDA — THE GAME» با خط نارنجی و کوچک‌تر و فشرده‌تر، سمت راست «FLORIDA — THE REAL ONE» با خط مرکبی و در اندازه‌ی کامل؛ نقشه‌ها در ثانیه‌های اول با `pathLength` کشیده می‌شوند. برای هر ترجمه (۰۳ وایس‌سیتی ↔ میامی، ۱۷ اوشن بیچ ↔ ساوث بیچ، ۱۸ استاک‌یارد ↔ وینوود، ۲۰ وایس بیچ ↔ میامی بیچ، ۲۱ گرَس‌ریورز ↔ اورگلیدز، ۲۴ لئونیدا کیز ↔ فلوریدا کیز، ۲۷ مانت کالاگا ↔ رود سووانی، ۳۲ وایس‌دِیل ↔ میامی-دِید، ۳۴ آمبروزیا ↔ کلوئیستون، ۳۶ پورت گل‌هورن ↔ پاناما سیتی) یک سنجاق نارنجی روی نقشه‌ی بازی و یک سنجاق مرکبی روی نقشه‌ی واقعی روشن می‌شود، خط‌چین بین آن‌ها کشیده می‌شود و حلقه‌ی نبض‌دار دور سنجاق واقعی می‌آید؛ زیر نقشه کارت «THE TRANSLATION» با دو ردیف GAME و REAL یا کارت «THE NUMBER» با عدد درشت نارنجی و برچسب آن (مثل ۶۰۰٬۰۰۰ انیمیشن NPC، ۱۷۰ گونه، ۲٬۱۷۰ کیلومتر، ۱۷۰٬۳۱۰ کیلومتر مربع، ۳۳ مایل مربع، ۳۲٫۵ میلیون پیش‌خرید، ۳٫۷۹ میلیارد دلار، ۳۰ فریم، ۹۸/۹۹، ۸ از ۹، ۳۲٪ و ۲۹٪ مرخصی، ۲ میلیون بازیکن ترفند نیوزیلند).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -731,6 +909,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/freeze/timeline.ts` — خواندن ضربه‌های قسمت ۱۴ و مدت آن
 - `src/freeze/FreezeShort.tsx` — کامپوزیشن قسمت ۱۴
 - `src/freeze/components/BrainFreeze.tsx` — قسمت ۱۴: بستنی، سقف دهان، رگ‌ها، عصب سه‌قلویی، پیشانی، زبان، میله‌های ۲۷٪/۱۲٪، کودک و بزرگسال و گربه
+- `src/gta/narration.json` — روایت فیلم بلند قسمت ۱۵ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/gta/timeline.ts` — فصل‌های فیلم بلند، مدت (حدود ۸ دقیقه) و اندازه‌ی افقی
+- `src/gta/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم لئونیدا
+- `src/gta/components/Atlas.tsx` — دو نقشه‌ی ایالت (لئونیدا و فلوریدا)، سنجاق هر مکان، کارت ترجمه‌ی نام‌ها و کارت عددها
+- `src/gta/GtaLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۵ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -740,7 +923,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gta-long.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -754,9 +937,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/autumn/` — روایت یکسره و تک‌خطی‌های قسمت ۱۱
 - `public/voice/sunset/` — روایت یکسره و تک‌خطی‌های قسمت ۱۲
 - `public/voice/sleeplong/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۳
+- `public/voice/gta/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۵
 - `public/voice/freeze/` — روایت یکسره و تک‌خطی‌های قسمت ۱۴
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator.

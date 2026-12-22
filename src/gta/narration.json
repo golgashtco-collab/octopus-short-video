@@ -1,0 +1,1543 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.8,
+    "text": "This state has a governor, a flag, and hurricanes, and it does not exist.",
+    "screen": [
+      "A STATE THAT",
+      "DOES NOT *EXIST*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 2.92,
+    "end": 5.72,
+    "text": "It is called Leonida, and its biggest city is Vice City.",
+    "screen": [
+      "LEONIDA, AND ITS",
+      "BIGGEST CITY IS *VICE CITY*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 5.84,
+    "end": 8.64,
+    "text": "Vice City is the game's version of Miami, in Florida.",
+    "screen": [
+      "THE GAME'S VERSION",
+      "OF *MIAMI*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 8.76,
+    "end": 11.56,
+    "text": "You see, this is not a story about a map.",
+    "screen": [
+      "NOT A STORY",
+      "ABOUT A *MAP*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 11.68,
+    "end": 14.48,
+    "text": "The game was not designed on a blank page in an office.",
+    "screen": [
+      "NOT DESIGNED ON",
+      "A *BLANK* PAGE"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 14.6,
+    "end": 17.4,
+    "text": "Rockstar went to Florida, and came back with a copy of it.",
+    "screen": [
+      "WENT TO FLORIDA",
+      "AND *CAME BACK*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 17.52,
+    "end": 20.32,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 20.44,
+    "end": 23.24,
+    "text": "The state in the game is not Florida with a new name.",
+    "screen": [
+      "NOT FLORIDA WITH",
+      "A NEW *NAME*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 23.36,
+    "end": 26.16,
+    "text": "It is Florida, folded, trimmed, and squeezed into one map.",
+    "screen": [
+      "FLORIDA, *FOLDED*,",
+      "TRIMMED, SQUEEZED"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 26.28,
+    "end": 29.08,
+    "text": "The studio merged and condensed Florida and Georgia into a smaller shape.",
+    "screen": [
+      "MERGED INTO A",
+      "*SMALLER* SHAPE"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.2,
+    "end": 32,
+    "text": "And every place on that map has a real place behind it.",
+    "screen": [
+      "EVERY PLACE HAS",
+      "A *REAL* ONE BEHIND IT"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.12,
+    "end": 34.92,
+    "text": "The Everglades are there, and the Florida Keys are there.",
+    "screen": [
+      "THE EVERGLADES",
+      "AND THE *KEYS*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 35.04,
+    "end": 37.84,
+    "text": "And the map is about twice the size of the last game's world.",
+    "screen": [
+      "TWICE THE SIZE",
+      "OF THE *LAST* WORLD"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 37.96,
+    "end": 40.76,
+    "text": "So is Vice City a copy of Miami, or a copy of Florida?",
+    "screen": [
+      "A COPY OF MIAMI,",
+      "OR OF *FLORIDA*?"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 43.26,
+    "end": 46.06,
+    "text": "So start with the city itself, in the east of the map.",
+    "screen": [
+      "START WITH",
+      "THE *CITY* ITSELF"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 46.18,
+    "end": 48.98,
+    "text": "Vice City is Miami: Art Deco hotels, beaches, and a cruise port.",
+    "screen": [
+      "ART DECO, BEACHES,",
+      "A *CRUISE* PORT"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 49.1,
+    "end": 51.9,
+    "text": "Ocean Beach is built from South Beach, street by street.",
+    "screen": [
+      "OCEAN BEACH",
+      "IS *SOUTH BEACH*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 52.02,
+    "end": 54.82,
+    "text": "And the Stockyard is Wynwood, whose walls are covered in murals.",
+    "screen": [
+      "THE STOCKYARD",
+      "IS *WYNWOOD*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 54.94,
+    "end": 57.74,
+    "text": "Beside it, Vice Beach is a separate city with its own police.",
+    "screen": [
+      "VICE BEACH,",
+      "ITS OWN *POLICE*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 57.86,
+    "end": 60.66,
+    "text": "That is Miami Beach, which really does have its own police department.",
+    "screen": [
+      "MIAMI BEACH HAS",
+      "ITS OWN *POLICE* TOO"
+    ]
+  },
+  {
+    "id": "21",
+    "start": 60.78,
+    "end": 63.58,
+    "text": "Then the wetlands: the Grassrivers, with mangroves and alligators.",
+    "screen": [
+      "GRASSRIVERS,",
+      "WITH *ALLIGATORS*"
+    ]
+  },
+  {
+    "id": "22",
+    "start": 63.7,
+    "end": 66.5,
+    "text": "That is the Everglades, a slow river sixty miles wide.",
+    "screen": [
+      "AN EVERGLADES RIVER",
+      "*SIXTY* MILES WIDE"
+    ]
+  },
+  {
+    "id": "23",
+    "start": 66.62,
+    "end": 69.42,
+    "text": "Not a swamp in the old sense: a flooded grassland.",
+    "screen": [
+      "NOT A SWAMP:",
+      "A *FLOODED* GRASSLAND"
+    ]
+  },
+  {
+    "id": "24",
+    "start": 69.54,
+    "end": 72.34,
+    "text": "And south of it, the Leonida Keys run out into the sea.",
+    "screen": [
+      "THE LEONIDA KEYS",
+      "RUN OUT TO *SEA*"
+    ]
+  },
+  {
+    "id": "25",
+    "start": 72.46,
+    "end": 75.26,
+    "text": "They are the Florida Keys, about a hundred and fifty kilometres from Cuba.",
+    "screen": [
+      "THE FLORIDA KEYS,",
+      "*150* KM FROM CUBA"
+    ]
+  },
+  {
+    "id": "26",
+    "start": 75.38,
+    "end": 78.18,
+    "text": "In the north is Mount Kalaga National Park, with bears and panthers.",
+    "screen": [
+      "MOUNT KALAGA:",
+      "*BEARS* AND PANTHERS"
+    ]
+  },
+  {
+    "id": "27",
+    "start": 78.3,
+    "end": 81.1,
+    "text": "Mount Kalaga takes its river from the Suwannee and its forest from Apalachicola.",
+    "screen": [
+      "SUWANNEE RIVER,",
+      "*APALACHICOLA* FOREST"
+    ]
+  },
+  {
+    "id": "28",
+    "start": 81.22,
+    "end": 84.02,
+    "text": "So every region on the map has a real address.",
+    "screen": [
+      "EVERY REGION HAS",
+      "A REAL *ADDRESS*"
+    ]
+  },
+  {
+    "id": "29",
+    "start": 86.52,
+    "end": 89.32,
+    "text": "But the map is not a photograph of Florida.",
+    "screen": [
+      "NOT A *PHOTOGRAPH*",
+      "OF FLORIDA"
+    ]
+  },
+  {
+    "id": "30",
+    "start": 89.44,
+    "end": 92.24,
+    "text": "It is an edit, and the edits are the interesting part.",
+    "screen": [
+      "IT IS AN *EDIT*"
+    ]
+  },
+  {
+    "id": "31",
+    "start": 92.36,
+    "end": 95.16,
+    "text": "The state has five counties, and each one has a real cousin.",
+    "screen": [
+      "FIVE COUNTIES,",
+      "EACH WITH A *COUSIN*"
+    ]
+  },
+  {
+    "id": "32",
+    "start": 95.28,
+    "end": 98.08,
+    "text": "Vice-Dale County is Miami-Dade County, renamed.",
+    "screen": [
+      "VICE-DALE",
+      "IS *MIAMI-DADE*"
+    ]
+  },
+  {
+    "id": "33",
+    "start": 98.2,
+    "end": 101,
+    "text": "The other four are Kelly, Mariana, Leonard, and Lummox.",
+    "screen": [
+      "KELLY, MARIANA,",
+      "LEONARD, *LUMMOX*"
+    ]
+  },
+  {
+    "id": "34",
+    "start": 101.12,
+    "end": 103.92,
+    "text": "Ambrosia is Clewiston, on the shore of Lake Okeechobee.",
+    "screen": [
+      "AMBROSIA",
+      "IS *CLEWISTON*"
+    ]
+  },
+  {
+    "id": "35",
+    "start": 104.04,
+    "end": 106.84,
+    "text": "In the game it is factories, refineries, and a motorcycle club.",
+    "screen": [
+      "FACTORIES,",
+      "REFINERIES, A *CLUB*"
+    ]
+  },
+  {
+    "id": "36",
+    "start": 106.96,
+    "end": 109.76,
+    "text": "Port Gellhorn is Panama City, in the Florida Panhandle.",
+    "screen": [
+      "PORT GELLHORN",
+      "IS *PANAMA CITY*"
+    ]
+  },
+  {
+    "id": "37",
+    "start": 109.88,
+    "end": 112.68,
+    "text": "Before the game it was a tourist town; in the game it is declining.",
+    "screen": [
+      "A *DECLINING*",
+      "TOURIST TOWN"
+    ]
+  },
+  {
+    "id": "38",
+    "start": 112.8,
+    "end": 115.6,
+    "text": "Its river comes from the Suwannee, its forest from Apalachicola.",
+    "screen": [
+      "SUWANNEE RIVER,",
+      "*APALACHICOLA* FOREST"
+    ]
+  },
+  {
+    "id": "39",
+    "start": 115.72,
+    "end": 118.52,
+    "text": "And its canyons come from Providence Canyon, in Georgia.",
+    "screen": [
+      "THE *CANYONS* ARE",
+      "FROM GEORGIA"
+    ]
+  },
+  {
+    "id": "40",
+    "start": 118.64,
+    "end": 121.44,
+    "text": "The studio even took a town from Bat Cave, North Carolina.",
+    "screen": [
+      "A TOWN FROM",
+      "*BAT CAVE*, NC"
+    ]
+  },
+  {
+    "id": "41",
+    "start": 121.56,
+    "end": 124.36,
+    "text": "And the name Leonida is a portmanteau of León and Florida.",
+    "screen": [
+      "LEÓN + FLORIDA",
+      "= *LEONIDA*"
+    ]
+  },
+  {
+    "id": "42",
+    "start": 124.48,
+    "end": 127.28,
+    "text": "So the map is a translation, and every name is a clue.",
+    "screen": [
+      "EVERY NAME",
+      "IS A *CLUE*"
+    ]
+  },
+
+  {
+    "id": "43",
+    "start": 129.78,
+    "end": 132.58,
+    "text": "And the translation was not made in an office.",
+    "screen": [
+      "NOT MADE IN",
+      "AN *OFFICE*"
+    ]
+  },
+  {
+    "id": "44",
+    "start": 132.7,
+    "end": 135.5,
+    "text": "It began in 2015, when a small team was sent to Miami.",
+    "screen": [
+      "IT BEGAN IN",
+      "*2015*"
+    ]
+  },
+  {
+    "id": "45",
+    "start": 135.62,
+    "end": 138.42,
+    "text": "They went to the Everglades, the Keys, and the city.",
+    "screen": [
+      "THE EVERGLADES,",
+      "THE *KEYS*, THE CITY"
+    ]
+  },
+  {
+    "id": "46",
+    "start": 138.54,
+    "end": 141.34,
+    "text": "They rode along with police officers in South Beach.",
+    "screen": [
+      "RIDE-ALONGS",
+      "IN *SOUTH BEACH*"
+    ]
+  },
+  {
+    "id": "47",
+    "start": 141.46,
+    "end": 144.26,
+    "text": "They sat in nightclubs and spoke to the people who run them.",
+    "screen": [
+      "THEY SAT IN",
+      "*NIGHTCLUBS*"
+    ]
+  },
+  {
+    "id": "48",
+    "start": 144.38,
+    "end": 147.18,
+    "text": "They spoke to former criminals and to firearms dealers.",
+    "screen": [
+      "FORMER *CRIMINALS*",
+      "AND GUN DEALERS"
+    ]
+  },
+  {
+    "id": "49",
+    "start": 147.3,
+    "end": 150.1,
+    "text": "And they checked every account against books and news reports.",
+    "screen": [
+      "CHECKED AGAINST",
+      "*BOOKS* AND THE NEWS"
+    ]
+  },
+  {
+    "id": "50",
+    "start": 150.22,
+    "end": 153.02,
+    "text": "More than fifty street artists painted the game's walls.",
+    "screen": [
+      "*FIFTY* STREET",
+      "ARTISTS PAINTED"
+    ]
+  },
+  {
+    "id": "51",
+    "start": 153.14,
+    "end": 155.94,
+    "text": "A stylist from Miami shaped the way the city dresses.",
+    "screen": [
+      "A MIAMI *STYLIST*",
+      "SHAPED THE CLOTHES"
+    ]
+  },
+  {
+    "id": "52",
+    "start": 156.06,
+    "end": 158.86,
+    "text": "The writers built the cast out of those meetings.",
+    "screen": [
+      "THE *CAST* CAME",
+      "OUT OF THOSE MEETINGS"
+    ]
+  },
+  {
+    "id": "53",
+    "start": 158.98,
+    "end": 161.78,
+    "text": "And the research did not stop at the scenery.",
+    "screen": [
+      "NOT JUST THE",
+      "*SCENERY*"
+    ]
+  },
+  {
+    "id": "54",
+    "start": 161.9,
+    "end": 164.7,
+    "text": "It went into the way a street corner feels at night.",
+    "screen": [
+      "HOW A *CORNER*",
+      "FEELS AT NIGHT"
+    ]
+  },
+  {
+    "id": "55",
+    "start": 164.82,
+    "end": 167.62,
+    "text": "An academic who studies virtual cities called it implied expansiveness.",
+    "screen": [
+      "IMPLIED",
+      "*EXPANSIVENESS*"
+    ]
+  },
+  {
+    "id": "56",
+    "start": 167.74,
+    "end": 170.54,
+    "text": "So the map is a translation made by people who went there.",
+    "screen": [
+      "MADE BY PEOPLE",
+      "WHO *WENT* THERE"
+    ]
+  },
+  {
+    "id": "57",
+    "start": 173.04,
+    "end": 175.84,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "58",
+    "start": 175.96,
+    "end": 178.76,
+    "text": "You think the game exaggerates Florida, and makes it strange.",
+    "screen": [
+      "YOU THINK IT",
+      "*EXAGGERATES*"
+    ]
+  },
+  {
+    "id": "59",
+    "start": 178.88,
+    "end": 181.68,
+    "text": "It does not exaggerate it. It collects it.",
+    "screen": [
+      "IT DOES NOT",
+      "*EXAGGERATE* — IT COLLECTS"
+    ]
+  },
+  {
+    "id": "60",
+    "start": 181.8,
+    "end": 184.6,
+    "text": "The game parodies the 2020s, and it parodies Florida Man.",
+    "screen": [
+      "IT PARODIES",
+      "*FLORIDA MAN*"
+    ]
+  },
+  {
+    "id": "61",
+    "start": 184.72,
+    "end": 187.52,
+    "text": "Florida Man is not a character. He is a headline.",
+    "screen": [
+      "FLORIDA MAN IS",
+      "A *HEADLINE*"
+    ]
+  },
+  {
+    "id": "62",
+    "start": 187.64,
+    "end": 190.44,
+    "text": "Since 2013, the internet has collected news stories that begin with his name.",
+    "screen": [
+      "THE NEWS DECIDED",
+      "HE WAS *ONE* MAN"
+    ]
+  },
+  {
+    "id": "63",
+    "start": 190.56,
+    "end": 193.36,
+    "text": "And in Leonida, he is called Leonida Man.",
+    "screen": [
+      "IN LEONIDA, HE IS",
+      "*LEONIDA MAN*"
+    ]
+  },
+  {
+    "id": "64",
+    "start": 193.48,
+    "end": 196.28,
+    "text": "The game has an app called Snapmatic, and it parodies social media.",
+    "screen": [
+      "SNAPMATIC",
+      "PARODIES *SOCIAL* MEDIA"
+    ]
+  },
+  {
+    "id": "65",
+    "start": 196.4,
+    "end": 199.2,
+    "text": "And a second app, WAiNK, scans a car and reads its security.",
+    "screen": [
+      "WAiNK *SCANS*",
+      "THE CAR"
+    ]
+  },
+  {
+    "id": "66",
+    "start": 199.32,
+    "end": 202.12,
+    "text": "Its locks, its alarm, its tracker, and what it is worth.",
+    "screen": [
+      "LOCKS, ALARM,",
+      "*TRACKER*, VALUE"
+    ]
+  },
+  {
+    "id": "67",
+    "start": 202.24,
+    "end": 205.04,
+    "text": "Police wear body cameras, and they remember what you wore.",
+    "screen": [
+      "BODY CAMERAS",
+      "REMEMBER YOUR *SHIRT*"
+    ]
+  },
+  {
+    "id": "68",
+    "start": 205.16,
+    "end": 207.96,
+    "text": "So the satire is not the exaggeration. It is the fidelity.",
+    "screen": [
+      "THE SATIRE",
+      "IS THE *FIDELITY*"
+    ]
+  },
+  {
+    "id": "69",
+    "start": 208.08,
+    "end": 210.88,
+    "text": "A critic called the game's social media a faithful re-creation.",
+    "screen": [
+      "A *FAITHFUL*",
+      "RE-CREATION"
+    ]
+  },
+  {
+    "id": "70",
+    "start": 211,
+    "end": 213.8,
+    "text": "So the game did not invent Florida's madness. It moved in.",
+    "screen": [
+      "IT DID NOT",
+      "*INVENT* IT — IT MOVED IN"
+    ]
+  },
+  {
+    "id": "71",
+    "start": 216.3,
+    "end": 219.1,
+    "text": "But a place is not a map. A place is the people in it.",
+    "screen": [
+      "A PLACE IS",
+      "THE *PEOPLE* IN IT"
+    ]
+  },
+  {
+    "id": "72",
+    "start": 219.22,
+    "end": 222.02,
+    "text": "The game has more than six hundred thousand unique animations for its people.",
+    "screen": [
+      "*600,000* UNIQUE",
+      "ANIMATIONS"
+    ]
+  },
+  {
+    "id": "73",
+    "start": 222.14,
+    "end": 224.94,
+    "text": "And the studio did not generate those people by machine.",
+    "screen": [
+      "NOT GENERATED",
+      "BY *MACHINE*"
+    ]
+  },
+  {
+    "id": "74",
+    "start": 225.06,
+    "end": 227.86,
+    "text": "Each one was made separately, then retargeted to a body.",
+    "screen": [
+      "MADE *SEPARATELY*,",
+      "THEN RETARGETED"
+    ]
+  },
+  {
+    "id": "75",
+    "start": 227.98,
+    "end": 230.78,
+    "text": "So the man at the bus stop moves differently from the woman at the desk.",
+    "screen": [
+      "THE BUS STOP",
+      "MOVES *DIFFERENTLY*"
+    ]
+  },
+  {
+    "id": "76",
+    "start": 230.9,
+    "end": 233.7,
+    "text": "And the crowd reacts, with its own behaviour and variation.",
+    "screen": [
+      "THE CROWD IS",
+      "*WATCHING* BACK"
+    ]
+  },
+  {
+    "id": "77",
+    "start": 233.82,
+    "end": 236.62,
+    "text": "There are more than a hundred and seventy animal species in the state.",
+    "screen": [
+      "*170* ANIMAL",
+      "SPECIES"
+    ]
+  },
+  {
+    "id": "78",
+    "start": 236.74,
+    "end": 239.54,
+    "text": "Sixty-two of those species are birds.",
+    "screen": [
+      "SIXTY-TWO",
+      "ARE *BIRDS*"
+    ]
+  },
+  {
+    "id": "79",
+    "start": 239.66,
+    "end": 242.46,
+    "text": "Flamingos, manatees, and pelicans, which belong there.",
+    "screen": [
+      "FLAMINGOS,",
+      "*MANATEES*, PELICANS"
+    ]
+  },
+  {
+    "id": "80",
+    "start": 242.58,
+    "end": 245.38,
+    "text": "And green iguanas, cane toads, and rhesus macaques, which do not.",
+    "screen": [
+      "IGUANAS, TOADS,",
+      "*MACAQUES* — INVASIVE"
+    ]
+  },
+  {
+    "id": "81",
+    "start": 245.5,
+    "end": 248.3,
+    "text": "In the Grassrivers you can count birds through binoculars.",
+    "screen": [
+      "COUNT BIRDS",
+      "THROUGH *BINOCULARS*"
+    ]
+  },
+  {
+    "id": "82",
+    "start": 248.42,
+    "end": 251.22,
+    "text": "Game Informer counted the species, and wrote about them.",
+    "screen": [
+      "*GAME INFORMER*",
+      "COUNTED THEM"
+    ]
+  },
+  {
+    "id": "83",
+    "start": 251.34,
+    "end": 254.14,
+    "text": "So the animals are Florida's animals, and the invasive ones too.",
+    "screen": [
+      "THE *INVASIVE*",
+      "ONES TOO"
+    ]
+  },
+  {
+    "id": "84",
+    "start": 254.26,
+    "end": 257.06,
+    "text": "So is the wildlife a decoration, or is it the place?",
+    "screen": [
+      "DECORATION —",
+      "OR THE *PLACE*?"
+    ]
+  },
+
+  {
+    "id": "85",
+    "start": 259.56,
+    "end": 262.36,
+    "text": "Now the strange part, and the part that moves.",
+    "screen": [
+      "NOW THE PART",
+      "THAT *MOVES*"
+    ]
+  },
+  {
+    "id": "86",
+    "start": 262.48,
+    "end": 265.28,
+    "text": "The game has a weather system built for Florida's tropical climate.",
+    "screen": [
+      "A WEATHER SYSTEM",
+      "FOR THE *TROPICS*"
+    ]
+  },
+  {
+    "id": "87",
+    "start": 265.4,
+    "end": 268.2,
+    "text": "Dynamic clouds, local storms, tropical storms, and hurricanes.",
+    "screen": [
+      "CLOUDS, STORMS,",
+      "*HURRICANES*"
+    ]
+  },
+  {
+    "id": "88",
+    "start": 268.32,
+    "end": 271.12,
+    "text": "The weather is local: rain in one place, and sun in another.",
+    "screen": [
+      "RAIN HERE,",
+      "SUN *THERE*"
+    ]
+  },
+  {
+    "id": "89",
+    "start": 271.24,
+    "end": 274.04,
+    "text": "And after the rain, the surfaces stay wet.",
+    "screen": [
+      "AFTER THE RAIN,",
+      "THE *WET* STAYS"
+    ]
+  },
+  {
+    "id": "90",
+    "start": 274.16,
+    "end": 276.96,
+    "text": "Puddles and reflections carry the memory of the storm.",
+    "screen": [
+      "PUDDLES *REMEMBER*",
+      "THE STORM"
+    ]
+  },
+  {
+    "id": "91",
+    "start": 277.08,
+    "end": 279.88,
+    "text": "The studio worked with The Weather Channel to build it.",
+    "screen": [
+      "THE WEATHER",
+      "*CHANNEL* HELPED"
+    ]
+  },
+  {
+    "id": "92",
+    "start": 280,
+    "end": 282.8,
+    "text": "So the sky is not a picture. It is a simulation.",
+    "screen": [
+      "THE SKY IS",
+      "A *SIMULATION*"
+    ]
+  },
+  {
+    "id": "93",
+    "start": 282.92,
+    "end": 285.72,
+    "text": "And the real Florida has the same weather, with real consequences.",
+    "screen": [
+      "REAL FLORIDA HAS",
+      "*REAL* CONSEQUENCES"
+    ]
+  },
+  {
+    "id": "94",
+    "start": 285.84,
+    "end": 288.64,
+    "text": "It has the longest coastline in the contiguous United States: about 2,170 kilometres.",
+    "screen": [
+      "*2,170* KM OF",
+      "COASTLINE"
+    ]
+  },
+  {
+    "id": "95",
+    "start": 288.76,
+    "end": 291.56,
+    "text": "And it is the only state that borders the Gulf and the Atlantic.",
+    "screen": [
+      "THE GULF AND",
+      "THE *ATLANTIC*"
+    ]
+  },
+  {
+    "id": "96",
+    "start": 291.68,
+    "end": 294.48,
+    "text": "It is the third-most populous state: over twenty-three million people.",
+    "screen": [
+      "OVER *23 MILLION*",
+      "PEOPLE"
+    ]
+  },
+  {
+    "id": "97",
+    "start": 294.6,
+    "end": 297.4,
+    "text": "So the game's sky is the copy, and the real sky is the original.",
+    "screen": [
+      "THE COPY AND",
+      "THE *ORIGINAL*"
+    ]
+  },
+  {
+    "id": "98",
+    "start": 297.52,
+    "end": 300.32,
+    "text": "So which sky is more beautiful: the one you watch, or the one above you?",
+    "screen": [
+      "WHICH SKY",
+      "IS *MORE* BEAUTIFUL?"
+    ]
+  },
+  {
+    "id": "99",
+    "start": 302.82,
+    "end": 305.62,
+    "text": "And the size is where the comparison breaks.",
+    "screen": [
+      "WHERE THE",
+      "COMPARISON *BREAKS*"
+    ]
+  },
+  {
+    "id": "100",
+    "start": 305.74,
+    "end": 308.54,
+    "text": "Rockstar says this map is about twice the size of the last one.",
+    "screen": [
+      "*TWICE* THE",
+      "LAST MAP"
+    ]
+  },
+  {
+    "id": "101",
+    "start": 308.66,
+    "end": 311.46,
+    "text": "And the land is compared to three older worlds put together.",
+    "screen": [
+      "THREE OLD WORLDS",
+      "*PUT TOGETHER*"
+    ]
+  },
+  {
+    "id": "102",
+    "start": 311.58,
+    "end": 314.38,
+    "text": "Grand Theft Auto IV, Grand Theft Auto V, and Red Dead Redemption II.",
+    "screen": [
+      "GTA IV, GTA V,",
+      "*RED DEAD II*"
+    ]
+  },
+  {
+    "id": "103",
+    "start": 314.5,
+    "end": 317.3,
+    "text": "But measured by its printed scale, the land is about thirty-three square miles.",
+    "screen": [
+      "*33 SQUARE*",
+      "MILES"
+    ]
+  },
+  {
+    "id": "104",
+    "start": 317.42,
+    "end": 320.22,
+    "text": "That is about eighty-six square kilometres.",
+    "screen": [
+      "ABOUT *86*",
+      "SQUARE KILOMETRES"
+    ]
+  },
+  {
+    "id": "105",
+    "start": 320.34,
+    "end": 323.14,
+    "text": "And the real Florida is a hundred and seventy thousand square kilometres.",
+    "screen": [
+      "REAL FLORIDA:",
+      "*170,310* KM²"
+    ]
+  },
+  {
+    "id": "106",
+    "start": 323.26,
+    "end": 326.06,
+    "text": "So the real state is about two thousand times the game's land.",
+    "screen": [
+      "ABOUT *2,000*",
+      "LEONIDAS"
+    ]
+  },
+  {
+    "id": "107",
+    "start": 326.18,
+    "end": 328.98,
+    "text": "The game has more than six thousand eight hundred points of interest.",
+    "screen": [
+      "*6,800* POINTS",
+      "OF INTEREST"
+    ]
+  },
+  {
+    "id": "108",
+    "start": 329.1,
+    "end": 331.9,
+    "text": "And the whole map is built to be walked, not crossed.",
+    "screen": [
+      "BUILT TO BE",
+      "*WALKED*, NOT CROSSED"
+    ]
+  },
+  {
+    "id": "109",
+    "start": 332.02,
+    "end": 334.82,
+    "text": "So the scale is not a copy of Florida's size.",
+    "screen": [
+      "NOT THE SIZE",
+      "OF *FLORIDA*"
+    ]
+  },
+  {
+    "id": "110",
+    "start": 334.94,
+    "end": 337.74,
+    "text": "It is Florida's density, with the distance taken out.",
+    "screen": [
+      "THE *DENSITY*,",
+      "DISTANCE TAKEN OUT"
+    ]
+  },
+  {
+    "id": "111",
+    "start": 337.86,
+    "end": 340.66,
+    "text": "So the game's Florida is not smaller. It is closer.",
+    "screen": [
+      "NOT SMALLER —",
+      "*CLOSER*"
+    ]
+  },
+  {
+    "id": "112",
+    "start": 340.78,
+    "end": 343.58,
+    "text": "And that is the trick of every open world.",
+    "screen": [
+      "THE TRICK OF",
+      "EVERY *OPEN WORLD*"
+    ]
+  },
+
+  {
+    "id": "127",
+    "start": 389.34,
+    "end": 392.14,
+    "text": "And the price of that kindness is why it took so long.",
+    "screen": [
+      "THE PRICE IS WHY",
+      "IT TOOK *SO LONG*"
+    ]
+  },
+  {
+    "id": "128",
+    "start": 392.26,
+    "end": 395.06,
+    "text": "Grand Theft Auto V came out in 2013, and this one in 2026.",
+    "screen": [
+      "*2013* AND 2026"
+    ]
+  },
+  {
+    "id": "129",
+    "start": 395.18,
+    "end": 397.98,
+    "text": "That is thirteen years between two games in one series.",
+    "screen": [
+      "*THIRTEEN* YEARS",
+      "BETWEEN TWO GAMES"
+    ]
+  },
+  {
+    "id": "130",
+    "start": 398.1,
+    "end": 400.9,
+    "text": "It was delayed to May 2026, and then to November 2026.",
+    "screen": [
+      "MAY, THEN",
+      "*NOVEMBER* 2026"
+    ]
+  },
+  {
+    "id": "131",
+    "start": 401.02,
+    "end": 403.82,
+    "text": "The studio said it needed more time to polish the game.",
+    "screen": [
+      "MORE TIME",
+      "FOR *POLISH*"
+    ]
+  },
+  {
+    "id": "132",
+    "start": 403.94,
+    "end": 406.74,
+    "text": "The budget was reported at over a billion dollars, which the studio partly disputed.",
+    "screen": [
+      "OVER *$1 BILLION*",
+      "REPORTED"
+    ]
+  },
+  {
+    "id": "133",
+    "start": 406.86,
+    "end": 409.66,
+    "text": "It sold thirty-two and a half million copies before release.",
+    "screen": [
+      "*32.5 MILLION*",
+      "BEFORE RELEASE"
+    ]
+  },
+  {
+    "id": "134",
+    "start": 409.78,
+    "end": 412.58,
+    "text": "That made it the most pre-ordered game in history.",
+    "screen": [
+      "THE MOST",
+      "*PRE-ORDERED* GAME"
+    ]
+  },
+  {
+    "id": "135",
+    "start": 412.7,
+    "end": 415.5,
+    "text": "And on the first day it made three point seven nine billion dollars.",
+    "screen": [
+      "*$3.79 BILLION*",
+      "IN ONE DAY"
+    ]
+  },
+  {
+    "id": "136",
+    "start": 415.62,
+    "end": 418.42,
+    "text": "The biggest entertainment launch in history.",
+    "screen": [
+      "THE BIGGEST",
+      "*LAUNCH* EVER"
+    ]
+  },
+  {
+    "id": "137",
+    "start": 418.54,
+    "end": 421.34,
+    "text": "But it runs at thirty frames per second on every console.",
+    "screen": [
+      "*30 FRAMES*",
+      "PER SECOND"
+    ]
+  },
+  {
+    "id": "138",
+    "start": 421.46,
+    "end": 424.26,
+    "text": "And the reviews gave it a ninety-eight and a ninety-nine.",
+    "screen": [
+      "SCORES OF *98*",
+      "AND 99"
+    ]
+  },
+  {
+    "id": "139",
+    "start": 424.38,
+    "end": 427.18,
+    "text": "It won eight of the nine awards it was nominated for.",
+    "screen": [
+      "EIGHT OUT OF",
+      "*NINE* AWARDS"
+    ]
+  },
+  {
+    "id": "140",
+    "start": 427.3,
+    "end": 430.1,
+    "text": "So what costs more: making a state, or finishing it?",
+    "screen": [
+      "MAKING IT, OR",
+      "*FINISHING* IT?"
+    ]
+  },
+  {
+    "id": "141",
+    "start": 432.6,
+    "end": 435.4,
+    "text": "And on the day of the release, the world took the day off.",
+    "screen": [
+      "THE WORLD TOOK",
+      "THE DAY *OFF*"
+    ]
+  },
+  {
+    "id": "142",
+    "start": 435.52,
+    "end": 438.32,
+    "text": "Workers asked for paid leave on the nineteenth of November.",
+    "screen": [
+      "PAID *LEAVE*",
+      "FOR NOVEMBER 19"
+    ]
+  },
+  {
+    "id": "143",
+    "start": 438.44,
+    "end": 441.24,
+    "text": "Some of them said the reason was a visit from uncle Jason and aunt Lucia.",
+    "screen": [
+      "UNCLE *JASON*",
+      "AND AUNT LUCIA"
+    ]
+  },
+  {
+    "id": "144",
+    "start": 441.36,
+    "end": 444.16,
+    "text": "One company measured thirty-two percent more leave requests.",
+    "screen": [
+      "*32%* MORE",
+      "LEAVE REQUESTS"
+    ]
+  },
+  {
+    "id": "145",
+    "start": 444.28,
+    "end": 447.08,
+    "text": "In Australia, leave requests rose twenty-nine percent.",
+    "screen": [
+      "*29%* IN",
+      "AUSTRALIA"
+    ]
+  },
+  {
+    "id": "146",
+    "start": 447.2,
+    "end": 450,
+    "text": "And one newspaper said the day would cost Australia seventy million dollars.",
+    "screen": [
+      "A *$70M* DAY",
+      "FOR AUSTRALIA"
+    ]
+  },
+  {
+    "id": "147",
+    "start": 450.12,
+    "end": 452.92,
+    "text": "So players changed their console's region to New Zealand to play early.",
+    "screen": [
+      "THE *NEW ZEALAND*",
+      "TRICK"
+    ]
+  },
+  {
+    "id": "148",
+    "start": 453.04,
+    "end": 455.84,
+    "text": "About two million players used that trick.",
+    "screen": [
+      "*TWO MILLION*",
+      "PLAYERS"
+    ]
+  },
+  {
+    "id": "149",
+    "start": 455.96,
+    "end": 458.76,
+    "text": "And New Zealand turned the trick into a tourism advertisement.",
+    "screen": [
+      "NEW ZEALAND MADE",
+      "IT *TOURISM*"
+    ]
+  },
+  {
+    "id": "150",
+    "start": 458.88,
+    "end": 461.68,
+    "text": "In Greensboro, calls about car theft dropped by a third.",
+    "screen": [
+      "911 CALLS ABOUT",
+      "*CAR THEFT* DOWN 33%"
+    ]
+  },
+  {
+    "id": "151",
+    "start": 461.8,
+    "end": 464.6,
+    "text": "And calls about robbery dropped by half.",
+    "screen": [
+      "ROBBERY CALLS",
+      "DOWN *50%*"
+    ]
+  },
+  {
+    "id": "152",
+    "start": 464.72,
+    "end": 467.52,
+    "text": "And police departments reminded everyone that it is only a game.",
+    "screen": [
+      "POLICE: IT IS",
+      "STILL A *GAME*"
+    ]
+  },
+  {
+    "id": "153",
+    "start": 467.64,
+    "end": 470.44,
+    "text": "So it is not only a game about Florida. It is part of Florida.",
+    "screen": [
+      "IT IS PART OF",
+      "*FLORIDA* NOW"
+    ]
+  },
+  {
+    "id": "154",
+    "start": 470.56,
+    "end": 473.36,
+    "text": "So why is one state a holiday for the whole world?",
+    "screen": [
+      "WHY IS ONE STATE",
+      "A *HOLIDAY*?"
+    ]
+  },
+  {
+    "id": "155",
+    "start": 475.86,
+    "end": 478.66,
+    "text": "So what does all this mean for the real Florida?",
+    "screen": [
+      "WHAT DOES IT MEAN",
+      "FOR *REAL* FLORIDA?"
+    ]
+  },
+  {
+    "id": "156",
+    "start": 478.78,
+    "end": 481.58,
+    "text": "It means the game is not a mirror, and it is not a lie.",
+    "screen": [
+      "NOT A MIRROR,",
+      "NOT A *LIE*"
+    ]
+  },
+  {
+    "id": "157",
+    "start": 481.7,
+    "end": 484.5,
+    "text": "It is a translation: Florida, kept and edited.",
+    "screen": [
+      "A *TRANSLATION*",
+      "OF FLORIDA"
+    ]
+  },
+  {
+    "id": "158",
+    "start": 484.62,
+    "end": 487.42,
+    "text": "Every real place has a fictional twin, and the twin is smaller.",
+    "screen": [
+      "EVERY PLACE HAS",
+      "A *TWIN*"
+    ]
+  },
+  {
+    "id": "159",
+    "start": 487.54,
+    "end": 490.34,
+    "text": "And the twin is not the place. It is what we see in it.",
+    "screen": [
+      "THE TWIN IS WHAT",
+      "WE *SEE* IN IT"
+    ]
+  },
+  {
+    "id": "160",
+    "start": 490.46,
+    "end": 493.26,
+    "text": "The Everglades became Grassrivers, and Miami became Vice City.",
+    "screen": [
+      "THE *EVERGLADES*",
+      "BECAME GRASSRIVERS"
+    ]
+  },
+  {
+    "id": "161",
+    "start": 493.38,
+    "end": 496.18,
+    "text": "And Florida Man became a character in a story.",
+    "screen": [
+      "FLORIDA MAN",
+      "BECAME A *CHARACTER*"
+    ]
+  },
+  {
+    "id": "162",
+    "start": 496.3,
+    "end": 499.1,
+    "text": "And millions of people, for one day, treated a state as a story.",
+    "screen": [
+      "MILLIONS TREATED",
+      "A STATE AS A *STORY*"
+    ]
+  },
+  {
+    "id": "163",
+    "start": 499.22,
+    "end": 502.02,
+    "text": "They played it, and then they looked out of the window.",
+    "screen": [
+      "THEY LOOKED OUT",
+      "AND *COMPARED*"
+    ]
+  },
+  {
+    "id": "164",
+    "start": 502.14,
+    "end": 504.94,
+    "text": "And the next time you fly over Florida, the game will be there.",
+    "screen": [
+      "FLY OVER FLORIDA",
+      "AND THE *GAME* IS THERE"
+    ]
+  },
+  {
+    "id": "165",
+    "start": 505.06,
+    "end": 507.86,
+    "text": "So the real Florida is still larger, and it is still stranger.",
+    "screen": [
+      "STILL LARGER,",
+      "STILL *STRANGER*"
+    ]
+  },
+  {
+    "id": "166",
+    "start": 507.98,
+    "end": 510.78,
+    "text": "And a game can only give you the part it could carry.",
+    "screen": [
+      "ONLY THE PART",
+      "IT COULD *CARRY*"
+    ]
+  },
+  {
+    "id": "167",
+    "start": 510.9,
+    "end": 513.7,
+    "text": "So is Vice City a parody of Florida?",
+    "screen": [
+      "A PARODY OF",
+      "FLORIDA?"
+    ]
+  },
+  {
+    "id": "168",
+    "start": 513.82,
+    "end": 516.62,
+    "text": "Or is Florida already the place the game was trying to build?",
+    "screen": [
+      "OR WAS FLORIDA",
+      "ALREADY *BUILT*?"
+    ]
+  }
+]
