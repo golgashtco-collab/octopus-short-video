@@ -22,6 +22,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۳ | چرا می‌خوابیم / why we sleep (long film, 16:9, ۷ دقیقه) | [`video/sleep-long.mp4`](video/sleep-long.mp4) | `SleepLong` | `stills/sleeplong-*.png` |
 | ۱۴ | چرا بستنی سرمان را می‌زند / brain freeze | [`video/freeze-short.mp4`](video/freeze-short.mp4) | `FreezeShort` | `stills/freeze-*.png` |
 | ۱۵ | لئونیدا در برابر فلوریدای واقعی / GTA VI, the game's state against the real Florida (long film, 16:9, ۹:۵۳) | [`video/gta-long.mp4`](video/gta-long.mp4) | `GtaLong` | `stills/gta-*.png` |
+| ۱۶ | چرا سکسکه می‌کنیم / why we hiccup | [`video/hiccup-short.mp4`](video/hiccup-short.mp4) | `HiccupShort` | `stills/hiccup-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -788,6 +789,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: ستون چپ همان تایپوگرافی متحرک با برچسب فصل در بالا و نوار پیشرفت نارنجی است. پنل راست یک کارت نقشه است با دو نقشه‌ی شماتیک از یک ایالت در یک کادر صد واحدی: سمت چپ «LEONIDA — THE GAME» با خط نارنجی و کوچک‌تر و فشرده‌تر، سمت راست «FLORIDA — THE REAL ONE» با خط مرکبی و در اندازه‌ی کامل؛ نقشه‌ها در ثانیه‌های اول با `pathLength` کشیده می‌شوند. برای هر ترجمه (۰۳ وایس‌سیتی ↔ میامی، ۱۷ اوشن بیچ ↔ ساوث بیچ، ۱۸ استاک‌یارد ↔ وینوود، ۲۰ وایس بیچ ↔ میامی بیچ، ۲۱ گرَس‌ریورز ↔ اورگلیدز، ۲۴ لئونیدا کیز ↔ فلوریدا کیز، ۲۷ مانت کالاگا ↔ رود سووانی، ۳۲ وایس‌دِیل ↔ میامی-دِید، ۳۴ آمبروزیا ↔ کلوئیستون، ۳۶ پورت گل‌هورن ↔ پاناما سیتی) یک سنجاق نارنجی روی نقشه‌ی بازی و یک سنجاق مرکبی روی نقشه‌ی واقعی روشن می‌شود، خط‌چین بین آن‌ها کشیده می‌شود و حلقه‌ی نبض‌دار دور سنجاق واقعی می‌آید؛ زیر نقشه کارت «THE TRANSLATION» با دو ردیف GAME و REAL یا کارت «THE NUMBER» با عدد درشت نارنجی و برچسب آن (مثل ۶۰۰٬۰۰۰ انیمیشن NPC، ۱۷۰ گونه، ۲٬۱۷۰ کیلومتر، ۱۷۰٬۳۱۰ کیلومتر مربع، ۳۳ مایل مربع، ۳۲٫۵ میلیون پیش‌خرید، ۳٫۷۹ میلیارد دلار، ۳۰ فریم، ۹۸/۹۹، ۸ از ۹، ۳۲٪ و ۲۹٪ مرخصی، ۲ میلیون بازیکن ترفند نیوزیلند).
 
+## قسمت ۱۶: چرا سکسکه می‌کنیم / Episode 16: why we hiccup
+
+همان ساختار و همان صدا و موزیک؛ ۱۹۷ کلمه. منبع: ویکی‌پدیا «Hiccup» — سکسکه انقباض ناگهانی دیافراگم (spasm) و یک کمان بازتابی است؛ بعد از انقباض دیافراگم، گلوت (فاصله‌ی میان تارهای صوتی) در حدود ۳۵ میلی‌ثانیه بسته می‌شود و صدای «hic» را می‌سازد؛ در جنین هم دیده می‌شود و با بالا رفتن سن کم‌تر می‌شود؛ نوزاد نارس حدود ۲٫۵٪ وقت خود را سکسکه می‌کند؛ فرضیه‌ی بازتاب آروغ (Howes، ۲۰۱۲): سکسکه برای بیرون راندن هوا از معده‌ی نوزادانی که شیر می‌خورند، و فقط در پستانداران — جانورانی که بچه‌هایشان را شیر می‌دهند — توصیف شده است؛ فرضیه‌ی تبارزایی (Straus و همکاران، ۲۰۰۳): سکسکه یادگار تنفس آبششی دوزیستان است — نوزاد قورباغه (tadpole) هوا و آب را با حرکتی شبیه سکسکه از روی آبشش‌ها می‌بلعد — و مسیرهای حرکتی سکسکه در جنین زودتر از مسیرهای تنفس ششی ساخته می‌شوند؛ سکسکه و بلع دوزیستان با CO₂ بالا مهار می‌شوند؛ تنفس در کیسه‌ی کاغذی (افزایش CO₂) از درمان‌های رایج است؛ یک مرد آمریکایی، چارلز آزبورن، ۶۸ سال (۱۹۲۲–۱۹۹۰) سکسکه داشت و حدود ۴۳۰ میلیون بار سکسکه کرد (رکورد گینس)؛ در فرهنگ‌های بالتیک، آلمانی، مجاری، هندی، رومانیایی، اسلاو، ترکی، یونانی و آلبانیایی و در میان قوم لو در کنیا، سکسکه یعنی کسی پشت سرت حرف می‌زند؛ واژه‌ی «hiccup» از تقلید صدا ساخته شده و املای «hiccough» از «cough» آمده است.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This is a breath that does nothing. | A BREATH THAT / DOES **NOTHING** |
+| 02 | You see, a hiccup starts in your diaphragm. | YOU SEE — THE / **DIAPHRAGM** |
+| 03 | It contracts in a sudden jerk. | A SUDDEN **JERK** |
+| 04 | Then your vocal cords snap shut. | THE VOCAL CORDS / SNAP **SHUT** |
+| 05 | That gap is the glottis, and it closes in thirty-five milliseconds. | THE **GLOTTIS** CLOSES / IN 35 MILLISECONDS |
+| 06 | Now the strange part. | NOW THE / **STRANGE** PART |
+| 07 | The sound is just the cords shutting on the way in. | THE SOUND IS / THE CORDS **SHUTTING** |
+| 08 | The whole thing is a reflex arc, and you cannot decide to stop it. | A **REFLEX** ARC — / NOT A DECISION |
+| 09 | And it happens before you are even born. | BEFORE YOU / ARE EVEN **BORN** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | It may not be for your lungs at all. | NOT FOR YOUR / **LUNGS** AT ALL |
+| 12 | A tadpole gulps air and water over its gills with the same movement. | A **TADPOLE** GULPS / OVER ITS GILLS |
+| 13 | The hiccup pathway appears in the fetus before the pathways for breathing. | IT COMES BEFORE / YOUR **BREATHING** |
+| 14 | Raised carbon dioxide stops hiccups, and it stops the tadpole's gulp. | CARBON DIOXIDE / STOPS **BOTH** |
+| 15 | Which is why breathing into a paper bag can stop them. | A **PAPER BAG** / DOES THE SAME |
+| 16 | And hiccups are described only in mammals — the animals that suckle. | ONLY IN **MAMMALS** / — THE ONES THAT SUCKLE |
+| 17 | A premature baby spends about two and a half percent of its time hiccuping. | PREMATURE BABIES: / **2.5%** OF THEIR TIME |
+| 18 | One man hiccupped for sixty-eight years: about four hundred and thirty million hiccups. | **68** YEARS — / 430 MILLION HICCUPS |
+| 19 | And in many countries, hiccups mean someone is talking about you. | SOMEONE IS / **TALKING** ABOUT YOU |
+| 20 | So is a hiccup a mistake — or a memory of being a tadpole? | A **MISTAKE**, OR / A TADPOLE'S MEMORY? |
+
+در تصویر قسمت ۱۶: یک قفسه‌ی سینه‌ی شماتیک — دو شش با خط مرکبی، نای و دو نایژه، حنجره با دو تار صوتی که در ۰۴ به هم می‌رسند (گلوت بسته می‌شود) و در ۰۵ کارت «35 MS» با میله‌ی نارنجی می‌آید؛ دیافراگم گنبدی زیر شش‌ها است که از ۰۳ با ریتم ۱٫۵ ثانیه‌ای به پایین صاف می‌شود و نارنجی می‌زند، و در ۰۴ سه خط نارنجی کوتاه از گلوت به بالا می‌جهند (صدای «hic»)؛ در ۰۶–۰۹ کمان بازتابی خط‌چین نارنجی از دیافراگم تا ساقه‌ی مغز (دایره‌ی مرکبی) کشیده می‌شود؛ در ۱۲–۱۵ نوزاد قورباغه (بدن کرم‌رنگ، دم نارنجی، سه آبشش نارنجی) و نقطه‌های فیروزه‌ای آب که از روی آبشش‌ها می‌گذرند، در ۱۴ نقطه‌های فیروزه‌ای CO₂ بالا می‌روند و آبشش‌ها کم‌رنگ می‌شوند؛ در ۱۵–۱۶ کیسه‌ی کاغذی با نقطه‌های CO₂؛ در ۱۶ دو پستاندار (سر مادر با گوش‌ها و بچه‌ی نارنجی)؛ در ۱۷ عدد «2.5%» با میله‌ی ۷۴۰ واحدی که فقط ۱۸٫۵ واحد آن فیروزه‌ای است؛ در ۱۸ «68 YEARS» و «430 MILLION HICCUPS»؛ و در ۱۹ حباب گفت‌وگو با سه نقطه‌ی نارنجی.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -914,6 +944,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/gta/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم لئونیدا
 - `src/gta/components/Atlas.tsx` — دو نقشه‌ی ایالت (لئونیدا و فلوریدا)، سنجاق هر مکان، کارت ترجمه‌ی نام‌ها و کارت عددها
 - `src/gta/GtaLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۵ (1920×1080)
+- `src/hiccup/narration.json` — روایت قسمت ۱۶، متن روی صفحه و زمان‌بندی هر ضربه
+- `src/hiccup/timeline.ts` — خواندن ضربه‌های قسمت ۱۶ و مدت آن
+- `src/hiccup/HiccupShort.tsx` — کامپوزیشن قسمت ۱۶
+- `src/hiccup/components/Hiccup.tsx` — قسمت ۱۶: حنجره و تارهای صوتی، نای و شش‌ها، دیافراگم، کمان بازتابی، نوزاد قورباغه و آبشش‌ها، کیسه‌ی کاغذی، پستانداران، میله‌ی ۲٫۵٪، ۶۸ سال و حباب گفت‌وگو
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -923,7 +957,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gta-long.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gta-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -939,8 +973,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/sleeplong/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۳
 - `public/voice/gta/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۵
 - `public/voice/freeze/` — روایت یکسره و تک‌خطی‌های قسمت ۱۴
+- `public/voice/hiccup/` — روایت یکسره و تک‌خطی‌های قسمت ۱۶
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup.

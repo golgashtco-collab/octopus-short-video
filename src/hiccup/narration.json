@@ -1,0 +1,201 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 1.98,
+    "text": "This is a breath that does nothing.",
+    "screen": [
+      "A BREATH THAT",
+      "DOES *NOTHING*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 2.1,
+    "end": 4.32,
+    "text": "You see, a hiccup starts in your diaphragm.",
+    "screen": [
+      "YOU SEE — THE",
+      "*DIAPHRAGM*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 4.44,
+    "end": 6.18,
+    "text": "It contracts in a sudden jerk.",
+    "screen": [
+      "A SUDDEN *JERK*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 6.3,
+    "end": 8.04,
+    "text": "Then your vocal cords snap shut.",
+    "screen": [
+      "THE VOCAL CORDS",
+      "SNAP *SHUT*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 8.16,
+    "end": 11.1,
+    "text": "That gap is the glottis, and it closes in thirty-five milliseconds.",
+    "screen": [
+      "THE *GLOTTIS* CLOSES",
+      "IN 35 MILLISECONDS"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 11.6,
+    "end": 12.86,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 12.98,
+    "end": 15.92,
+    "text": "The sound is just the cords shutting on the way in.",
+    "screen": [
+      "THE SOUND IS",
+      "THE CORDS *SHUTTING*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 16.04,
+    "end": 19.7,
+    "text": "The whole thing is a reflex arc, and you cannot decide to stop it.",
+    "screen": [
+      "A *REFLEX* ARC —",
+      "NOT A DECISION"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 19.82,
+    "end": 22.28,
+    "text": "And it happens before you are even born.",
+    "screen": [
+      "BEFORE YOU",
+      "ARE EVEN *BORN*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 23.28,
+    "end": 24.3,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 24.42,
+    "end": 26.88,
+    "text": "It may not be for your lungs at all.",
+    "screen": [
+      "NOT FOR YOUR",
+      "*LUNGS* AT ALL"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 27,
+    "end": 30.42,
+    "text": "A tadpole gulps air and water over its gills with the same movement.",
+    "screen": [
+      "A *TADPOLE* GULPS",
+      "OVER ITS GILLS"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 30.54,
+    "end": 33.72,
+    "text": "The hiccup pathway appears in the fetus before the pathways for breathing.",
+    "screen": [
+      "IT COMES BEFORE",
+      "YOUR *BREATHING*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 33.84,
+    "end": 37.02,
+    "text": "Raised carbon dioxide stops hiccups, and it stops the tadpole's gulp.",
+    "screen": [
+      "CARBON DIOXIDE",
+      "STOPS *BOTH*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 37.14,
+    "end": 39.84,
+    "text": "Which is why breathing into a paper bag can stop them.",
+    "screen": [
+      "A *PAPER BAG*",
+      "DOES THE SAME"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 39.96,
+    "end": 43.14,
+    "text": "And hiccups are described only in mammals — the animals that suckle.",
+    "screen": [
+      "ONLY IN *MAMMALS*",
+      "— THE ONES THAT SUCKLE"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 43.26,
+    "end": 46.92,
+    "text": "A premature baby spends about two and a half percent of its time hiccuping.",
+    "screen": [
+      "PREMATURE BABIES:",
+      "*2.5%* OF THEIR TIME"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 47.04,
+    "end": 50.46,
+    "text": "One man hiccupped for sixty-eight years: about four hundred and thirty million hiccups.",
+    "screen": [
+      "*68* YEARS —",
+      "430 MILLION HICCUPS"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 50.58,
+    "end": 53.52,
+    "text": "And in many countries, hiccups mean someone is talking about you.",
+    "screen": [
+      "SOMEONE IS",
+      "*TALKING* ABOUT YOU"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 54.32,
+    "end": 57.5,
+    "text": "So is a hiccup a mistake — or a memory of being a tadpole?",
+    "screen": [
+      "A *MISTAKE*, OR",
+      "A TADPOLE'S MEMORY?"
+    ]
+  }
+]

@@ -19,6 +19,7 @@
     "voice:sleeplong": "node scripts/generate-voice.mjs sleeplong",
     "voice:freeze": "node scripts/generate-voice.mjs freeze",
     "voice:gta": "node scripts/generate-voice.mjs gta",
+    "voice:hiccup": "node scripts/generate-voice.mjs hiccup",
     "render": "remotion render OctopusShort out/octopus-short.mp4",
     "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4",
     "render:stomach": "remotion render StomachShort out/stomach-short.mp4",
@@ -33,7 +34,8 @@
     "render:sunset": "remotion render SunsetShort out/sunset-short.mp4",
     "render:sleeplong": "remotion render SleepLong out/sleep-long.mp4",
     "render:freeze": "remotion render FreezeShort out/freeze-short.mp4",
-    "render:gta": "remotion render GtaLong out/gta-long.mp4"
+    "render:gta": "remotion render GtaLong out/gta-long.mp4",
+    "render:hiccup": "remotion render HiccupShort out/hiccup-short.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",

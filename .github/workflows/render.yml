@@ -54,6 +54,7 @@ jobs:
           node scripts/generate-voice.mjs sleeplong
           node scripts/generate-voice.mjs freeze
           node scripts/generate-voice.mjs gta
+          node scripts/generate-voice.mjs hiccup
 
       - name: Render
         run: |
@@ -72,6 +73,7 @@ jobs:
           npx remotion render SunsetShort out/sunset-short.mp4
           npx remotion render SleepLong out/sleep-long.mp4
           npx remotion render FreezeShort out/freeze-short.mp4
+          npx remotion render HiccupShort out/hiccup-short.mp4
 
       - name: Render review stills at the beats
         run: |
@@ -100,6 +102,7 @@ jobs:
           stills SunsetShort sunset src/sunset/narration.json 01,07,11,15,20
           stills SleepLong sleeplong src/sleeplong/narration.json 01,15,29,43,57,71,85,99,113,127,141,155
           stills FreezeShort freeze src/freeze/narration.json 01,07,11,15,20
+          stills HiccupShort hiccup src/hiccup/narration.json 01,05,10,12,17,20
           stills GtaLong gta src/gta/narration.json 03,17,32,57,72,87,105,116,129,135,150,168
 
       - name: Render the channel logo and banner
@@ -124,6 +127,7 @@ jobs:
           cp out/autumn-short.mp4 video/autumn-short.mp4
           cp out/sunset-short.mp4 video/sunset-short.mp4
           cp out/freeze-short.mp4 video/freeze-short.mp4
+          cp out/hiccup-short.mp4 video/hiccup-short.mp4
           # The raw eight-minute 1080p renders are over GitHub's 100 MB file
           # limit, so they are encoded down before they are committed.
           ffmpeg -y -i out/sleep-long.mp4 -c:v libx264 -preset slow -crf 30 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/sleep-long.mp4
@@ -136,6 +140,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

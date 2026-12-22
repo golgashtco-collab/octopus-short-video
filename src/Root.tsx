@@ -11,6 +11,8 @@ import { GtaLong } from "./gta/GtaLong";
 import { GTA_FRAMES } from "./gta/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
+import { HiccupShort } from "./hiccup/HiccupShort";
+import { HICCUP_FRAMES } from "./hiccup/timeline";
 import { IceShort } from "./ice/IceShort";
 import { ICE_FRAMES } from "./ice/timeline";
 import { TimeLong } from "./long/TimeLong";
@@ -103,6 +105,14 @@ export const RemotionRoot: React.FC = () => {
         id="FreezeShort"
         component={FreezeShort}
         durationInFrames={FREEZE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="HiccupShort"
+        component={HiccupShort}
+        durationInFrames={HICCUP_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
