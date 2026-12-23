@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "That is the trick: distance is just a delay.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "Radio travels at the speed of light, exactly.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "So a signal that arrives late has travelled further.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "Four of those delays, and four spheres meet in one point.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "So how can a phone that only listens know where it is?",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "Start with the sky: thirty-one satellites are working today.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "The system was designed for twenty-four, and it flies more than that.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "They sit in six orbital planes, four satellites in each.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "Those planes are tilted about fifty-five degrees from the equator.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "And they are spaced sixty degrees apart around the world.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "The height is twenty thousand two hundred kilometres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "At that height, each satellite orbits twice in one day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "One orbit takes eleven hours and fifty-eight minutes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "So every satellite passes over the same place, every day, twice.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "And the constellation is arranged so that at least six are in sight.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "In practice, around nine are visible from anywhere, with a clear horizon.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "That is more than the four you need, and it is deliberate.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "Spare satellites are in orbit too, waiting to be switched in.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "So the sky is not one satellite. The sky is a crowd.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "And the heart of every satellite is a clock.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "Each one carries an atomic clock, and they are kept together.",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "Control stations on the ground compare them, and correct them to a few nanoseconds.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "Each satellite broadcasts its own position and the exact time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "Your phone receives that message, and reads the time it was sent.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "It knows what its own clock says the message arrived.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "The difference is the travel time, and travel time is distance.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "Multiply by the speed of light, and that is how far the satellite is.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "But your phone's clock is a cheap quartz crystal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "It drifts, so every distance is off by a few metres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "So the phone stops trusting its own time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "It treats its clock error as a fourth unknown, and solves for it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "Three numbers for the place, and one for the time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "So the fix needs four satellites, not three.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "And you may have heard a different explanation, with spheres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "It says that three spheres intersect at two points.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "And one of those points is where you are standing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "That story is close, and it is a little wrong.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "Because the receiver's clock is off, the spheres are not spheres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "Each signal gives you a hyperboloid: the points that share the same difference.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "Four signals, and the receiver is where three of them meet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "That is why the geometry is so important: the satellites must be spread out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "Satellites close together in the sky make the error bigger.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "Engineers call it the dilution of precision, and receivers report it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "Nine satellites in view means the receiver can pick the best spread.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "More signals, and the random errors begin to cancel out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "The position is not a point, and it is an estimate.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "So the phone is not measuring a place. It is solving a puzzle.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "The clock on the satellite does not agree with the clock on your phone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "And it is not because the clocks are bad. They are too good.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "It is because they sit in different gravity and move at different speeds.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "Special relativity says a moving clock ticks slower.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "General relativity says a higher clock ticks faster.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "At twenty thousand kilometres, the second effect wins.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "The satellites' clocks run thirty-eight microseconds faster every day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "Thirty-eight microseconds is not much, until you multiply it by the speed of light.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "That is about eleven kilometres of error, every single day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "So the satellites' clocks are set a little slow before launch.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "The frequency is ten point two three megahertz, minus a tiny fraction.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "That one fraction cancels Einstein, and keeps the map straight.",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "So every time you look at a map, relativity is being corrected.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "And even then, the sky is full of errors.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "The ionosphere is a layer of free electrons, and it delays the signal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "That delay is why a single frequency can be off by metres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "The fix is a second frequency, and comparing the two delays.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "Water vapour in the air also slows the signal down.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "Buildings bounce the signal, and the receiver reads the bounce as distance.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "That is called multipath, and it is worst between tall buildings.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "So your phone uses an extra answer: the Wi-Fi around you.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "Consumer receivers reach about three and a half to five metres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "With the new L5 signal, thirty centimetres.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "Surveyors count and wait, and reach two centimetres, or less.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "Military receivers use an encrypted code, and get better accuracy.",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "And every receiver in your pocket listens to more than one system.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "So the error is not a mistake. It is the price of the sky.",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "Now the strange part, and the part you never see.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "All of these signals are at one frequency: fifteen seventy-five megahertz.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "A second band sits at twelve twenty-seven megahertz.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "And a third, at eleven seventy-six, was added for safety.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "The message is slow: fifty bits per second.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "A frame is fifteen hundred bits, and it takes thirty seconds.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "The satellite's orbit is refreshed every two hours.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "The public code is open, and the military code is encrypted.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "The public code is one million chips per second; the military ten times that.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "Each satellite has its own number, from one to thirty-two.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "And the date is a week number, in a ten-bit field.",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "Ten bits roll over every ten twenty-four weeks, about twenty years.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "It happened in nineteen ninety-nine, and again in twenty nineteen.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "So the sky is a radio station that only says the time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "And that station is watched from the ground.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "One master control station runs the constellation: Schriever, in Colorado.",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "There is a second, backup master station, ready to take over.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "Four ground antennas talk to the satellites, and six monitor stations listen.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "The monitors are spread over the planet: Hawaii, Kwajalein, Ascension, Diego Garcia.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "Colorado Springs, Cape Canaveral, and shared stations in England and Argentina.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "Every signal they hear is measured, and the orbit is recalculated.",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "Then a navigation update is sent back up to the satellite.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "The clocks are pushed back to within a few nanoseconds of each other.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "When a satellite is being moved, it is marked unhealthy, and receivers skip it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "The whole constellation is owned by the American Space Force.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "It was built for the military, and it is free for everyone today.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "Running it costs about one point eight billion dollars a year.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "So the map in your hand is a military system, given away.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "But that was not the plan at the start.",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "In nineteen fifty-seven, a small metal ball went over the sky.",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "Two physicists listened to its radio, and heard the Doppler shift.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "They could tell where it was by the sound of its signal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "That became Transit: five satellites, and a fix about once an hour.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "In nineteen sixty-seven, the Navy put accurate clocks in orbit.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "In nineteen seventy-three, a dozen officers met at the Pentagon.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "That meeting became Navstar, and Navstar became GPS.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "The first satellite went up in nineteen seventy-eight.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "In nineteen eighty-three, a passenger plane flew off course, and was shot down.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "President Reagan promised that GPS would be open to everyone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "The full constellation was working by nineteen ninety-three.",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "But the civil signal was degraded on purpose until the year two thousand.",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "So the map is a peace treaty, written in orbit.",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "And GPS is no longer alone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "There are four global systems working today.",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "The American GPS, the Russian GLONASS, the Chinese BeiDou, and Europe's Galileo.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "And two regional systems: Japan's QZSS and India's NavIC.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "A modern phone listens to several of them at once.",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "That can double or triple the number of satellites it hears.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "More satellites means better geometry, and a steadier position.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "It also means the phone survives one system being jammed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "So the sky is not a monopoly. It is a competition.",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "And the competition has one goal: the same clock, everywhere.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "Because a world with one clock is easier to run.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "Banks, power grids, and phone networks all keep time with it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "So time is not a detail: time is the infrastructure.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "So who owns the time in your pocket?",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "And the sky has limits.",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "Indoors, or between tall buildings, the signal may not arrive at all.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "And GPS is easy to jam, because the signal is very weak.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "In nineteen ninety-one, Iraqi forces jammed it during the Gulf War.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "In the war in Ukraine, guided shells lost their accuracy: seventy percent hit, then six.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "Spoofing is the other danger: a fake signal that says you are somewhere else.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "North Korea has jammed GPS near its border with the South.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "The civilian side is only one half of the system.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "The other half is encrypted: a code only the military can read.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "And a receiver that works above eighteen kilometres is export-controlled.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "In America, a receiver that works faster than five hundred and fifteen metres per second is a weapon.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "And GPS time has no leap seconds: it drifts from the clock your watch keeps.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "Today it is eighteen seconds ahead of the time on your phone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "So a system built for bombs still sets the world's clocks.",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So what does all this mean for the map in your hand?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "It means your phone does not know where you are.",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "It knows what time the signal arrived, and how far away the satellite was.",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "It subtracts the delay from the time, and the distance becomes a sphere.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "It does it for four satellites, and solves four equations together.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "Its error is one of the four unknowns: that is why the fourth satellite.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "And the clocks had to be corrected for the pull of the Earth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "And the world has four systems that all answer the same question.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "So when you stand on a corner, the sky knows your clock error.",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "And the next time a map finds you indoors, remember what did the work.",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "Not a map, and not a wire: thirty-one clocks and a delay.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "And a correction for a man who drew the shape of time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "So does the phone know where you are?",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "Or does the sky know exactly what time it is?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "You open a map, tap a pin, and it says: you are here.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "It is accurate to within a few metres, and nothing sent a signal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "You see, your phone does not know where it is.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "It only listens, and it never transmits a single thing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "The answer comes from twenty thousand kilometres above your head.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "Thirty-one satellites are circling, and every one of them is a clock.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Now the strange part.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "They do not send your position. They send the time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "And your phone turns that time into a place.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
