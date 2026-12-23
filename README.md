@@ -24,6 +24,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۵ | لئونیدا در برابر فلوریدای واقعی / GTA VI, the game's state against the real Florida (long film, 16:9, ۹:۵۳) | [`video/gta-long.mp4`](video/gta-long.mp4) | `GtaLong` | `stills/gta-*.png` |
 | ۱۶ | چرا سکسکه می‌کنیم / why we hiccup | [`video/hiccup-short.mp4`](video/hiccup-short.mp4) | `HiccupShort` | `stills/hiccup-*.png` |
 | ۱۷ | گوشی‌مان از کجا می‌داند کجاییم / how your phone knows where you are (long film, 16:9, GPS) | [`video/gps-long.mp4`](video/gps-long.mp4) | `GpsLong` | `stills/gps-*.png` |
+| ۱۸ | سریع‌ترین راه برای از دست دادن یک رفیق / the fastest way to lose a friend (long film, 16:9, food truck) | [`video/truck-long.mp4`](video/truck-long.mp4) | `TruckLong` | `stills/truck-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -996,6 +997,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: پنل راست کارت «THE CONSTELLATION» است — زمین در مرکز با خط مرکبی و دو خط عرض و طول کم‌رنگ، شش بیضی مداری که هر کدام ۳۰ درجه چرخیده‌اند، و ۳۱ سنجاق ماهواره (۵ در هر صفحه و یک یدکی) که آرام روی مدارها می‌چرخند؛ ماهواره‌هایی که بالای زمین و بیرون از دایره‌ی آن‌اند نارنجی‌اند و چهارتای نزدیک‌تر با خط‌چین نارنجیِ متحرک به گیرنده روی قطب زمین وصل می‌شوند و حلقه‌ی نبض‌دار دور گیرنده می‌آید؛ زیر آن کارت «THE NUMBER» با عدد درشت نارنجی و برچسب آن (۳۰۰٬۰۰۰ کیلومتر بر ثانیه، ۳۱، ۲۴، ۶، ۵۵°، ۲۰٬۲۰۰ کیلومتر و ۶۷ میلی‌ثانیه تأخیر، ۱۱ ساعت و ۵۸ دقیقه، ۹، چند نانوثانیه، ۴، GDOP، ۳۸ میکروثانیه، ۱۱ کیلومتر، ۱۰٫۲۳ مگاهرتز، ۳ تا ۵ متر، ۳۰ سانتی‌متر، ۲ سانتی‌متر، ۱۵۷۵٫۴۲ مگاهرتز، ۵۰ بیت بر ثانیه، ۱۰ بیت، ۱۹٫۶ سال، ۱٫۸۴ میلیارد دلار، ۱۹۵۷، ۱۹۷۳، KAL 007، ۲۰۰۰، ۴، یک ساعت، ۷۰٪ به ۶٪، ۱۸ کیلومتر، ۵۱۵ متر بر ثانیه، ۱۸ ثانیه).
 
+## قسمت ۱۸: سریع‌ترین راه برای از دست دادن یک رفیق / Episode 18: the fastest way to lose a friend (long film, food truck)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه. ایده: یک فودتراک دونفره با سهم مساوی، که در آن دو چیزِ قاطی‌شده از هم جدا می‌شوند — دستمزد کار و سود سهم. اصطلاح‌ها: salary (دستمزد کار، اول از همه به هرکس که آن شب کار کرده پرداخت می‌شود)، dividend (سود سهم، به نسبت مالکیت و بی‌ربط به ساعت کار)، deadlock (تصمیم قفل‌شده؛ نه دعوا، بلکه نبودِ تصمیم، وقتی هیچ‌کس نمی‌تواند حرف آخر را بزند)، decision rights (اینکه از پیش معلوم باشد هر کس در چه زمینه‌ای حق تصمیم نهایی دارد — غذا و منو با آشپز، پول و رشد با دیگری)، و buy-sell agreement (قرارداد میان مالکان: سهم چطور قیمت‌گذاری می‌شود، پول چگونه و در چه مدتی پرداخت می‌شود، مالک دیگر پیش از غریبه حق خرید دارد، و اگر دو طرف روی عدد توافق نکردند یک ارزیاب مستقل تصمیم می‌گیرد). درس فیلم: جدا کردن کار از مالکیت، دادن حق تصمیم به هر طرف، و نوشتنِ شرط خروج — همه پیش از آنکه لازم شوند.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE QUESTION | The fastest way to lose a friend is to buy a food truck with them. | THE FASTEST WAY TO / **LOSE** A FRIEND |
+| 02 | THE QUESTION | Not a loan, not an argument. A business, split fifty fifty. | A BUSINESS SPLIT / **50 / 50** |
+| 03 | THE QUESTION | You see, on the first night the deal feels completely fair. | NIGHT ONE FEELS / COMPLETELY **FAIR** |
+| 04 | THE QUESTION | You both put in the same money for the same truck. | THE SAME MONEY / FOR THE SAME **TRUCK** |
+| 05 | THE QUESTION | Your friend cooks. You take the orders. The cash box fills. | HE COOKS. YOU / TAKE THE **ORDERS** |
+| 06 | THE QUESTION | At the end of the month you split the profit down the middle. | THE PROFIT, SPLIT / **DOWN THE MIDDLE** |
+| 07 | THE QUESTION | Nothing is written down, and nothing has to be decided. | NOTHING IS / WRITTEN **DOWN** |
+| 08 | THE QUESTION | There is no contract, because friends do not need one. | FRIENDS DO NOT / NEED A **CONTRACT** |
+| 09 | THE QUESTION | That sentence is the whole film. | THAT SENTENCE IS / THE WHOLE **FILM** |
+| 10 | THE QUESTION | A few months in, your friend misses one night. | MONTHS LATER: / ONE **MISSED** NIGHT |
+| 11 | THE QUESTION | The next week he misses two. | THEN TWO NIGHTS / IN A **WEEK** |
+| 12 | THE QUESTION | So you cook the burgers and you take the orders alone. | YOU COOK. YOU / TAKE THE **ORDERS** |
+| 13 | THE QUESTION | You close the truck and you count the money yourself. | YOU CLOSE UP / **ALONE** |
+| 14 | THE QUESTION | At the end of the month he asks for half of it again. | HE ASKS FOR / **HALF** AGAIN |
+| 15 | THE NIGHTS | You tell him it is not fair. You did most of the work. | IT IS NOT FAIR. / YOU DID THE **WORK** |
+| 16 | THE NIGHTS | He says he paid for half the truck. | HE PAID FOR / HALF THE **TRUCK** |
+| 17 | THE NIGHTS | You say the truck is not the point. | THE TRUCK IS / NOT THE **POINT** |
+| 18 | THE NIGHTS | He says it is exactly the point. | IT IS EXACTLY / THE **POINT** |
+| 19 | THE NIGHTS | And here is what makes it painful. | AND HERE IS / WHAT **HURTS** |
+| 20 | THE NIGHTS | You are both right. | YOU ARE BOTH / **RIGHT** |
+| 21 | THE NIGHTS | There are two different things sitting in that cash box. | TWO DIFFERENT / THINGS IN **ONE** BOX |
+| 22 | THE NIGHTS | One of them is pay for the work of the night. | ONE IS PAY FOR / THE **NIGHT** |
+| 23 | THE NIGHTS | The other is profit for owning half the truck. | THE OTHER IS / PROFIT FOR THE **OWNER** |
+| 24 | THE NIGHTS | You mixed them together in one drawer. | YOU MIXED THEM / IN **ONE** DRAWER |
+| 25 | THE NIGHTS | Nobody wrote down which is which. | NOBODY WROTE / IT **DOWN** |
+| 26 | THE NIGHTS | So every night you work becomes an argument. | EVERY NIGHT / BECOMES AN **ARGUMENT** |
+| 27 | THE NIGHTS | And the friendship starts to pay for it. | THE FRIENDSHIP / STARTS TO **PAY** |
+| 28 | THE NIGHTS | You need two words, and two separate movements of money. | YOU NEED TWO / **WORDS** |
+| 29 | THE SALARY | So you make one rule before the next shift. | ONE RULE BEFORE / THE NEXT **SHIFT** |
+| 30 | THE SALARY | Whoever works a night takes their pay first. | WHOEVER WORKS / TAKES **PAY** FIRST |
+| 31 | THE SALARY | Only what is left after that gets split in two. | ONLY WHAT IS / **LEFT**, SPLIT |
+| 32 | THE SALARY | That pay has a name. It is called salary. | THAT PAY IS / CALLED **SALARY** |
+| 33 | THE SALARY | Salary is what the work is worth, paid to whoever did it. | SALARY IS PAY / FOR THE **WORK** |
+| 34 | THE SALARY | It belongs to the person who showed up. | IT BELONGS TO / WHO **SHOWED UP** |
+| 35 | THE SALARY | It does not depend on how much of the truck you own. | NOT ON HOW / MUCH YOU **OWN** |
+| 36 | THE SALARY | It is a cost of the business, like the gas or the bread. | A COST, LIKE / THE **GAS** |
+| 37 | THE SALARY | Pay it first, and it is an expense, not a favour. | IT IS EXPENSE, / NOT A **FAVOUR** |
+| 38 | THE SALARY | Whoever cooks that night gets paid for cooking. | WHO COOKS IS / WHO GETS **PAID** |
+| 39 | THE SALARY | If he does not come, he does not get it. | NO SHIFT, / NO **PAY** |
+| 40 | THE SALARY | And if you do the shift, you do. | YOUR SHIFT, / **YOUR** PAY |
+| 41 | THE SALARY | That one line removes half of the anger. | THAT REMOVES / HALF THE **ANGER** |
+| 42 | THE SALARY | Now watch what happens to the rest. | NOW WATCH / THE **REST** |
+| 43 | THE DIVIDEND | After the pay comes what is left over. | AFTER THE PAY / COMES WHAT IS **LEFT** |
+| 44 | THE DIVIDEND | That belongs to the owners, in proportion to their shares. | IT BELONGS TO / THE **OWNERS** |
+| 45 | THE DIVIDEND | Each of you owns half, so each of you gets half of it. | HALF AND HALF / AGAIN, AND **FAIR** |
+| 46 | THE DIVIDEND | It has a name too. It is called a dividend. | IT IS CALLED / A **DIVIDEND** |
+| 47 | THE DIVIDEND | A dividend is paid for the share you own, not the hours you gave. | PAID FOR THE / **SHARE** YOU OWN |
+| 48 | THE DIVIDEND | So your friend still gets his half of the profit. | HE STILL GETS / HIS HALF OF THE **PROFIT** |
+| 49 | THE DIVIDEND | Even on the nights he did not come. | EVEN ON HIS / **MISSED** NIGHTS |
+| 50 | THE DIVIDEND | And now you are not angry about it. | AND NOW YOU / ARE NOT **ANGRY** |
+| 51 | THE DIVIDEND | Because the work was paid as work, and the share as a share. | WORK PAID AS / **WORK** |
+| 52 | THE DIVIDEND | Two pots, two names, two different reasons. | TWO POTS. TWO / **NAMES** |
+| 53 | THE DIVIDEND | The salary belongs to whoever works. | SALARY: TO / WHOEVER **WORKS** |
+| 54 | THE DIVIDEND | The dividend belongs to whoever owns. | DIVIDEND: TO / WHOEVER **OWNS** |
+| 55 | THE DIVIDEND | That is the whole difference between a wage and a return. | A **WAGE** AND / A RETURN |
+| 56 | THE DIVIDEND | Now the truck works, and you are still friends. | THE TRUCK WORKS, / STILL **FRIENDS** |
+| 57 | THE TWIST | Here's the twist. | HERE'S THE / **TWIST** |
+| 58 | THE TWIST | A fifty-fifty deal is not a friendship with paperwork. | NOT A FRIENDSHIP / WITH **PAPERWORK** |
+| 59 | THE TWIST | It is a two-key lock on every single door. | IT IS A **TWO-KEY** / LOCK |
+| 60 | THE TWIST | Nothing moves unless you both turn at the same time. | NOTHING MOVES / UNLESS **BOTH** TURN |
+| 61 | THE TWIST | For a while that changes nothing, because you agree. | FOR A WHILE / YOU **AGREE** |
+| 62 | THE TWIST | Then the line outside the truck reaches the corner. | THE LINE / REACHES THE **CORNER** |
+| 63 | THE TWIST | Every night you sell out before the end of the shift. | YOU SELL OUT / EVERY **NIGHT** |
+| 64 | THE TWIST | You say: let us buy a second truck. | LET US BUY / A **SECOND** TRUCK |
+| 65 | THE TWIST | He says: I do not want the risk. | HE SAYS: NO / **RISK** |
+| 66 | THE TWIST | This profit is enough for me, he says. | THIS PROFIT IS / **ENOUGH** |
+| 67 | THE TWIST | You own half. He owns half. The decision needs both. | THE DECISION / NEEDS **BOTH** |
+| 68 | THE TWIST | You cannot buy it alone. | YOU CANNOT BUY / IT **ALONE** |
+| 69 | THE TWIST | And you cannot make him say yes. | AND YOU CANNOT / MAKE HIM SAY **YES** |
+| 70 | THE TWIST | So it sits there, hanging between the two of you. | IT HANGS / **BETWEEN** YOU |
+| 71 | THE DEADLOCK | There is a name for that. | THERE IS A / **NAME** FOR IT |
+| 72 | THE DEADLOCK | It is called a deadlock. | IT IS CALLED / A **DEADLOCK** |
+| 73 | THE DEADLOCK | A deadlock is a decision locked shut. | A DECISION / **LOCKED** SHUT |
+| 74 | THE DEADLOCK | Neither side can make the last call. | NEITHER CAN MAKE / THE LAST **CALL** |
+| 75 | THE DEADLOCK | Not a fight. Nothing is broken. Just no decision at all. | NOT A FIGHT. / JUST **NOTHING** |
+| 76 | THE DEADLOCK | And while you wait, the market does not wait. | WHILE YOU WAIT, / THE MARKET **MOVES** |
+| 77 | THE DEADLOCK | A second food truck opens across the street. | A SECOND TRUCK / **ACROSS THE STREET** |
+| 78 | THE DEADLOCK | The people who hate the queue walk over to it. | THE QUEUE-HATERS / **WALK OVER** |
+| 79 | THE DEADLOCK | Some of them do not come back. | SOME OF THEM / DO NOT **COME BACK** |
+| 80 | THE DEADLOCK | So the deadlock had a price. | THE DEADLOCK HAD / A **PRICE** |
+| 81 | THE DEADLOCK | It was paid in customers you never counted. | PAID IN CUSTOMERS / YOU NEVER **COUNTED** |
+| 82 | THE DEADLOCK | A deadlock is not free just because nobody lost an argument. | IT IS NOT / **FREE** |
+| 83 | THE DEADLOCK | Every month you did not decide, you decided to wait. | YOU DECIDED TO / **WAIT** |
+| 84 | THE DEADLOCK | And waiting is a decision too. | WAITING IS A / **DECISION** TOO |
+| 85 | THE RIGHTS | This time you sit down with a piece of paper. | THIS TIME, A / PIECE OF **PAPER** |
+| 86 | THE RIGHTS | You write down who has the last word on what. | WHO HAS THE / **LAST WORD** |
+| 87 | THE RIGHTS | Food and the menu: your friend decides. | FOOD AND MENU: / HE **DECIDES** |
+| 88 | THE RIGHTS | Money, prices, growth: you decide. | MONEY AND / GROWTH: **YOU** DECIDE |
+| 89 | THE RIGHTS | That is called decision rights. | THAT IS CALLED / **DECISION RIGHTS** |
+| 90 | THE RIGHTS | Decision rights say who decides what, before the argument. | WHO DECIDES / **WHAT**, IN ADVANCE |
+| 91 | THE RIGHTS | So a decision cannot be held hostage by the other side. | NO DECISION IS / HELD **HOSTAGE** |
+| 92 | THE RIGHTS | You do not have to agree on everything. | YOU DO NOT HAVE / TO AGREE ON **ALL** |
+| 93 | THE RIGHTS | You only have to agree on who decides. | ONLY ON WHO / **DECIDES** |
+| 94 | THE RIGHTS | It sounds like giving something away. | IT SOUNDS LIKE / GIVING SOMETHING **UP** |
+| 95 | THE RIGHTS | It is the opposite. It is how you keep moving. | IT IS HOW / YOU KEEP **MOVING** |
+| 96 | THE RIGHTS | Without it, two owners can freeze a business by disagreeing. | TWO OWNERS CAN / **FREEZE** IT |
+| 97 | THE RIGHTS | With it, one of you can say yes and open the next truck. | ONE OF YOU / CAN SAY **YES** |
+| 98 | THE RIGHTS | So the second truck gets bought. | THE SECOND TRUCK / GETS **BOUGHT** |
+| 99 | THE GROWTH | And here is what happens when it works. | AND HERE IS / WHAT **HAPPENS** |
+| 100 | THE GROWTH | The second truck fills up just like the first. | THE SECOND TRUCK / **FILLS UP** |
+| 101 | THE GROWTH | Two trucks, two shifts, one shared name on the side. | TWO TRUCKS, / ONE **NAME** |
+| 102 | THE GROWTH | The salary is paid first, every single week. | SALARY PAID / FIRST, EVERY **WEEK** |
+| 103 | THE GROWTH | The dividend is what remains, and it is real money now. | THE DIVIDEND IS / **REAL MONEY** NOW |
+| 104 | THE GROWTH | You hire someone for the second window. | YOU HIRE SOMEONE / FOR THE **WINDOW** |
+| 105 | THE GROWTH | Your friend trains them on the grill. | HE TRAINS THEM / ON THE **GRILL** |
+| 106 | THE GROWTH | For a year, nothing goes wrong. | FOR A YEAR, / NOTHING GOES **WRONG** |
+| 107 | THE GROWTH | This is the part nobody makes a film about. | THE PART NOBODY / MAKES A **FILM** ABOUT |
+| 108 | THE GROWTH | Two people, two pots, one page with names on it. | TWO POTS, ONE / PAGE OF **NAMES** |
+| 109 | THE GROWTH | Because the rules were written before they were needed. | THE RULES WERE / WRITTEN **BEFORE** |
+| 110 | THE GROWTH | That is the only time rules are easy to write. | THE ONLY TIME / THEY ARE **EASY** |
+| 111 | THE GROWTH | Now the hard part starts, and it starts with a phone call. | NOW THE HARD / PART **STARTS** |
+| 112 | THE GROWTH | Your friend calls you on a Sunday night. | A CALL, SUNDAY / **NIGHT** |
+| 113 | THE EXIT | He says: I am leaving the country. | HE SAYS: I AM / **LEAVING** |
+| 114 | THE EXIT | I am moving. I want to sell you my share. | I WANT TO SELL / MY **SHARE** |
+| 115 | THE EXIT | You say: okay. I will give you what you put in. | OKAY. THE SAME / MONEY AS **DAY ONE** |
+| 116 | THE EXIT | He says: on day one we had one truck. | HE SAYS: ON / DAY ONE, **ONE** TRUCK |
+| 117 | THE EXIT | Now we have two, and a queue, and a name. | NOW: TWO TRUCKS / AND A **NAME** |
+| 118 | THE EXIT | He wants more. You think he is being greedy. | HE WANTS MORE. / YOU THINK **GREEDY** |
+| 119 | THE EXIT | He thinks you are trying to steal his half. | HE THINKS YOU / ARE **STEALING** |
+| 120 | THE EXIT | And here the friendship is in real danger. | THE FRIENDSHIP IS / IN **DANGER** |
+| 121 | THE EXIT | Because you never agreed what a share is worth. | YOU NEVER AGREED / WHAT A SHARE IS **WORTH** |
+| 122 | THE EXIT | You never agreed how the money would be paid. | OR HOW IT WOULD / BE **PAID** |
+| 123 | THE EXIT | All of it at once? Over a year? Out of the profit? | ALL AT ONCE? / OR OVER A **YEAR** |
+| 124 | THE EXIT | Nobody knows, because nobody wrote it down. | NOBODY KNOWS. / NOBODY **WROTE** IT |
+| 125 | THE EXIT | Two people who cooked together for years are now negotiating. | THEY ARE NOW / **NEGOTIATING** |
+| 126 | THE EXIT | And one of them is leaving anyway. | AND ONE OF THEM / IS **LEAVING** |
+| 127 | THE PRICE | So what is half of two trucks actually worth? | WHAT IS HALF / WORTH **TODAY** |
+| 128 | THE PRICE | The money you put in, or the value of what exists now? | THE MONEY IN, / OR THE **VALUE** NOW |
+| 129 | THE PRICE | A share is worth what a buyer will pay for it. | A SHARE IS / WHAT A BUYER **PAYS** |
+| 130 | THE PRICE | And the only buyer here is the other owner. | THE ONLY BUYER / IS THE **OTHER** OWNER |
+| 131 | THE PRICE | That is a bad place to negotiate from. | A BAD PLACE / TO **NEGOTIATE** FROM |
+| 132 | THE PRICE | Because he can say no, and you can say no. | BOTH OF YOU / CAN SAY **NO** |
+| 133 | THE PRICE | Another deadlock, and this time over a friendship. | ANOTHER / **DEADLOCK** |
+| 134 | THE PRICE | So the honest question is not what a share is worth. | THE HONEST / **QUESTION** |
+| 135 | THE PRICE | The honest question is: who decides the price, and how? | WHO DECIDES / THE **PRICE** |
+| 136 | THE PRICE | That question has a simple answer, and it costs nothing. | IT COSTS / **NOTHING** |
+| 137 | THE PRICE | You answer it on day one, on one page. | ANSWER IT ON / **DAY ONE** |
+| 138 | THE PRICE | You write a rule for the day somebody wants out. | A RULE FOR THE / DAY SOMEONE **LEAVES** |
+| 139 | THE PRICE | It has a name, and it is the most useful page you will ever sign. | THE MOST USEFUL / PAGE YOU WILL **SIGN** |
+| 140 | THE PRICE | It is called a buy-sell agreement. | IT IS CALLED A / **BUY-SELL** AGREEMENT |
+| 141 | THE CLAUSE | A buy-sell agreement is a contract between the owners. | A CONTRACT / BETWEEN **OWNERS** |
+| 142 | THE CLAUSE | It answers what happens when one of them wants out. | WHAT HAPPENS / WHEN ONE WANTS **OUT** |
+| 143 | THE CLAUSE | First: how the share is priced. | FIRST: HOW THE / SHARE IS **PRICED** |
+| 144 | THE CLAUSE | A formula, not a guess in a difficult week. | A **FORMULA**, / NOT A GUESS |
+| 145 | THE CLAUSE | A multiple of profit, or a value a neutral person sets. | PROFIT TIMES A / **MULTIPLE** |
+| 146 | THE CLAUSE | Second: how the money is paid, and when. | SECOND: HOW / AND **WHEN** IT PAYS |
+| 147 | THE CLAUSE | A lump sum, or instalments out of the dividend. | A LUMP SUM, / OR IN **INSTALMENTS** |
+| 148 | THE CLAUSE | Third: who is allowed to buy the share. | THIRD: WHO / IS ALLOWED TO **BUY** |
+| 149 | THE CLAUSE | The other owner first, before anyone outside. | THE OTHER OWNER / COMES **FIRST** |
+| 150 | THE CLAUSE | Fourth: what happens if nobody can agree on the number. | FOURTH: IF / NOBODY CAN **AGREE** |
+| 151 | THE CLAUSE | An independent valuer decides, and both accept it. | A **VALUER** / DECIDES |
+| 152 | THE CLAUSE | The contract is not for the exit. It is for the friendship. | NOT FOR THE EXIT, / FOR THE **FRIENDSHIP** |
+| 153 | THE CLAUSE | It lets you argue about a number instead of a person. | A NUMBER, NOT / A **PERSON** |
+| 154 | THE CLAUSE | And it means leaving never has to feel like stealing. | LEAVING NEVER / FEELS LIKE **STEALING** |
+| 155 | THE ANSWER | So what does the food truck actually teach you? | WHAT DOES / IT **TEACH** YOU |
+| 156 | THE ANSWER | Three things that are really one thing. | THREE THINGS, / ONE **THING** |
+| 157 | THE ANSWER | Separate the work from the ownership: salary, then dividend. | SALARY FIRST, / DIVIDEND **AFTER** |
+| 158 | THE ANSWER | Give each owner the right to decide something: decision rights. | WHO DECIDES / **WHAT** |
+| 159 | THE ANSWER | And write what happens when someone leaves: buy-sell. | AND WRITE WHAT / HAPPENS AT THE **EXIT** |
+| 160 | THE ANSWER | None of that costs money. | NONE OF THAT / COSTS **MONEY** |
+| 161 | THE ANSWER | All of it fits on a few pages. | ALL OF IT FITS / ON A **FEW PAGES** |
+| 162 | THE ANSWER | The silence is what costs you, and it bills you in friends. | SILENCE BILLS / YOU IN **FRIENDS** |
+| 163 | THE ANSWER | So before you go into business with someone you love, | BEFORE YOU PARTNER / WITH A **FRIEND** |
+| 164 | THE ANSWER | write down the things that are hard to say out loud. | WRITE DOWN THE / **HARD** THINGS |
+| 165 | THE ANSWER | Not because you distrust them. | NOT BECAUSE YOU / **DISTRUST** THEM |
+| 166 | THE ANSWER | Because you would like them to still be there at the end. | BECAUSE YOU WANT / THEM **THERE** AT THE END |
+| 167 | THE ANSWER | The best contract is the one you never have to open. | THE BEST CONTRACT / NEVER **OPENS** |
+| 168 | THE ANSWER | So who are you going to start something with, and what have you not written down yet? | WHO ARE YOU / STARTING **WHAT** |
+
+در تصویر این فیلم: پنل راست یک نقشه‌ی شماتیک است با برچسب «ONE TRUCK, TWO POTS» — یک فودتراک خط‌کشی‌شده (بدنه‌ی کرم با خط مرکبی، پنجره، سایبان راه‌راه نارنجی و مرکبی، دو چرخ) که از ۰۵ دو خط‌چین نارنجیِ متحرک از آن به دو ظرف کنارش می‌رود؛ دو ظرف (SALARY با فیروزه‌ای و DIVIDEND با نارنجی) از ۰۶ تا ۱۴ با هم بالا می‌آیند (پولِ قاطی، خاکستری)، در ۲۹ تا ۳۶ ظرف اول فیروزه‌ای می‌شود و در ۴۳ تا ۵۰ ظرف دوم نارنجی؛ در ۷۲ تا ۸۵ یک قفل نارنجی روی پنجره‌ی تراک می‌آید (ددلاک) و در ۸۵ محو می‌شود؛ در ۹۸ تا ۱۰۱ تراک دوم کوچک‌تر زیر تراک اول ظاهر می‌شود و در ۱۰۰ تا ۱۰۸ هر دو ظرف تا نزدیک لبه پر می‌شوند (دو تراک)؛ زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسب آن (۵۰/۵۰، SALARY، DIVIDEND، DEADLOCK، DECISION RIGHTS، BUY-SELL، VALUER).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1131,6 +1309,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/gps/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم GPS
 - `src/gps/components/Sky.tsx` — نقشه‌ی منظومه: زمین، شش صفحه‌ی مداری و سنجاق ماهواره‌ها، سیگنال‌های چهار ماهواره تا گیرنده، و کارت عددها (۳۸ میکروثانیه، ۲۰٬۲۰۰ کیلومتر، ۱۵۷۵٫۴۲ مگاهرتز، ۱۹۵۷، ۲۰۰۰ و …)
 - `src/gps/GpsLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۷ (1920×1080)
+- `src/truck/narration.json` — روایت فیلم بلند قسمت ۱۸ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/truck/timeline.ts` — فصل‌های فیلم بلند، مدت و اندازه‌ی افقی
+- `src/truck/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم فودتراک
+- `src/truck/components/Ledger.tsx` — نقشه‌ی «ONE TRUCK, TWO POTS»: فودتراک، دو ظرف حقوق و سود سهم، قفل ددلاک، تراک دوم و کارت واژه‌ها (SALARY، DIVIDEND، DEADLOCK، DECISION RIGHTS، BUY-SELL، VALUER)
+- `src/truck/TruckLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۸ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1140,7 +1323,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1158,8 +1341,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/freeze/` — روایت یکسره و تک‌خطی‌های قسمت ۱۴
 - `public/voice/hiccup/` — روایت یکسره و تک‌خطی‌های قسمت ۱۶
 - `public/voice/gps/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۷
+- `public/voice/truck/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۸
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement.
