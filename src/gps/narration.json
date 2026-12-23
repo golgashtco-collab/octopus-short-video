@@ -1,0 +1,1681 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.9,
+    "text": "You open a map, tap a pin, and it says: you are here.",
+    "screen": [
+      "A PIN THAT SAYS",
+      "*YOU ARE HERE*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.02,
+    "end": 5.92,
+    "text": "It is accurate to within a few metres, and nothing sent a signal.",
+    "screen": [
+      "NOTHING SENT",
+      "A *SIGNAL*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.04,
+    "end": 8.94,
+    "text": "You see, your phone does not know where it is.",
+    "screen": [
+      "YOUR PHONE DOES",
+      "NOT *KNOW*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 9.06,
+    "end": 11.96,
+    "text": "It only listens, and it never transmits a single thing.",
+    "screen": [
+      "IT ONLY *LISTENS*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 12.08,
+    "end": 14.98,
+    "text": "The answer comes from twenty thousand kilometres above your head.",
+    "screen": [
+      "FROM *20,000 KM*",
+      "ABOVE YOUR HEAD"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 15.1,
+    "end": 18,
+    "text": "Thirty-one satellites are circling, and every one of them is a clock.",
+    "screen": [
+      "EVERY ONE OF",
+      "THEM IS A *CLOCK*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 18.12,
+    "end": 21.02,
+    "text": "Now the strange part.",
+    "screen": [
+      "NOW THE",
+      "*STRANGE* PART"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 21.14,
+    "end": 24.04,
+    "text": "They do not send your position. They send the time.",
+    "screen": [
+      "THEY SEND",
+      "THE *TIME*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 24.16,
+    "end": 27.06,
+    "text": "And your phone turns that time into a place.",
+    "screen": [
+      "TIME BECOMES",
+      "A *PLACE*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 27.18,
+    "end": 30.08,
+    "text": "That is the trick: distance is just a delay.",
+    "screen": [
+      "DISTANCE IS",
+      "JUST A *DELAY*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 30.2,
+    "end": 33.1,
+    "text": "Radio travels at the speed of light, exactly.",
+    "screen": [
+      "AT THE SPEED",
+      "OF *LIGHT*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 33.22,
+    "end": 36.12,
+    "text": "So a signal that arrives late has travelled further.",
+    "screen": [
+      "LATE MEANS",
+      "FURTHER *AWAY*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 36.24,
+    "end": 39.14,
+    "text": "Four of those delays, and four spheres meet in one point.",
+    "screen": [
+      "FOUR DELAYS",
+      "MEET IN *ONE* POINT"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 39.26,
+    "end": 42.16,
+    "text": "So how can a phone that only listens know where it is?",
+    "screen": [
+      "HOW DOES IT",
+      "*KNOW*?"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 44.66,
+    "end": 47.56,
+    "text": "Start with the sky: thirty-one satellites are working today.",
+    "screen": [
+      "*31* WORKING",
+      "SATELLITES"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 47.68,
+    "end": 50.58,
+    "text": "The system was designed for twenty-four, and it flies more than that.",
+    "screen": [
+      "DESIGNED FOR",
+      "*TWENTY-FOUR*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 50.7,
+    "end": 53.6,
+    "text": "They sit in six orbital planes, four satellites in each.",
+    "screen": [
+      "SIX *ORBITAL*",
+      "PLANES"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 53.72,
+    "end": 56.62,
+    "text": "Those planes are tilted about fifty-five degrees from the equator.",
+    "screen": [
+      "TILTED *55°*",
+      "FROM THE EQUATOR"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 56.74,
+    "end": 59.64,
+    "text": "And they are spaced sixty degrees apart around the world.",
+    "screen": [
+      "SIXTY DEGREES",
+      "*APART*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 59.76,
+    "end": 62.66,
+    "text": "The height is twenty thousand two hundred kilometres.",
+    "screen": [
+      "*20,200 KM*",
+      "ABOVE THE EARTH"
+    ]
+  },
+  {
+    "id": "21",
+    "start": 62.78,
+    "end": 65.68,
+    "text": "At that height, each satellite orbits twice in one day.",
+    "screen": [
+      "TWO ORBITS",
+      "IN *ONE* DAY"
+    ]
+  },
+  {
+    "id": "22",
+    "start": 65.8,
+    "end": 68.7,
+    "text": "One orbit takes eleven hours and fifty-eight minutes.",
+    "screen": [
+      "*11H 58M*",
+      "PER ORBIT"
+    ]
+  },
+  {
+    "id": "23",
+    "start": 68.82,
+    "end": 71.72,
+    "text": "So every satellite passes over the same place, every day, twice.",
+    "screen": [
+      "THE SAME PLACE",
+      "*TWICE* A DAY"
+    ]
+  },
+  {
+    "id": "24",
+    "start": 71.84,
+    "end": 74.74,
+    "text": "And the constellation is arranged so that at least six are in sight.",
+    "screen": [
+      "AT LEAST *SIX*",
+      "IN SIGHT"
+    ]
+  },
+  {
+    "id": "25",
+    "start": 74.86,
+    "end": 77.76,
+    "text": "In practice, around nine are visible from anywhere, with a clear horizon.",
+    "screen": [
+      "*NINE* VISIBLE",
+      "USUALLY"
+    ]
+  },
+  {
+    "id": "26",
+    "start": 77.88,
+    "end": 80.78,
+    "text": "That is more than the four you need, and it is deliberate.",
+    "screen": [
+      "MORE THAN",
+      "THE *FOUR* YOU NEED"
+    ]
+  },
+  {
+    "id": "27",
+    "start": 80.9,
+    "end": 83.8,
+    "text": "Spare satellites are in orbit too, waiting to be switched in.",
+    "screen": [
+      "*SPARES* IN",
+      "ORBIT"
+    ]
+  },
+  {
+    "id": "28",
+    "start": 83.92,
+    "end": 86.82,
+    "text": "So the sky is not one satellite. The sky is a crowd.",
+    "screen": [
+      "THE SKY IS",
+      "A *CROWD*"
+    ]
+  },
+  {
+    "id": "29",
+    "start": 89.32,
+    "end": 92.22,
+    "text": "And the heart of every satellite is a clock.",
+    "screen": [
+      "THE HEART IS",
+      "A *CLOCK*"
+    ]
+  },
+  {
+    "id": "30",
+    "start": 92.34,
+    "end": 95.24,
+    "text": "Each one carries an atomic clock, and they are kept together.",
+    "screen": [
+      "AN *ATOMIC* CLOCK",
+      "ON BOARD"
+    ]
+  },
+  {
+    "id": "31",
+    "start": 95.36,
+    "end": 98.26,
+    "text": "Control stations on the ground compare them, and correct them to a few nanoseconds.",
+    "screen": [
+      "KEPT TO A FEW",
+      "*NANOSECONDS*"
+    ]
+  },
+  {
+    "id": "32",
+    "start": 98.38,
+    "end": 101.28,
+    "text": "Each satellite broadcasts its own position and the exact time.",
+    "screen": [
+      "ITS *POSITION*",
+      "AND THE TIME"
+    ]
+  },
+  {
+    "id": "33",
+    "start": 101.4,
+    "end": 104.3,
+    "text": "Your phone receives that message, and reads the time it was sent.",
+    "screen": [
+      "IT READS WHEN",
+      "IT WAS *SENT*"
+    ]
+  },
+  {
+    "id": "34",
+    "start": 104.42,
+    "end": 107.32,
+    "text": "It knows what its own clock says the message arrived.",
+    "screen": [
+      "WHEN IT *ARRIVED*"
+    ]
+  },
+  {
+    "id": "35",
+    "start": 107.44,
+    "end": 110.34,
+    "text": "The difference is the travel time, and travel time is distance.",
+    "screen": [
+      "DELAY = *DISTANCE*"
+    ]
+  },
+  {
+    "id": "36",
+    "start": 110.46,
+    "end": 113.36,
+    "text": "Multiply by the speed of light, and that is how far the satellite is.",
+    "screen": [
+      "SPEED OF LIGHT",
+      "TIMES THE *DELAY*"
+    ]
+  },
+  {
+    "id": "37",
+    "start": 113.48,
+    "end": 116.38,
+    "text": "But your phone's clock is a cheap quartz crystal.",
+    "screen": [
+      "A *CHEAP* QUARTZ",
+      "CRYSTAL"
+    ]
+  },
+  {
+    "id": "38",
+    "start": 116.5,
+    "end": 119.4,
+    "text": "It drifts, so every distance is off by a few metres.",
+    "screen": [
+      "*DRIFT* MAKES",
+      "EVERY DISTANCE WRONG"
+    ]
+  },
+  {
+    "id": "39",
+    "start": 119.52,
+    "end": 122.42,
+    "text": "So the phone stops trusting its own time.",
+    "screen": [
+      "IT STOPS",
+      "*TRUSTING* ITSELF"
+    ]
+  },
+  {
+    "id": "40",
+    "start": 122.54,
+    "end": 125.44,
+    "text": "It treats its clock error as a fourth unknown, and solves for it.",
+    "screen": [
+      "ITS CLOCK ERROR",
+      "IS A *FOURTH* UNKNOWN"
+    ]
+  },
+  {
+    "id": "41",
+    "start": 125.56,
+    "end": 128.46,
+    "text": "Three numbers for the place, and one for the time.",
+    "screen": [
+      "THREE FOR A PLACE",
+      "ONE FOR *TIME*"
+    ]
+  },
+  {
+    "id": "42",
+    "start": 128.58,
+    "end": 131.48,
+    "text": "So the fix needs four satellites, not three.",
+    "screen": [
+      "*FOUR* SATELLITES,",
+      "NOT THREE"
+    ]
+  },
+  {
+    "id": "43",
+    "start": 133.98,
+    "end": 136.88,
+    "text": "And you may have heard a different explanation, with spheres.",
+    "screen": [
+      "A SIMPLER",
+      "*STORY*"
+    ]
+  },
+  {
+    "id": "44",
+    "start": 137,
+    "end": 139.9,
+    "text": "It says that three spheres intersect at two points.",
+    "screen": [
+      "THREE SPHERES",
+      "INTERSECT AT *TWO*"
+    ]
+  },
+  {
+    "id": "45",
+    "start": 140.02,
+    "end": 142.92,
+    "text": "And one of those points is where you are standing.",
+    "screen": [
+      "ONE OF THEM",
+      "IS *YOU*"
+    ]
+  },
+  {
+    "id": "46",
+    "start": 143.04,
+    "end": 145.94,
+    "text": "That story is close, and it is a little wrong.",
+    "screen": [
+      "CLOSE, AND",
+      "A LITTLE *WRONG*"
+    ]
+  },
+  {
+    "id": "47",
+    "start": 146.06,
+    "end": 148.96,
+    "text": "Because the receiver's clock is off, the spheres are not spheres.",
+    "screen": [
+      "THE SPHERES",
+      "ARE NOT *SPHERES*"
+    ]
+  },
+  {
+    "id": "48",
+    "start": 149.08,
+    "end": 151.98,
+    "text": "Each signal gives you a hyperboloid: the points that share the same difference.",
+    "screen": [
+      "IT IS A",
+      "*HYPERBOLOID*"
+    ]
+  },
+  {
+    "id": "49",
+    "start": 152.1,
+    "end": 155,
+    "text": "Four signals, and the receiver is where three of them meet.",
+    "screen": [
+      "THREE OF THEM",
+      "*MEET* AT YOU"
+    ]
+  },
+  {
+    "id": "50",
+    "start": 155.12,
+    "end": 158.02,
+    "text": "That is why the geometry is so important: the satellites must be spread out.",
+    "screen": [
+      "THE GEOMETRY",
+      "MUST BE *SPREAD* OUT"
+    ]
+  },
+  {
+    "id": "51",
+    "start": 158.14,
+    "end": 161.04,
+    "text": "Satellites close together in the sky make the error bigger.",
+    "screen": [
+      "CLOSE TOGETHER",
+      "MAKES THE ERROR *BIGGER*"
+    ]
+  },
+  {
+    "id": "52",
+    "start": 161.16,
+    "end": 164.06,
+    "text": "Engineers call it the dilution of precision, and receivers report it.",
+    "screen": [
+      "*DILUTION* OF",
+      "PRECISION"
+    ]
+  },
+  {
+    "id": "53",
+    "start": 164.18,
+    "end": 167.08,
+    "text": "Nine satellites in view means the receiver can pick the best spread.",
+    "screen": [
+      "IT CAN PICK",
+      "THE BEST *SPREAD*"
+    ]
+  },
+  {
+    "id": "54",
+    "start": 167.2,
+    "end": 170.1,
+    "text": "More signals, and the random errors begin to cancel out.",
+    "screen": [
+      "THE ERRORS CANCEL",
+      "*OUT*"
+    ]
+  },
+  {
+    "id": "55",
+    "start": 170.22,
+    "end": 173.12,
+    "text": "The position is not a point, and it is an estimate.",
+    "screen": [
+      "IT IS AN",
+      "*ESTIMATE*"
+    ]
+  },
+  {
+    "id": "56",
+    "start": 173.24,
+    "end": 176.14,
+    "text": "So the phone is not measuring a place. It is solving a puzzle.",
+    "screen": [
+      "IT IS SOLVING",
+      "A *PUZZLE*"
+    ]
+  },
+
+  {
+    "id": "57",
+    "start": 178.64,
+    "end": 181.54,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "58",
+    "start": 181.66,
+    "end": 184.56,
+    "text": "The clock on the satellite does not agree with the clock on your phone.",
+    "screen": [
+      "THE TWO CLOCKS",
+      "DO NOT *AGREE*"
+    ]
+  },
+  {
+    "id": "59",
+    "start": 184.68,
+    "end": 187.58,
+    "text": "And it is not because the clocks are bad. They are too good.",
+    "screen": [
+      "NOT BAD —",
+      "TOO *GOOD*"
+    ]
+  },
+  {
+    "id": "60",
+    "start": 187.7,
+    "end": 190.6,
+    "text": "It is because they sit in different gravity and move at different speeds.",
+    "screen": [
+      "DIFFERENT *GRAVITY*,",
+      "DIFFERENT SPEED"
+    ]
+  },
+  {
+    "id": "61",
+    "start": 190.72,
+    "end": 193.62,
+    "text": "Special relativity says a moving clock ticks slower.",
+    "screen": [
+      "MOVING CLOCKS",
+      "TICK *SLOWER*"
+    ]
+  },
+  {
+    "id": "62",
+    "start": 193.74,
+    "end": 196.64,
+    "text": "General relativity says a higher clock ticks faster.",
+    "screen": [
+      "HIGHER CLOCKS",
+      "TICK *FASTER*"
+    ]
+  },
+  {
+    "id": "63",
+    "start": 196.76,
+    "end": 199.66,
+    "text": "At twenty thousand kilometres, the second effect wins.",
+    "screen": [
+      "THE SECOND",
+      "EFFECT *WINS*"
+    ]
+  },
+  {
+    "id": "64",
+    "start": 199.78,
+    "end": 202.68,
+    "text": "The satellites' clocks run thirty-eight microseconds faster every day.",
+    "screen": [
+      "*38 µs* FASTER",
+      "EVERY DAY"
+    ]
+  },
+  {
+    "id": "65",
+    "start": 202.8,
+    "end": 205.7,
+    "text": "Thirty-eight microseconds is not much, until you multiply it by the speed of light.",
+    "screen": [
+      "MULTIPLY IT",
+      "BY *LIGHT*"
+    ]
+  },
+  {
+    "id": "66",
+    "start": 205.82,
+    "end": 208.72,
+    "text": "That is about eleven kilometres of error, every single day.",
+    "screen": [
+      "ABOUT *11 KM*",
+      "EVERY DAY"
+    ]
+  },
+  {
+    "id": "67",
+    "start": 208.84,
+    "end": 211.74,
+    "text": "So the satellites' clocks are set a little slow before launch.",
+    "screen": [
+      "SET SLOW",
+      "BEFORE *LAUNCH*"
+    ]
+  },
+  {
+    "id": "68",
+    "start": 211.86,
+    "end": 214.76,
+    "text": "The frequency is ten point two three megahertz, minus a tiny fraction.",
+    "screen": [
+      "*10.23 MHz*",
+      "MINUS A FRACTION"
+    ]
+  },
+  {
+    "id": "69",
+    "start": 214.88,
+    "end": 217.78,
+    "text": "That one fraction cancels Einstein, and keeps the map straight.",
+    "screen": [
+      "THAT FRACTION",
+      "CANCELS *EINSTEIN*"
+    ]
+  },
+  {
+    "id": "70",
+    "start": 217.9,
+    "end": 220.8,
+    "text": "So every time you look at a map, relativity is being corrected.",
+    "screen": [
+      "RELATIVITY IS",
+      "*BEING* CORRECTED"
+    ]
+  },
+  {
+    "id": "71",
+    "start": 223.3,
+    "end": 226.2,
+    "text": "And even then, the sky is full of errors.",
+    "screen": [
+      "THE SKY IS",
+      "FULL OF *ERRORS*"
+    ]
+  },
+  {
+    "id": "72",
+    "start": 226.32,
+    "end": 229.22,
+    "text": "The ionosphere is a layer of free electrons, and it delays the signal.",
+    "screen": [
+      "FREE *ELECTRONS*",
+      "SLOW THE SIGNAL"
+    ]
+  },
+  {
+    "id": "73",
+    "start": 229.34,
+    "end": 232.24,
+    "text": "That delay is why a single frequency can be off by metres.",
+    "screen": [
+      "ONE FREQUENCY",
+      "IS OFF BY *METRES*"
+    ]
+  },
+  {
+    "id": "74",
+    "start": 232.36,
+    "end": 235.26,
+    "text": "The fix is a second frequency, and comparing the two delays.",
+    "screen": [
+      "A *SECOND*",
+      "FREQUENCY"
+    ]
+  },
+  {
+    "id": "75",
+    "start": 235.38,
+    "end": 238.28,
+    "text": "Water vapour in the air also slows the signal down.",
+    "screen": [
+      "WATER *VAPOUR*",
+      "SLOWS IT TOO"
+    ]
+  },
+  {
+    "id": "76",
+    "start": 238.4,
+    "end": 241.3,
+    "text": "Buildings bounce the signal, and the receiver reads the bounce as distance.",
+    "screen": [
+      "THE *BOUNCE*",
+      "LOOKS LIKE DISTANCE"
+    ]
+  },
+  {
+    "id": "77",
+    "start": 241.42,
+    "end": 244.32,
+    "text": "That is called multipath, and it is worst between tall buildings.",
+    "screen": [
+      "*MULTIPATH* —",
+      "WORST IN A CANYON"
+    ]
+  },
+  {
+    "id": "78",
+    "start": 244.44,
+    "end": 247.34,
+    "text": "So your phone uses an extra answer: the Wi-Fi around you.",
+    "screen": [
+      "IT ASKS THE",
+      "*WI-FI*"
+    ]
+  },
+  {
+    "id": "79",
+    "start": 247.46,
+    "end": 250.36,
+    "text": "Consumer receivers reach about three and a half to five metres.",
+    "screen": [
+      "ABOUT *3–5*",
+      "METRES"
+    ]
+  },
+  {
+    "id": "80",
+    "start": 250.48,
+    "end": 253.38,
+    "text": "With the new L5 signal, thirty centimetres.",
+    "screen": [
+      "*L5*: 30",
+      "CENTIMETRES"
+    ]
+  },
+  {
+    "id": "81",
+    "start": 253.5,
+    "end": 256.4,
+    "text": "Surveyors count and wait, and reach two centimetres, or less.",
+    "screen": [
+      "SURVEYORS REACH",
+      "*2 CM*"
+    ]
+  },
+  {
+    "id": "82",
+    "start": 256.52,
+    "end": 259.42,
+    "text": "Military receivers use an encrypted code, and get better accuracy.",
+    "screen": [
+      "MILITARY USES AN",
+      "*ENCRYPTED* CODE"
+    ]
+  },
+  {
+    "id": "83",
+    "start": 259.54,
+    "end": 262.44,
+    "text": "And every receiver in your pocket listens to more than one system.",
+    "screen": [
+      "THE *POCKET*",
+      "LISTENS TO MANY"
+    ]
+  },
+  {
+    "id": "84",
+    "start": 262.56,
+    "end": 265.46,
+    "text": "So the error is not a mistake. It is the price of the sky.",
+    "screen": [
+      "THE PRICE OF",
+      "THE *SKY*"
+    ]
+  },
+  {
+    "id": "85",
+    "start": 267.96,
+    "end": 270.86,
+    "text": "Now the strange part, and the part you never see.",
+    "screen": [
+      "THE PART YOU",
+      "NEVER *SEE*"
+    ]
+  },
+  {
+    "id": "86",
+    "start": 270.98,
+    "end": 273.88,
+    "text": "All of these signals are at one frequency: fifteen seventy-five megahertz.",
+    "screen": [
+      "*1575.42 MHz*",
+      "— THE L1 BAND"
+    ]
+  },
+  {
+    "id": "87",
+    "start": 274,
+    "end": 276.9,
+    "text": "A second band sits at twelve twenty-seven megahertz.",
+    "screen": [
+      "*1227.60 MHz*",
+      "THE L2 BAND"
+    ]
+  },
+  {
+    "id": "88",
+    "start": 277.02,
+    "end": 279.92,
+    "text": "And a third, at eleven seventy-six, was added for safety.",
+    "screen": [
+      "*1176.45 MHz*",
+      "THE L5 BAND"
+    ]
+  },
+  {
+    "id": "89",
+    "start": 280.04,
+    "end": 282.94,
+    "text": "The message is slow: fifty bits per second.",
+    "screen": [
+      "*50 BITS*",
+      "PER SECOND"
+    ]
+  },
+  {
+    "id": "90",
+    "start": 283.06,
+    "end": 285.96,
+    "text": "A frame is fifteen hundred bits, and it takes thirty seconds.",
+    "screen": [
+      "A *FRAME*: 1500",
+      "BITS, 30 SECONDS"
+    ]
+  },
+  {
+    "id": "91",
+    "start": 286.08,
+    "end": 288.98,
+    "text": "The satellite's orbit is refreshed every two hours.",
+    "screen": [
+      "REFRESHED EVERY",
+      "*TWO* HOURS"
+    ]
+  },
+  {
+    "id": "92",
+    "start": 289.1,
+    "end": 292,
+    "text": "The public code is open, and the military code is encrypted.",
+    "screen": [
+      "ONE CODE IS OPEN,",
+      "ONE IS *LOCKED*"
+    ]
+  },
+  {
+    "id": "93",
+    "start": 292.12,
+    "end": 295.02,
+    "text": "The public code is one million chips per second; the military ten times that.",
+    "screen": [
+      "*1.023* MCPS",
+      "PUBLIC"
+    ]
+  },
+  {
+    "id": "94",
+    "start": 295.14,
+    "end": 298.04,
+    "text": "Each satellite has its own number, from one to thirty-two.",
+    "screen": [
+      "EVERY SATELLITE",
+      "HAS A *NUMBER*"
+    ]
+  },
+  {
+    "id": "95",
+    "start": 298.16,
+    "end": 301.06,
+    "text": "And the date is a week number, in a ten-bit field.",
+    "screen": [
+      "A *10-BIT*",
+      "WEEK NUMBER"
+    ]
+  },
+  {
+    "id": "96",
+    "start": 301.18,
+    "end": 304.08,
+    "text": "Ten bits roll over every ten twenty-four weeks, about twenty years.",
+    "screen": [
+      "ROLLS OVER EVERY",
+      "*19.6* YEARS"
+    ]
+  },
+  {
+    "id": "97",
+    "start": 304.2,
+    "end": 307.1,
+    "text": "It happened in nineteen ninety-nine, and again in twenty nineteen.",
+    "screen": [
+      "*1999*, AND",
+      "AGAIN IN 2019"
+    ]
+  },
+  {
+    "id": "98",
+    "start": 307.22,
+    "end": 310.12,
+    "text": "So the sky is a radio station that only says the time.",
+    "screen": [
+      "A STATION THAT",
+      "ONLY SAYS *THE TIME*"
+    ]
+  },
+  {
+    "id": "99",
+    "start": 312.62,
+    "end": 315.52,
+    "text": "And that station is watched from the ground.",
+    "screen": [
+      "WATCHED FROM",
+      "THE *GROUND*"
+    ]
+  },
+  {
+    "id": "100",
+    "start": 315.64,
+    "end": 318.54,
+    "text": "One master control station runs the constellation: Schriever, in Colorado.",
+    "screen": [
+      "*SCHRIEVER*",
+      "COLORADO"
+    ]
+  },
+  {
+    "id": "101",
+    "start": 318.66,
+    "end": 321.56,
+    "text": "There is a second, backup master station, ready to take over.",
+    "screen": [
+      "A *SECOND*, BACKUP",
+      "STATION"
+    ]
+  },
+  {
+    "id": "102",
+    "start": 321.68,
+    "end": 324.58,
+    "text": "Four ground antennas talk to the satellites, and six monitor stations listen.",
+    "screen": [
+      "FOUR ANTENNAS,",
+      "*SIX* MONITORS"
+    ]
+  },
+  {
+    "id": "103",
+    "start": 324.7,
+    "end": 327.6,
+    "text": "The monitors are spread over the planet: Hawaii, Kwajalein, Ascension, Diego Garcia.",
+    "screen": [
+      "HAWAII, *KWAJALEIN*,",
+      "ASCENSION, DIEGO GARCIA"
+    ]
+  },
+  {
+    "id": "104",
+    "start": 327.72,
+    "end": 330.62,
+    "text": "Colorado Springs, Cape Canaveral, and shared stations in England and Argentina.",
+    "screen": [
+      "CAPE CANAVERAL,",
+      "*ENGLAND*, ARGENTINA"
+    ]
+  },
+  {
+    "id": "105",
+    "start": 330.74,
+    "end": 333.64,
+    "text": "Every signal they hear is measured, and the orbit is recalculated.",
+    "screen": [
+      "EVERY SIGNAL IS",
+      "*MEASURED*"
+    ]
+  },
+  {
+    "id": "106",
+    "start": 333.76,
+    "end": 336.66,
+    "text": "Then a navigation update is sent back up to the satellite.",
+    "screen": [
+      "AN *UPDATE*",
+      "GOES UP"
+    ]
+  },
+  {
+    "id": "107",
+    "start": 336.78,
+    "end": 339.68,
+    "text": "The clocks are pushed back to within a few nanoseconds of each other.",
+    "screen": [
+      "PUSHED BACK",
+      "TO A FEW *NANOSECONDS*"
+    ]
+  },
+  {
+    "id": "108",
+    "start": 339.8,
+    "end": 342.7,
+    "text": "When a satellite is being moved, it is marked unhealthy, and receivers skip it.",
+    "screen": [
+      "MOVED MEANS",
+      "*UNHEALTHY*"
+    ]
+  },
+  {
+    "id": "109",
+    "start": 342.82,
+    "end": 345.72,
+    "text": "The whole constellation is owned by the American Space Force.",
+    "screen": [
+      "OWNED BY THE",
+      "*SPACE FORCE*"
+    ]
+  },
+  {
+    "id": "110",
+    "start": 345.84,
+    "end": 348.74,
+    "text": "It was built for the military, and it is free for everyone today.",
+    "screen": [
+      "BUILT FOR WAR,",
+      "*FREE* FOR ALL"
+    ]
+  },
+  {
+    "id": "111",
+    "start": 348.86,
+    "end": 351.76,
+    "text": "Running it costs about one point eight billion dollars a year.",
+    "screen": [
+      "*$1.84 BILLION*",
+      "A YEAR"
+    ]
+  },
+  {
+    "id": "112",
+    "start": 351.88,
+    "end": 354.78,
+    "text": "So the map in your hand is a military system, given away.",
+    "screen": [
+      "A *MILITARY* SYSTEM,",
+      "GIVEN AWAY"
+    ]
+  },
+
+  {
+    "id": "113",
+    "start": 357.28,
+    "end": 360.18,
+    "text": "But that was not the plan at the start.",
+    "screen": [
+      "NOT THE PLAN",
+      "AT THE *START*"
+    ]
+  },
+  {
+    "id": "114",
+    "start": 360.3,
+    "end": 363.2,
+    "text": "In nineteen fifty-seven, a small metal ball went over the sky.",
+    "screen": [
+      "*1957*: A BALL",
+      "OVER THE SKY"
+    ]
+  },
+  {
+    "id": "115",
+    "start": 363.32,
+    "end": 366.22,
+    "text": "Two physicists listened to its radio, and heard the Doppler shift.",
+    "screen": [
+      "THEY HEARD",
+      "THE *DOPPLER* SHIFT"
+    ]
+  },
+  {
+    "id": "116",
+    "start": 366.34,
+    "end": 369.24,
+    "text": "They could tell where it was by the sound of its signal.",
+    "screen": [
+      "ITS *SIGNAL*",
+      "SAID WHERE"
+    ]
+  },
+  {
+    "id": "117",
+    "start": 369.36,
+    "end": 372.26,
+    "text": "That became Transit: five satellites, and a fix about once an hour.",
+    "screen": [
+      "*TRANSIT*: FIVE",
+      "SATELLITES"
+    ]
+  },
+  {
+    "id": "118",
+    "start": 372.38,
+    "end": 375.28,
+    "text": "In nineteen sixty-seven, the Navy put accurate clocks in orbit.",
+    "screen": [
+      "*1967*: CLOCKS",
+      "IN ORBIT"
+    ]
+  },
+  {
+    "id": "119",
+    "start": 375.4,
+    "end": 378.3,
+    "text": "In nineteen seventy-three, a dozen officers met at the Pentagon.",
+    "screen": [
+      "A DOZEN OFFICERS",
+      "AT THE *PENTAGON*"
+    ]
+  },
+  {
+    "id": "120",
+    "start": 378.42,
+    "end": 381.32,
+    "text": "That meeting became Navstar, and Navstar became GPS.",
+    "screen": [
+      "*NAVSTAR*",
+      "BECAME GPS"
+    ]
+  },
+  {
+    "id": "121",
+    "start": 381.44,
+    "end": 384.34,
+    "text": "The first satellite went up in nineteen seventy-eight.",
+    "screen": [
+      "*1978*: THE",
+      "FIRST LAUNCH"
+    ]
+  },
+  {
+    "id": "122",
+    "start": 384.46,
+    "end": 387.36,
+    "text": "In nineteen eighty-three, a passenger plane flew off course, and was shot down.",
+    "screen": [
+      "KAL 007: *269*",
+      "PEOPLE"
+    ]
+  },
+  {
+    "id": "123",
+    "start": 387.48,
+    "end": 390.38,
+    "text": "President Reagan promised that GPS would be open to everyone.",
+    "screen": [
+      "OPEN TO",
+      "*EVERYONE*"
+    ]
+  },
+  {
+    "id": "124",
+    "start": 390.5,
+    "end": 393.4,
+    "text": "The full constellation was working by nineteen ninety-three.",
+    "screen": [
+      "*24* SATELLITES",
+      "IN 1993"
+    ]
+  },
+  {
+    "id": "125",
+    "start": 393.52,
+    "end": 396.42,
+    "text": "But the civil signal was degraded on purpose until the year two thousand.",
+    "screen": [
+      "DEGRADED UNTIL",
+      "*2000*"
+    ]
+  },
+  {
+    "id": "126",
+    "start": 396.54,
+    "end": 399.44,
+    "text": "So the map is a peace treaty, written in orbit.",
+    "screen": [
+      "A *PEACE* TREATY",
+      "IN ORBIT"
+    ]
+  },
+  {
+    "id": "127",
+    "start": 401.94,
+    "end": 404.84,
+    "text": "And GPS is no longer alone.",
+    "screen": [
+      "NO LONGER",
+      "*ALONE*"
+    ]
+  },
+  {
+    "id": "128",
+    "start": 404.96,
+    "end": 407.86,
+    "text": "There are four global systems working today.",
+    "screen": [
+      "*FOUR* GLOBAL",
+      "SYSTEMS"
+    ]
+  },
+  {
+    "id": "129",
+    "start": 407.98,
+    "end": 410.88,
+    "text": "The American GPS, the Russian GLONASS, the Chinese BeiDou, and Europe's Galileo.",
+    "screen": [
+      "GPS, *GLONASS*,",
+      "BEIDOU, GALILEO"
+    ]
+  },
+  {
+    "id": "130",
+    "start": 411,
+    "end": 413.9,
+    "text": "And two regional systems: Japan's QZSS and India's NavIC.",
+    "screen": [
+      "QZSS AND",
+      "*NAVIC*"
+    ]
+  },
+  {
+    "id": "131",
+    "start": 414.02,
+    "end": 416.92,
+    "text": "A modern phone listens to several of them at once.",
+    "screen": [
+      "PHONES LISTEN",
+      "TO *SEVERAL*"
+    ]
+  },
+  {
+    "id": "132",
+    "start": 417.04,
+    "end": 419.94,
+    "text": "That can double or triple the number of satellites it hears.",
+    "screen": [
+      "*MORE* SATELLITES",
+      "IN THE FIX"
+    ]
+  },
+  {
+    "id": "133",
+    "start": 420.06,
+    "end": 422.96,
+    "text": "More satellites means better geometry, and a steadier position.",
+    "screen": [
+      "BETTER *GEOMETRY*,",
+      "STEADIER POSITION"
+    ]
+  },
+  {
+    "id": "134",
+    "start": 423.08,
+    "end": 425.98,
+    "text": "It also means the phone survives one system being jammed.",
+    "screen": [
+      "SURVIVES ONE",
+      "SYSTEM *JAMMED*"
+    ]
+  },
+  {
+    "id": "135",
+    "start": 426.1,
+    "end": 429,
+    "text": "So the sky is not a monopoly. It is a competition.",
+    "screen": [
+      "NOT A *MONOPOLY*",
+      "— A COMPETITION"
+    ]
+  },
+  {
+    "id": "136",
+    "start": 429.12,
+    "end": 432.02,
+    "text": "And the competition has one goal: the same clock, everywhere.",
+    "screen": [
+      "THE SAME *CLOCK*",
+      "EVERYWHERE"
+    ]
+  },
+  {
+    "id": "137",
+    "start": 432.14,
+    "end": 435.04,
+    "text": "Because a world with one clock is easier to run.",
+    "screen": [
+      "ONE CLOCK,",
+      "ONE *WORLD*"
+    ]
+  },
+  {
+    "id": "138",
+    "start": 435.16,
+    "end": 438.06,
+    "text": "Banks, power grids, and phone networks all keep time with it.",
+    "screen": [
+      "*BANKS*, GRIDS,",
+      "PHONE NETWORKS"
+    ]
+  },
+  {
+    "id": "139",
+    "start": 438.18,
+    "end": 441.08,
+    "text": "So time is not a detail: time is the infrastructure.",
+    "screen": [
+      "TIME IS THE",
+      "*INFRASTRUCTURE*"
+    ]
+  },
+  {
+    "id": "140",
+    "start": 441.2,
+    "end": 444.1,
+    "text": "So who owns the time in your pocket?",
+    "screen": [
+      "WHO OWNS",
+      "THE *TIME*?"
+    ]
+  },
+  {
+    "id": "141",
+    "start": 446.6,
+    "end": 449.5,
+    "text": "And the sky has limits.",
+    "screen": [
+      "THE SKY HAS",
+      "*LIMITS*"
+    ]
+  },
+  {
+    "id": "142",
+    "start": 449.62,
+    "end": 452.52,
+    "text": "Indoors, or between tall buildings, the signal may not arrive at all.",
+    "screen": [
+      "INDOORS, IT MAY",
+      "NOT *ARRIVE*"
+    ]
+  },
+  {
+    "id": "143",
+    "start": 452.64,
+    "end": 455.54,
+    "text": "And GPS is easy to jam, because the signal is very weak.",
+    "screen": [
+      "THE SIGNAL IS",
+      "VERY *WEAK*"
+    ]
+  },
+  {
+    "id": "144",
+    "start": 455.66,
+    "end": 458.56,
+    "text": "In nineteen ninety-one, Iraqi forces jammed it during the Gulf War.",
+    "screen": [
+      "*IRAQ*, 1991:",
+      "JAMMING"
+    ]
+  },
+  {
+    "id": "145",
+    "start": 458.68,
+    "end": 461.58,
+    "text": "In the war in Ukraine, guided shells lost their accuracy: seventy percent hit, then six.",
+    "screen": [
+      "GUIDED SHELLS:",
+      "*70%* TO 6%"
+    ]
+  },
+  {
+    "id": "146",
+    "start": 461.7,
+    "end": 464.6,
+    "text": "Spoofing is the other danger: a fake signal that says you are somewhere else.",
+    "screen": [
+      "A *FAKE* SIGNAL",
+      "SAYS YOU MOVED"
+    ]
+  },
+  {
+    "id": "147",
+    "start": 464.72,
+    "end": 467.62,
+    "text": "North Korea has jammed GPS near its border with the South.",
+    "screen": [
+      "NORTH KOREA",
+      "JAMS THE *BORDER*"
+    ]
+  },
+  {
+    "id": "148",
+    "start": 467.74,
+    "end": 470.64,
+    "text": "The civilian side is only one half of the system.",
+    "screen": [
+      "ONE HALF IS",
+      "THE *CIVIL* SIDE"
+    ]
+  },
+  {
+    "id": "149",
+    "start": 470.76,
+    "end": 473.66,
+    "text": "The other half is encrypted: a code only the military can read.",
+    "screen": [
+      "*ENCRYPTED* FOR",
+      "THE MILITARY"
+    ]
+  },
+  {
+    "id": "150",
+    "start": 473.78,
+    "end": 476.68,
+    "text": "And a receiver that works above eighteen kilometres is export-controlled.",
+    "screen": [
+      "ABOVE *18 KM*",
+      "— A MUNITION"
+    ]
+  },
+  {
+    "id": "151",
+    "start": 476.8,
+    "end": 479.7,
+    "text": "In America, a receiver that works faster than five hundred and fifteen metres per second is a weapon.",
+    "screen": [
+      "FASTER THAN *515*",
+      "M/S A WEAPON"
+    ]
+  },
+  {
+    "id": "152",
+    "start": 479.82,
+    "end": 482.72,
+    "text": "And GPS time has no leap seconds: it drifts from the clock your watch keeps.",
+    "screen": [
+      "GPS TIME DRIFTS",
+      "FROM *UTC*"
+    ]
+  },
+  {
+    "id": "153",
+    "start": 482.84,
+    "end": 485.74,
+    "text": "Today it is eighteen seconds ahead of the time on your phone.",
+    "screen": [
+      "IT IS *18 SECONDS*",
+      "AHEAD"
+    ]
+  },
+  {
+    "id": "154",
+    "start": 485.86,
+    "end": 488.76,
+    "text": "So a system built for bombs still sets the world's clocks.",
+    "screen": [
+      "BUILT FOR BOMBS,",
+      "SETS THE *CLOCKS*"
+    ]
+  },
+  {
+    "id": "155",
+    "start": 491.26,
+    "end": 494.16,
+    "text": "So what does all this mean for the map in your hand?",
+    "screen": [
+      "THE MAP IN",
+      "YOUR *HAND*"
+    ]
+  },
+  {
+    "id": "156",
+    "start": 494.28,
+    "end": 497.18,
+    "text": "It means your phone does not know where you are.",
+    "screen": [
+      "IT DOES NOT",
+      "*KNOW*"
+    ]
+  },
+  {
+    "id": "157",
+    "start": 497.3,
+    "end": 500.2,
+    "text": "It knows what time the signal arrived, and how far away the satellite was.",
+    "screen": [
+      "IT *MEASURES*",
+      "THE DELAY"
+    ]
+  },
+  {
+    "id": "158",
+    "start": 500.32,
+    "end": 503.22,
+    "text": "It subtracts the delay from the time, and the distance becomes a sphere.",
+    "screen": [
+      "*DISTANCE*",
+      "FROM A DELAY"
+    ]
+  },
+  {
+    "id": "159",
+    "start": 503.34,
+    "end": 506.24,
+    "text": "It does it for four satellites, and solves four equations together.",
+    "screen": [
+      "*FOUR* EQUATIONS",
+      "AT ONCE"
+    ]
+  },
+  {
+    "id": "160",
+    "start": 506.36,
+    "end": 509.26,
+    "text": "Its error is one of the four unknowns: that is why the fourth satellite.",
+    "screen": [
+      "ITS OWN ERROR",
+      "IS THE *FOURTH*"
+    ]
+  },
+  {
+    "id": "161",
+    "start": 509.38,
+    "end": 512.28,
+    "text": "And the clocks had to be corrected for the pull of the Earth.",
+    "screen": [
+      "*EINSTEIN*",
+      "IS IN THE CODE"
+    ]
+  },
+  {
+    "id": "162",
+    "start": 512.4,
+    "end": 515.3,
+    "text": "And the world has four systems that all answer the same question.",
+    "screen": [
+      "FOUR SYSTEMS,",
+      "ONE *ANSWER*"
+    ]
+  },
+  {
+    "id": "163",
+    "start": 515.42,
+    "end": 518.32,
+    "text": "So when you stand on a corner, the sky knows your clock error.",
+    "screen": [
+      "THE SKY KNOWS",
+      "YOUR *CLOCK*"
+    ]
+  },
+  {
+    "id": "164",
+    "start": 518.44,
+    "end": 521.34,
+    "text": "And the next time a map finds you indoors, remember what did the work.",
+    "screen": [
+      "REMEMBER WHAT",
+      "DID THE *WORK*"
+    ]
+  },
+  {
+    "id": "165",
+    "start": 521.46,
+    "end": 524.36,
+    "text": "Not a map, and not a wire: thirty-one clocks and a delay.",
+    "screen": [
+      "THIRTY-ONE CLOCKS",
+      "AND A *DELAY*"
+    ]
+  },
+  {
+    "id": "166",
+    "start": 524.48,
+    "end": 527.38,
+    "text": "And a correction for a man who drew the shape of time.",
+    "screen": [
+      "A CORRECTION FOR",
+      "*EINSTEIN*"
+    ]
+  },
+  {
+    "id": "167",
+    "start": 527.5,
+    "end": 530.4,
+    "text": "So does the phone know where you are?",
+    "screen": [
+      "DOES IT *KNOW*",
+      "WHERE YOU ARE?"
+    ]
+  },
+  {
+    "id": "168",
+    "start": 530.52,
+    "end": 533.42,
+    "text": "Or does the sky know exactly what time it is?",
+    "screen": [
+      "OR DOES THE *SKY*",
+      "KNOW THE TIME?"
+    ]
+  }
+]

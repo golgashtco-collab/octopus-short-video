@@ -23,6 +23,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۴ | چرا بستنی سرمان را می‌زند / brain freeze | [`video/freeze-short.mp4`](video/freeze-short.mp4) | `FreezeShort` | `stills/freeze-*.png` |
 | ۱۵ | لئونیدا در برابر فلوریدای واقعی / GTA VI, the game's state against the real Florida (long film, 16:9, ۹:۵۳) | [`video/gta-long.mp4`](video/gta-long.mp4) | `GtaLong` | `stills/gta-*.png` |
 | ۱۶ | چرا سکسکه می‌کنیم / why we hiccup | [`video/hiccup-short.mp4`](video/hiccup-short.mp4) | `HiccupShort` | `stills/hiccup-*.png` |
+| ۱۷ | گوشی‌مان از کجا می‌داند کجاییم / how your phone knows where you are (long film, 16:9, GPS) | [`video/gps-long.mp4`](video/gps-long.mp4) | `GpsLong` | `stills/gps-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -818,6 +819,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۱۶: یک قفسه‌ی سینه‌ی شماتیک — دو شش با خط مرکبی، نای و دو نایژه، حنجره با دو تار صوتی که در ۰۴ به هم می‌رسند (گلوت بسته می‌شود) و در ۰۵ کارت «35 MS» با میله‌ی نارنجی می‌آید؛ دیافراگم گنبدی زیر شش‌ها است که از ۰۳ با ریتم ۱٫۵ ثانیه‌ای به پایین صاف می‌شود و نارنجی می‌زند، و در ۰۴ سه خط نارنجی کوتاه از گلوت به بالا می‌جهند (صدای «hic»)؛ در ۰۶–۰۹ کمان بازتابی خط‌چین نارنجی از دیافراگم تا ساقه‌ی مغز (دایره‌ی مرکبی) کشیده می‌شود؛ در ۱۲–۱۵ نوزاد قورباغه (بدن کرم‌رنگ، دم نارنجی، سه آبشش نارنجی) و نقطه‌های فیروزه‌ای آب که از روی آبشش‌ها می‌گذرند، در ۱۴ نقطه‌های فیروزه‌ای CO₂ بالا می‌روند و آبشش‌ها کم‌رنگ می‌شوند؛ در ۱۵–۱۶ کیسه‌ی کاغذی با نقطه‌های CO₂؛ در ۱۶ دو پستاندار (سر مادر با گوش‌ها و بچه‌ی نارنجی)؛ در ۱۷ عدد «2.5%» با میله‌ی ۷۴۰ واحدی که فقط ۱۸٫۵ واحد آن فیروزه‌ای است؛ در ۱۸ «68 YEARS» و «430 MILLION HICCUPS»؛ و در ۱۹ حباب گفت‌وگو با سه نقطه‌ی نارنجی.
 
+## قسمت ۱۷: گوشی‌مان از کجا می‌داند کجاییم / Episode 17: how your phone knows where you are (long film, GPS)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه. منبع: ویکی‌پدیا «Global Positioning System»، «Error analysis for the Global Positioning System»، «GPS signals» و «Satellite navigation» — جی‌پی‌اس سامانه‌ی ناوبری ماهواره‌ای هایپربولیک متعلق به نیروی فضایی آمریکا و بهره‌برداری Mission Delta 31 است؛ پروژه در ۱۹۷۳ آغاز شد و ۲۴ ماهواره در ۱۹۹۳ کامل عملیاتی شدند؛ پس از سرنگونی پرواز KAL 007 (۱۹۸۳، ۲۶۹ نفر) ریگان وعده داد جی‌پی‌اس برای همه باز باشد؛ Selective Availability (خطای عمدی، دقت حدود ۱۰۰ متر برای غیرنظامی) در ۲ مه ۲۰۰۰ خاموش شد و دقت حدود ۵ متر شد؛ ۳۱ ماهواره‌ی عملیاتی (۲۴ نامی) در ۶ صفحه‌ی مداری با شیب ۵۵ درجه و فاصله‌ی ۶۰ درجه، ارتفاع ۲۰٬۲۰۰ کیلومتر، دوره‌ی ۱۱ ساعت و ۵۸ دقیقه (نصف روز نجومی)، دو دور در روز، حداقل ۶ ماهواره در دید و معمولاً ۹، و ماهواره‌های یدکی؛ هر ماهواره یک ساعت اتمی دارد که از زمین به چند نانوثانیه هم‌زمان می‌شود؛ سیگنال هم موقعیت و هم زمان ارسال را می‌گوید و گیرنده با «تأخیر رسیدن × سرعت نور» فاصله را می‌سازد؛ ساعت ارزان گیرنده یک مجهول چهارم است، پس چهار ماهواره لازم است (سه مختصات و یک خطای ساعت)؛ «سه کره در دو نقطه» فقط تقریب است و در واقع سطح‌ها هایپربولوئید/هایپرکون‌اند؛ GDOP یا کاهش دقت هندسی؛ نسبیت: ساعت ماهواره‌ها ۳۸ میکروثانیه در روز تندتر کار می‌کنند (نسبیت خاص کندتر، نسبیت عام تندتر؛ اثر دوم برنده) و فرکانس مرجع ۱۰٫۲۳ مگاهرتز منهای کسر کوچک است؛ خطاها: یونوسفر (الکترون‌های آزاد؛ دو فرکانس آن را جبران می‌کند)، بخار آب، چندمسیرگی، وای‌فای، دقت ۳ تا ۵ متر (مصرفی)، ۳۰ سانتی‌متر با L5، ۲ سانتی‌متر برای نقشه‌برداران؛ باندها: L1 ۱۵۷۵٫۴۲، L2 ۱۲۲۷٫۶۰ و L5 ۱۱۷۶٫۴۵ مگاهرتز؛ پیام ۵۰ بیت بر ثانیه، فریم ۱۵۰۰ بیت و ۳۰ ثانیه، مدار هر ۲ ساعت به‌روز می‌شود؛ کد C/A عمومی ۱٫۰۲۳ میلیون چیپ بر ثانیه و P(Y) رمزگذاری‌شده ۱۰٫۲۳ میلیون؛ شماره‌ی هفته ۱۰ بیتی که هر ۱۰۲۴ هفته (۱۹٫۶ سال) صفر می‌شود (۱۹۹۹ و ۲۰۱۹)؛ بخش کنترل: ایستگاه اصلی Schriever در کلرادو، ایستگاه پشتیبان، چهار آنتن زمینی و شش ایستگاه پایش و ایستگاه‌های NGA در هاوایی، کواجالین، آسِنشن، دیه‌گو گارسیا، کلرادو اسپرینگز، کیپ کاناورال، انگلستان، آرژانتین، اکوادور، بحرین، استرالیا و واشینگتن؛ هزینه‌ی اولیه‌ی ۱۲ میلیارد دلار و ۱٫۸۴ میلیارد دلار در سال (۲۰۲۳)؛ تاریخ: اسپوتنیک ۱۹۵۷ و داپلر، TRANSIT (پنج ماهواره، هر ساعت یک بار)، ساعت اتمی در مدار ۱۹۶۷، جلسه‌ی پنتاگون ۱۹۷۳ و Navstar، نخستین پرتاب ۱۹۷۸، بلوک II در ۱۹۸۹، جنگ خلیج فارس ۱۹۹۱ و اختلال‌گری عراق، عملیاتی‌شدن ۱۹۹۳؛ چهار سامانه‌ی جهانی (GPS، GLONASS، BeiDou، Galileo) و دو منطقه‌ای (QZSS ژاپن، NavIC هند)؛ محدودیت‌ها: داخل ساختمان، اختلال‌گری و جعل، موشک‌های Excalibur از ۷۰٪ به ۶٪ در اوکراین، کره‌ی شمالی، کد P(Y)، مهمات‌بودن گیرنده‌ی بالای ۱۸ کیلومتر و ۵۱۵ متر بر ثانیه (ITAR)، زمان GPS بدون ثانیه‌ی کبیسه و ۱۸ ثانیه جلوتر از UTC؛ و کاربرد زمان‌بندی برای بانک‌ها، شبکه‌ی برق و شبکه‌ی تلفن.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE QUESTION | You open a map, tap a pin, and it says: you are here. | A PIN THAT SAYS / **YOU ARE HERE** |
+| 02 | THE QUESTION | It is accurate to within a few metres, and nothing sent a signal. | NOTHING SENT / A **SIGNAL** |
+| 03 | THE QUESTION | You see, your phone does not know where it is. | YOUR PHONE DOES / NOT **KNOW** |
+| 04 | THE QUESTION | It only listens, and it never transmits a single thing. | IT ONLY **LISTENS** |
+| 05 | THE QUESTION | The answer comes from twenty thousand kilometres above your head. | FROM **20,000 KM** / ABOVE YOUR HEAD |
+| 06 | THE QUESTION | Thirty-one satellites are circling, and every one of them is a clock. | EVERY ONE OF / THEM IS A **CLOCK** |
+| 07 | THE QUESTION | Now the strange part. | NOW THE / **STRANGE** PART |
+| 08 | THE QUESTION | They do not send your position. They send the time. | THEY SEND / THE **TIME** |
+| 09 | THE QUESTION | And your phone turns that time into a place. | TIME BECOMES / A **PLACE** |
+| 10 | THE QUESTION | That is the trick: distance is just a delay. | DISTANCE IS / JUST A **DELAY** |
+| 11 | THE QUESTION | Radio travels at the speed of light, exactly. | AT THE SPEED / OF **LIGHT** |
+| 12 | THE QUESTION | So a signal that arrives late has travelled further. | LATE MEANS / FURTHER **AWAY** |
+| 13 | THE QUESTION | Four of those delays, and four spheres meet in one point. | FOUR DELAYS / MEET IN **ONE** POINT |
+| 14 | THE QUESTION | So how can a phone that only listens know where it is? | HOW DOES IT / **KNOW**? |
+| 15 | THE SKY | Start with the sky: thirty-one satellites are working today. | **31** WORKING / SATELLITES |
+| 16 | THE SKY | The system was designed for twenty-four, and it flies more than that. | DESIGNED FOR / **TWENTY-FOUR** |
+| 17 | THE SKY | They sit in six orbital planes, four satellites in each. | SIX **ORBITAL** / PLANES |
+| 18 | THE SKY | Those planes are tilted about fifty-five degrees from the equator. | TILTED **55°** / FROM THE EQUATOR |
+| 19 | THE SKY | And they are spaced sixty degrees apart around the world. | SIXTY DEGREES / **APART** |
+| 20 | THE SKY | The height is twenty thousand two hundred kilometres. | **20,200 KM** / ABOVE THE EARTH |
+| 21 | THE SKY | At that height, each satellite orbits twice in one day. | TWO ORBITS / IN **ONE** DAY |
+| 22 | THE SKY | One orbit takes eleven hours and fifty-eight minutes. | **11H 58M** / PER ORBIT |
+| 23 | THE SKY | So every satellite passes over the same place, every day, twice. | THE SAME PLACE / **TWICE** A DAY |
+| 24 | THE SKY | And the constellation is arranged so that at least six are in sight. | AT LEAST **SIX** / IN SIGHT |
+| 25 | THE SKY | In practice, around nine are visible from anywhere, with a clear horizon. | **NINE** VISIBLE / USUALLY |
+| 26 | THE SKY | That is more than the four you need, and it is deliberate. | MORE THAN / THE **FOUR** YOU NEED |
+| 27 | THE SKY | Spare satellites are in orbit too, waiting to be switched in. | **SPARES** IN / ORBIT |
+| 28 | THE SKY | So the sky is not one satellite. The sky is a crowd. | THE SKY IS / A **CROWD** |
+| 29 | THE CLOCK | And the heart of every satellite is a clock. | THE HEART IS / A **CLOCK** |
+| 30 | THE CLOCK | Each one carries an atomic clock, and they are kept together. | AN **ATOMIC** CLOCK / ON BOARD |
+| 31 | THE CLOCK | Control stations on the ground compare them, and correct them to a few nanoseconds. | KEPT TO A FEW / **NANOSECONDS** |
+| 32 | THE CLOCK | Each satellite broadcasts its own position and the exact time. | ITS **POSITION** / AND THE TIME |
+| 33 | THE CLOCK | Your phone receives that message, and reads the time it was sent. | IT READS WHEN / IT WAS **SENT** |
+| 34 | THE CLOCK | It knows what its own clock says the message arrived. | WHEN IT **ARRIVED** |
+| 35 | THE CLOCK | The difference is the travel time, and travel time is distance. | DELAY = **DISTANCE** |
+| 36 | THE CLOCK | Multiply by the speed of light, and that is how far the satellite is. | SPEED OF LIGHT / TIMES THE **DELAY** |
+| 37 | THE CLOCK | But your phone's clock is a cheap quartz crystal. | A **CHEAP** QUARTZ / CRYSTAL |
+| 38 | THE CLOCK | It drifts, so every distance is off by a few metres. | **DRIFT** MAKES / EVERY DISTANCE WRONG |
+| 39 | THE CLOCK | So the phone stops trusting its own time. | IT STOPS / **TRUSTING** ITSELF |
+| 40 | THE CLOCK | It treats its clock error as a fourth unknown, and solves for it. | ITS CLOCK ERROR / IS A **FOURTH** UNKNOWN |
+| 41 | THE CLOCK | Three numbers for the place, and one for the time. | THREE FOR A PLACE / ONE FOR **TIME** |
+| 42 | THE CLOCK | So the fix needs four satellites, not three. | **FOUR** SATELLITES, / NOT THREE |
+| 43 | THE FOUR | And you may have heard a different explanation, with spheres. | A SIMPLER / **STORY** |
+| 44 | THE FOUR | It says that three spheres intersect at two points. | THREE SPHERES / INTERSECT AT **TWO** |
+| 45 | THE FOUR | And one of those points is where you are standing. | ONE OF THEM / IS **YOU** |
+| 46 | THE FOUR | That story is close, and it is a little wrong. | CLOSE, AND / A LITTLE **WRONG** |
+| 47 | THE FOUR | Because the receiver's clock is off, the spheres are not spheres. | THE SPHERES / ARE NOT **SPHERES** |
+| 48 | THE FOUR | Each signal gives you a hyperboloid: the points that share the same difference. | IT IS A / **HYPERBOLOID** |
+| 49 | THE FOUR | Four signals, and the receiver is where three of them meet. | THREE OF THEM / **MEET** AT YOU |
+| 50 | THE FOUR | That is why the geometry is so important: the satellites must be spread out. | THE GEOMETRY / MUST BE **SPREAD** OUT |
+| 51 | THE FOUR | Satellites close together in the sky make the error bigger. | CLOSE TOGETHER / MAKES THE ERROR **BIGGER** |
+| 52 | THE FOUR | Engineers call it the dilution of precision, and receivers report it. | **DILUTION** OF / PRECISION |
+| 53 | THE FOUR | Nine satellites in view means the receiver can pick the best spread. | IT CAN PICK / THE BEST **SPREAD** |
+| 54 | THE FOUR | More signals, and the random errors begin to cancel out. | THE ERRORS CANCEL / **OUT** |
+| 55 | THE FOUR | The position is not a point, and it is an estimate. | IT IS AN / **ESTIMATE** |
+| 56 | THE FOUR | So the phone is not measuring a place. It is solving a puzzle. | IT IS SOLVING / A **PUZZLE** |
+| 57 | THE TWIST | Here's the twist. | HERE'S / THE **TWIST** |
+| 58 | THE TWIST | The clock on the satellite does not agree with the clock on your phone. | THE TWO CLOCKS / DO NOT **AGREE** |
+| 59 | THE TWIST | And it is not because the clocks are bad. They are too good. | NOT BAD — / TOO **GOOD** |
+| 60 | THE TWIST | It is because they sit in different gravity and move at different speeds. | DIFFERENT **GRAVITY**, / DIFFERENT SPEED |
+| 61 | THE TWIST | Special relativity says a moving clock ticks slower. | MOVING CLOCKS / TICK **SLOWER** |
+| 62 | THE TWIST | General relativity says a higher clock ticks faster. | HIGHER CLOCKS / TICK **FASTER** |
+| 63 | THE TWIST | At twenty thousand kilometres, the second effect wins. | THE SECOND / EFFECT **WINS** |
+| 64 | THE TWIST | The satellites' clocks run thirty-eight microseconds faster every day. | **38 µs** FASTER / EVERY DAY |
+| 65 | THE TWIST | Thirty-eight microseconds is not much, until you multiply it by the speed of light. | MULTIPLY IT / BY **LIGHT** |
+| 66 | THE TWIST | That is about eleven kilometres of error, every single day. | ABOUT **11 KM** / EVERY DAY |
+| 67 | THE TWIST | So the satellites' clocks are set a little slow before launch. | SET SLOW / BEFORE **LAUNCH** |
+| 68 | THE TWIST | The frequency is ten point two three megahertz, minus a tiny fraction. | **10.23 MHz** / MINUS A FRACTION |
+| 69 | THE TWIST | That one fraction cancels Einstein, and keeps the map straight. | THAT FRACTION / CANCELS **EINSTEIN** |
+| 70 | THE TWIST | So every time you look at a map, relativity is being corrected. | RELATIVITY IS / **BEING** CORRECTED |
+| 71 | THE ERRORS | And even then, the sky is full of errors. | THE SKY IS / FULL OF **ERRORS** |
+| 72 | THE ERRORS | The ionosphere is a layer of free electrons, and it delays the signal. | FREE **ELECTRONS** / SLOW THE SIGNAL |
+| 73 | THE ERRORS | That delay is why a single frequency can be off by metres. | ONE FREQUENCY / IS OFF BY **METRES** |
+| 74 | THE ERRORS | The fix is a second frequency, and comparing the two delays. | A **SECOND** / FREQUENCY |
+| 75 | THE ERRORS | Water vapour in the air also slows the signal down. | WATER **VAPOUR** / SLOWS IT TOO |
+| 76 | THE ERRORS | Buildings bounce the signal, and the receiver reads the bounce as distance. | THE **BOUNCE** / LOOKS LIKE DISTANCE |
+| 77 | THE ERRORS | That is called multipath, and it is worst between tall buildings. | **MULTIPATH** — / WORST IN A CANYON |
+| 78 | THE ERRORS | So your phone uses an extra answer: the Wi-Fi around you. | IT ASKS THE / **WI-FI** |
+| 79 | THE ERRORS | Consumer receivers reach about three and a half to five metres. | ABOUT **3–5** / METRES |
+| 80 | THE ERRORS | With the new L5 signal, thirty centimetres. | **L5**: 30 / CENTIMETRES |
+| 81 | THE ERRORS | Surveyors count and wait, and reach two centimetres, or less. | SURVEYORS REACH / **2 CM** |
+| 82 | THE ERRORS | Military receivers use an encrypted code, and get better accuracy. | MILITARY USES AN / **ENCRYPTED** CODE |
+| 83 | THE ERRORS | And every receiver in your pocket listens to more than one system. | THE **POCKET** / LISTENS TO MANY |
+| 84 | THE ERRORS | So the error is not a mistake. It is the price of the sky. | THE PRICE OF / THE **SKY** |
+| 85 | THE SIGNAL | Now the strange part, and the part you never see. | THE PART YOU / NEVER **SEE** |
+| 86 | THE SIGNAL | All of these signals are at one frequency: fifteen seventy-five megahertz. | **1575.42 MHz** / — THE L1 BAND |
+| 87 | THE SIGNAL | A second band sits at twelve twenty-seven megahertz. | **1227.60 MHz** / THE L2 BAND |
+| 88 | THE SIGNAL | And a third, at eleven seventy-six, was added for safety. | **1176.45 MHz** / THE L5 BAND |
+| 89 | THE SIGNAL | The message is slow: fifty bits per second. | **50 BITS** / PER SECOND |
+| 90 | THE SIGNAL | A frame is fifteen hundred bits, and it takes thirty seconds. | A **FRAME**: 1500 / BITS, 30 SECONDS |
+| 91 | THE SIGNAL | The satellite's orbit is refreshed every two hours. | REFRESHED EVERY / **TWO** HOURS |
+| 92 | THE SIGNAL | The public code is open, and the military code is encrypted. | ONE CODE IS OPEN, / ONE IS **LOCKED** |
+| 93 | THE SIGNAL | The public code is one million chips per second; the military ten times that. | **1.023** MCPS / PUBLIC |
+| 94 | THE SIGNAL | Each satellite has its own number, from one to thirty-two. | EVERY SATELLITE / HAS A **NUMBER** |
+| 95 | THE SIGNAL | And the date is a week number, in a ten-bit field. | A **10-BIT** / WEEK NUMBER |
+| 96 | THE SIGNAL | Ten bits roll over every ten twenty-four weeks, about twenty years. | ROLLS OVER EVERY / **19.6** YEARS |
+| 97 | THE SIGNAL | It happened in nineteen ninety-nine, and again in twenty nineteen. | **1999**, AND / AGAIN IN 2019 |
+| 98 | THE SIGNAL | So the sky is a radio station that only says the time. | A STATION THAT / ONLY SAYS **THE TIME** |
+| 99 | THE GROUND | And that station is watched from the ground. | WATCHED FROM / THE **GROUND** |
+| 100 | THE GROUND | One master control station runs the constellation: Schriever, in Colorado. | **SCHRIEVER** / COLORADO |
+| 101 | THE GROUND | There is a second, backup master station, ready to take over. | A **SECOND**, BACKUP / STATION |
+| 102 | THE GROUND | Four ground antennas talk to the satellites, and six monitor stations listen. | FOUR ANTENNAS, / **SIX** MONITORS |
+| 103 | THE GROUND | The monitors are spread over the planet: Hawaii, Kwajalein, Ascension, Diego Garcia. | HAWAII, **KWAJALEIN**, / ASCENSION, DIEGO GARCIA |
+| 104 | THE GROUND | Colorado Springs, Cape Canaveral, and shared stations in England and Argentina. | CAPE CANAVERAL, / **ENGLAND**, ARGENTINA |
+| 105 | THE GROUND | Every signal they hear is measured, and the orbit is recalculated. | EVERY SIGNAL IS / **MEASURED** |
+| 106 | THE GROUND | Then a navigation update is sent back up to the satellite. | AN **UPDATE** / GOES UP |
+| 107 | THE GROUND | The clocks are pushed back to within a few nanoseconds of each other. | PUSHED BACK / TO A FEW **NANOSECONDS** |
+| 108 | THE GROUND | When a satellite is being moved, it is marked unhealthy, and receivers skip it. | MOVED MEANS / **UNHEALTHY** |
+| 109 | THE GROUND | The whole constellation is owned by the American Space Force. | OWNED BY THE / **SPACE FORCE** |
+| 110 | THE GROUND | It was built for the military, and it is free for everyone today. | BUILT FOR WAR, / **FREE** FOR ALL |
+| 111 | THE GROUND | Running it costs about one point eight billion dollars a year. | **$1.84 BILLION** / A YEAR |
+| 112 | THE GROUND | So the map in your hand is a military system, given away. | A **MILITARY** SYSTEM, / GIVEN AWAY |
+| 113 | THE HISTORY | But that was not the plan at the start. | NOT THE PLAN / AT THE **START** |
+| 114 | THE HISTORY | In nineteen fifty-seven, a small metal ball went over the sky. | **1957**: A BALL / OVER THE SKY |
+| 115 | THE HISTORY | Two physicists listened to its radio, and heard the Doppler shift. | THEY HEARD / THE **DOPPLER** SHIFT |
+| 116 | THE HISTORY | They could tell where it was by the sound of its signal. | ITS **SIGNAL** / SAID WHERE |
+| 117 | THE HISTORY | That became Transit: five satellites, and a fix about once an hour. | **TRANSIT**: FIVE / SATELLITES |
+| 118 | THE HISTORY | In nineteen sixty-seven, the Navy put accurate clocks in orbit. | **1967**: CLOCKS / IN ORBIT |
+| 119 | THE HISTORY | In nineteen seventy-three, a dozen officers met at the Pentagon. | A DOZEN OFFICERS / AT THE **PENTAGON** |
+| 120 | THE HISTORY | That meeting became Navstar, and Navstar became GPS. | **NAVSTAR** / BECAME GPS |
+| 121 | THE HISTORY | The first satellite went up in nineteen seventy-eight. | **1978**: THE / FIRST LAUNCH |
+| 122 | THE HISTORY | In nineteen eighty-three, a passenger plane flew off course, and was shot down. | KAL 007: **269** / PEOPLE |
+| 123 | THE HISTORY | President Reagan promised that GPS would be open to everyone. | OPEN TO / **EVERYONE** |
+| 124 | THE HISTORY | The full constellation was working by nineteen ninety-three. | **24** SATELLITES / IN 1993 |
+| 125 | THE HISTORY | But the civil signal was degraded on purpose until the year two thousand. | DEGRADED UNTIL / **2000** |
+| 126 | THE HISTORY | So the map is a peace treaty, written in orbit. | A **PEACE** TREATY / IN ORBIT |
+| 127 | THE OTHERS | And GPS is no longer alone. | NO LONGER / **ALONE** |
+| 128 | THE OTHERS | There are four global systems working today. | **FOUR** GLOBAL / SYSTEMS |
+| 129 | THE OTHERS | The American GPS, the Russian GLONASS, the Chinese BeiDou, and Europe's Galileo. | GPS, **GLONASS**, / BEIDOU, GALILEO |
+| 130 | THE OTHERS | And two regional systems: Japan's QZSS and India's NavIC. | QZSS AND / **NAVIC** |
+| 131 | THE OTHERS | A modern phone listens to several of them at once. | PHONES LISTEN / TO **SEVERAL** |
+| 132 | THE OTHERS | That can double or triple the number of satellites it hears. | **MORE** SATELLITES / IN THE FIX |
+| 133 | THE OTHERS | More satellites means better geometry, and a steadier position. | BETTER **GEOMETRY**, / STEADIER POSITION |
+| 134 | THE OTHERS | It also means the phone survives one system being jammed. | SURVIVES ONE / SYSTEM **JAMMED** |
+| 135 | THE OTHERS | So the sky is not a monopoly. It is a competition. | NOT A **MONOPOLY** / — A COMPETITION |
+| 136 | THE OTHERS | And the competition has one goal: the same clock, everywhere. | THE SAME **CLOCK** / EVERYWHERE |
+| 137 | THE OTHERS | Because a world with one clock is easier to run. | ONE CLOCK, / ONE **WORLD** |
+| 138 | THE OTHERS | Banks, power grids, and phone networks all keep time with it. | **BANKS**, GRIDS, / PHONE NETWORKS |
+| 139 | THE OTHERS | So time is not a detail: time is the infrastructure. | TIME IS THE / **INFRASTRUCTURE** |
+| 140 | THE OTHERS | So who owns the time in your pocket? | WHO OWNS / THE **TIME**? |
+| 141 | THE LIMITS | And the sky has limits. | THE SKY HAS / **LIMITS** |
+| 142 | THE LIMITS | Indoors, or between tall buildings, the signal may not arrive at all. | INDOORS, IT MAY / NOT **ARRIVE** |
+| 143 | THE LIMITS | And GPS is easy to jam, because the signal is very weak. | THE SIGNAL IS / VERY **WEAK** |
+| 144 | THE LIMITS | In nineteen ninety-one, Iraqi forces jammed it during the Gulf War. | **IRAQ**, 1991: / JAMMING |
+| 145 | THE LIMITS | In the war in Ukraine, guided shells lost their accuracy: seventy percent hit, then six. | GUIDED SHELLS: / **70%** TO 6% |
+| 146 | THE LIMITS | Spoofing is the other danger: a fake signal that says you are somewhere else. | A **FAKE** SIGNAL / SAYS YOU MOVED |
+| 147 | THE LIMITS | North Korea has jammed GPS near its border with the South. | NORTH KOREA / JAMS THE **BORDER** |
+| 148 | THE LIMITS | The civilian side is only one half of the system. | ONE HALF IS / THE **CIVIL** SIDE |
+| 149 | THE LIMITS | The other half is encrypted: a code only the military can read. | **ENCRYPTED** FOR / THE MILITARY |
+| 150 | THE LIMITS | And a receiver that works above eighteen kilometres is export-controlled. | ABOVE **18 KM** / — A MUNITION |
+| 151 | THE LIMITS | In America, a receiver that works faster than five hundred and fifteen metres per second is a weapon. | FASTER THAN **515** / M/S A WEAPON |
+| 152 | THE LIMITS | And GPS time has no leap seconds: it drifts from the clock your watch keeps. | GPS TIME DRIFTS / FROM **UTC** |
+| 153 | THE LIMITS | Today it is eighteen seconds ahead of the time on your phone. | IT IS **18 SECONDS** / AHEAD |
+| 154 | THE LIMITS | So a system built for bombs still sets the world's clocks. | BUILT FOR BOMBS, / SETS THE **CLOCKS** |
+| 155 | THE ANSWER | So what does all this mean for the map in your hand? | THE MAP IN / YOUR **HAND** |
+| 156 | THE ANSWER | It means your phone does not know where you are. | IT DOES NOT / **KNOW** |
+| 157 | THE ANSWER | It knows what time the signal arrived, and how far away the satellite was. | IT **MEASURES** / THE DELAY |
+| 158 | THE ANSWER | It subtracts the delay from the time, and the distance becomes a sphere. | **DISTANCE** / FROM A DELAY |
+| 159 | THE ANSWER | It does it for four satellites, and solves four equations together. | **FOUR** EQUATIONS / AT ONCE |
+| 160 | THE ANSWER | Its error is one of the four unknowns: that is why the fourth satellite. | ITS OWN ERROR / IS THE **FOURTH** |
+| 161 | THE ANSWER | And the clocks had to be corrected for the pull of the Earth. | **EINSTEIN** / IS IN THE CODE |
+| 162 | THE ANSWER | And the world has four systems that all answer the same question. | FOUR SYSTEMS, / ONE **ANSWER** |
+| 163 | THE ANSWER | So when you stand on a corner, the sky knows your clock error. | THE SKY KNOWS / YOUR **CLOCK** |
+| 164 | THE ANSWER | And the next time a map finds you indoors, remember what did the work. | REMEMBER WHAT / DID THE **WORK** |
+| 165 | THE ANSWER | Not a map, and not a wire: thirty-one clocks and a delay. | THIRTY-ONE CLOCKS / AND A **DELAY** |
+| 166 | THE ANSWER | And a correction for a man who drew the shape of time. | A CORRECTION FOR / **EINSTEIN** |
+| 167 | THE ANSWER | So does the phone know where you are? | DOES IT **KNOW** / WHERE YOU ARE? |
+| 168 | THE ANSWER | Or does the sky know exactly what time it is? | OR DOES THE **SKY** / KNOW THE TIME? |
+
+در تصویر این فیلم: پنل راست کارت «THE CONSTELLATION» است — زمین در مرکز با خط مرکبی و دو خط عرض و طول کم‌رنگ، شش بیضی مداری که هر کدام ۳۰ درجه چرخیده‌اند، و ۳۱ سنجاق ماهواره (۵ در هر صفحه و یک یدکی) که آرام روی مدارها می‌چرخند؛ ماهواره‌هایی که بالای زمین و بیرون از دایره‌ی آن‌اند نارنجی‌اند و چهارتای نزدیک‌تر با خط‌چین نارنجیِ متحرک به گیرنده روی قطب زمین وصل می‌شوند و حلقه‌ی نبض‌دار دور گیرنده می‌آید؛ زیر آن کارت «THE NUMBER» با عدد درشت نارنجی و برچسب آن (۳۰۰٬۰۰۰ کیلومتر بر ثانیه، ۳۱، ۲۴، ۶، ۵۵°، ۲۰٬۲۰۰ کیلومتر و ۶۷ میلی‌ثانیه تأخیر، ۱۱ ساعت و ۵۸ دقیقه، ۹، چند نانوثانیه، ۴، GDOP، ۳۸ میکروثانیه، ۱۱ کیلومتر، ۱۰٫۲۳ مگاهرتز، ۳ تا ۵ متر، ۳۰ سانتی‌متر، ۲ سانتی‌متر، ۱۵۷۵٫۴۲ مگاهرتز، ۵۰ بیت بر ثانیه، ۱۰ بیت، ۱۹٫۶ سال، ۱٫۸۴ میلیارد دلار، ۱۹۵۷، ۱۹۷۳، KAL 007، ۲۰۰۰، ۴، یک ساعت، ۷۰٪ به ۶٪، ۱۸ کیلومتر، ۵۱۵ متر بر ثانیه، ۱۸ ثانیه).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -948,6 +1126,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/hiccup/timeline.ts` — خواندن ضربه‌های قسمت ۱۶ و مدت آن
 - `src/hiccup/HiccupShort.tsx` — کامپوزیشن قسمت ۱۶
 - `src/hiccup/components/Hiccup.tsx` — قسمت ۱۶: حنجره و تارهای صوتی، نای و شش‌ها، دیافراگم، کمان بازتابی، نوزاد قورباغه و آبشش‌ها، کیسه‌ی کاغذی، پستانداران، میله‌ی ۲٫۵٪، ۶۸ سال و حباب گفت‌وگو
+- `src/gps/narration.json` — روایت فیلم بلند قسمت ۱۷ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/gps/timeline.ts` — فصل‌های فیلم بلند، مدت و اندازه‌ی افقی
+- `src/gps/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم GPS
+- `src/gps/components/Sky.tsx` — نقشه‌ی منظومه: زمین، شش صفحه‌ی مداری و سنجاق ماهواره‌ها، سیگنال‌های چهار ماهواره تا گیرنده، و کارت عددها (۳۸ میکروثانیه، ۲۰٬۲۰۰ کیلومتر، ۱۵۷۵٫۴۲ مگاهرتز، ۱۹۵۷، ۲۰۰۰ و …)
+- `src/gps/GpsLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۷ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -957,7 +1140,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gta-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -974,8 +1157,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/gta/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۵
 - `public/voice/freeze/` — روایت یکسره و تک‌خطی‌های قسمت ۱۴
 - `public/voice/hiccup/` — روایت یکسره و تک‌خطی‌های قسمت ۱۶
+- `public/voice/gps/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۷
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation.
