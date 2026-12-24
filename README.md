@@ -26,6 +26,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۷ | گوشی‌مان از کجا می‌داند کجاییم / how your phone knows where you are (long film, 16:9, GPS) | [`video/gps-long.mp4`](video/gps-long.mp4) | `GpsLong` | `stills/gps-*.png` |
 | ۱۸ | سریع‌ترین راه برای از دست دادن یک رفیق / the fastest way to lose a friend (long film, 16:9, food truck) | [`video/truck-long.mp4`](video/truck-long.mp4) | `TruckLong` | `stills/truck-*.png` |
 | ۱۹ | ده درصدی که فروختی / the ten percent you sold (long film, 16:9, term sheet) | [`video/raise-long.mp4`](video/raise-long.mp4) | `RaiseLong` | `stills/raise-*.png` |
+| ۲۰ | پرطرفدارترین آیتم منو / the bestseller that closes the shop (long film, 16:9, unit economics) | [`video/margin-long.mp4`](video/margin-long.mp4) | `MarginLong` | `stills/margin-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1352,6 +1353,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: پنل راست برچسب «THE CAP TABLE» دارد و یک نمودار حلقه‌ای (دونات) است که در مرکز آن «THE COMPANY» نوشته شده؛ در ۲۹ تا ۳۳ حلقه از ۱۰۰٪ به دو برش می‌رسد — بنیان‌گذار (مرکبی) و SEED (نارنجی، ۱۰٪) — و در ۴۷ تا ۵۰ برش OPTION POOL (مرکبی کم‌رنگ، ۱۰٪) و در ۵۲ تا ۵۵ برش SERIES A (فیروزه‌ای، ۲۰٪) اضافه می‌شود، پس بنیان‌گذار به ۶۲٪ می‌رسد؛ کنار حلقه فهرست سهم‌ها با مربع رنگ و درصد (YOU 62%، OPTION POOL 10%، SEED 8%، SERIES A 20%) و زیر آن «WHO OWNS THE COMPANY, TODAY»؛ زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (PRE-MONEY، POST-MONEY، CAP TABLE، OPTION POOL، TERM SHEET، LIQUIDATION PREFERENCE، PARTICIPATING، BOARD SEAT، PROTECTIVE PROVISIONS، PRO-RATA، CLEAN TERM SHEET).
 
+## قسمت ۲۰: پرطرفدارترین آیتم منو / Episode 20: the bestseller that closes the shop (long film, unit economics)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه. ایده: یک آب‌میوه‌فروشی گوشه‌ی خیابان — پرطرفدارترین لیوانِ منو ممکن است همان چیزی باشد که مغازه را می‌بندد. عددهای فیلم با هم می‌خوانند: قیمت ۵٫۰۰ و مواد ۳٫۱۰ → حاشیه‌ی ناخالص ۱٫۹۰ (۳۸٪)؛ هزینه‌ی ثابت ۴٬۰۰۰ در ماه ÷ ۳۰ روز = ۱۳۳ در روز ÷ ۱٫۹۰ = **۷۰ لیوان در روز** تا سربه‌سر؛ باکس ۱۲ دلاری با مواد ۴٫۲۰ → ۷٫۸۰ (۶۵٪)، یعنی یک باکس چهار لیوان می‌ارزد؛ اپلیکیشن ۳۰٪ کمیسیون می‌گیرد و ۰٫۵۰ بسته‌بندی اضافه می‌شود: ۵٫۰۰ − ۳٫۱۰ − ۱٫۵۰ − ۰٫۵۰ = **−۰٫۱۰** (هر لیوان از اپ ضرر می‌دهد)، در حالی که باکس ۱۲ − ۴٫۲۰ − ۳٫۶۰ − ۰٫۵۰ = ۳٫۷۰ می‌ماند؛ با قیمت ۶ دلار حاشیه ۲٫۹۰ می‌شود و سربه‌سر به **۴۶ لیوان** می‌رسد؛ هزینه‌ی جذب مشتری ۱٫۲۰ و ارزش یک مشتری ثابت ۲٫۹۰ × ۵۰ هفته ≈ ۲۹۰ دلار در سال؛ «دو به یک» روی لیوان ۵ دلاری ۶٫۲۰ مواد دارد و ۱٫۲۰ ضرر می‌دهد. اصطلاح‌ها: revenue، gross margin، fixed costs، break-even، contribution، commission، price elasticity، CAC و lifetime value.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE BESTSELLER | The most popular cup on your menu is the one that closes your shop. | THE MOST POPULAR CUP / CLOSES YOUR **SHOP** |
+| 02 | THE BESTSELLER | A juice bar opens on the corner with one recipe and one price. | ONE RECIPE, / ONE **PRICE** |
+| 03 | THE BESTSELLER | You see, selling more of the wrong thing can lose money faster. | SELLING MORE CAN / **LOSE** MONEY FASTER |
+| 04 | THE BESTSELLER | Every sale has a price on top and a cost underneath it. | A PRICE ON TOP, / A **COST** UNDER IT |
+| 05 | THE BESTSELLER | Most owners know the price. Almost none know the cost. | MOST KNOW THE PRICE, / NOT THE **COST** |
+| 06 | THE BESTSELLER | So let us open one cup and look inside. | OPEN ONE CUP / AND LOOK **INSIDE** |
+| 07 | THE BESTSELLER | This is a juice bar, a quiet box on the menu, and five numbers. | A JUICE BAR, AND / **FIVE** NUMBERS |
+| 08 | THE BESTSELLER | The first is the price you write on the board. | FIRST: THE PRICE / ON THE **BOARD** |
+| 09 | THE BESTSELLER | Five dollars for the green juice, every day, no change. | FIVE DOLLARS, / EVERY **DAY** |
+| 10 | THE BESTSELLER | You think that is your income. It is not. | THAT IS NOT / YOUR **INCOME** |
+| 11 | THE BESTSELLER | Income is what the whole shop takes in. It has a name. | WHAT THE WHOLE / SHOP **TAKES IN** |
+| 12 | THE BESTSELLER | It is called revenue. | IT IS CALLED / **REVENUE** |
+| 13 | THE BESTSELLER | Five dollars, times the cups you sell. | PRICE TIMES / THE **CUPS** |
+| 14 | THE BESTSELLER | A hundred cups is five hundred dollars of revenue. | 100 CUPS = / **500** IN REVENUE |
+| 15 | THE MARGIN | Now subtract the one thing that leaves with every cup. | SUBTRACT WHAT / LEAVES WITH THE **CUP** |
+| 16 | THE MARGIN | The ingredients: the leaves, the apple, the ginger, the bottle. | LEAVES, APPLE, / GINGER, **BOTTLE** |
+| 17 | THE MARGIN | They cost three dollars and ten cents. | THEY COST / **3.10** |
+| 18 | THE MARGIN | That leaves one dollar and ninety cents. | THAT LEAVES / **1.90** |
+| 19 | THE MARGIN | This gap has a name, and it is the only reason to sell anything. | THE ONLY REASON / TO SELL **ANYTHING** |
+| 20 | THE MARGIN | It is called the gross margin. | IT IS CALLED / THE **GROSS MARGIN** |
+| 21 | THE MARGIN | Gross margin is price minus what the product itself costs. | PRICE MINUS THE / **PRODUCT** COST |
+| 22 | THE MARGIN | On this cup it is thirty-eight percent. | ON THIS CUP: / **38%** |
+| 23 | THE MARGIN | Thirty-eight percent sounds healthy. | IT SOUNDS / **HEALTHY** |
+| 24 | THE MARGIN | It is not healthy. It is just the beginning. | IT IS JUST / THE **BEGINNING** |
+| 25 | THE MARGIN | Because the shop has bills that ignore how many cups you sell. | BILLS THAT IGNORE / HOW MANY YOU **SELL** |
+| 26 | THE MARGIN | They arrive on the first of the month whether you sell or not. | THEY ARRIVE ON / THE **FIRST** |
+| 27 | THE MARGIN | Rent. The machine. The loan on the machine. | RENT. THE MACHINE. / THE **LOAN** ON IT |
+| 28 | THE MARGIN | Together: four thousand dollars a month. | TOGETHER: / **4,000** A MONTH |
+| 29 | THE RENT | These have a name too. Fixed costs. | THEY HAVE A NAME: / **FIXED COSTS** |
+| 30 | THE RENT | Fixed costs do not move when the cups move. | THEY DO NOT MOVE / WHEN THE **CUPS** DO |
+| 31 | THE RENT | Their job is to be paid, whether you sell or not. | THEY GET PAID / EITHER **WAY** |
+| 32 | THE RENT | So each cup has to carry its share of them. | EVERY CUP CARRIES / ITS **SHARE** |
+| 33 | THE RENT | Four thousand a month, and thirty days in the month. | 4,000 A MONTH, / **30** DAYS |
+| 34 | THE RENT | That is a hundred and thirty-three dollars every day. | **133** DOLLARS / EVERY DAY |
+| 35 | THE RENT | At one dollar and ninety cents a cup, how many cups cover it? | HOW MANY CUPS / COVER **THAT** |
+| 36 | THE RENT | Seventy cups a day. That is the door. | SEVENTY CUPS / A DAY IS THE **DOOR** |
+| 37 | THE RENT | Selling seventy cups is not success. It is the start. | SEVENTY IS NOT / SUCCESS, IT IS THE **START** |
+| 38 | THE RENT | The first seventy pay the shop. The seventy-first picks up the profit. | THE 71ST CUP IS / THE **FIRST** ONE YOURS |
+| 39 | THE RENT | This number has a name. It is called the break-even point. | IT IS CALLED THE / **BREAK-EVEN POINT** |
+| 40 | THE RENT | Below it, you lose. Above it, you keep. | BELOW: YOU LOSE. / ABOVE: YOU **KEEP** |
+| 41 | THE RENT | And the line is not a feeling. It is a division. | NOT A FEELING. / A **DIVISION** |
+| 42 | THE RENT | Fixed costs, divided by the margin of one cup. | FIXED COSTS ÷ / THE **MARGIN** OF ONE CUP |
+| 43 | THE TWIST | Here's the twist. | HERE'S THE / **TWIST** |
+| 44 | THE TWIST | You have two things on that menu. | TWO THINGS ON / THAT **MENU** |
+| 45 | THE TWIST | A green juice at five dollars, which is the bestseller. | THE FIVE DOLLAR JUICE / IS THE **BESTSELLER** |
+| 46 | THE TWIST | And a granola box at twelve dollars, which almost nobody orders. | THE TWELVE DOLLAR BOX / NOBODY **ORDERS** |
+| 47 | THE TWIST | Look at the margin as a percentage. | LOOK AT IT AS / A **PERCENTAGE** |
+| 48 | THE TWIST | The juice makes thirty-eight percent. The box makes sixty-five. | 38% AGAINST / **65%** |
+| 49 | THE TWIST | Now look at the dollars. | NOW LOOK AT / THE **DOLLARS** |
+| 50 | THE TWIST | The juice leaves one dollar ninety. The box leaves seven dollars eighty. | 1.90 AGAINST / **7.80** |
+| 51 | THE TWIST | One box is worth four juices. | ONE BOX IS / **FOUR** JUICES |
+| 52 | THE TWIST | But the juice is the one with the queue. | BUT THE JUICE / HAS THE **QUEUE** |
+| 53 | THE TWIST | So the sign, the flyer, and the queue all push the weak cup. | THE SIGN AND THE QUEUE / PUSH THE **WEAK** CUP |
+| 54 | THE TWIST | You are working hard, selling the thing that pays the least. | WORKING HARD ON / WHAT PAYS YOU **LEAST** |
+| 55 | THE TWIST | Worse: you are paying the rent with the weakest cup you have. | PAYING THE RENT / WITH A **WEAK** CUP |
+| 56 | THE TWIST | And then an app offers to bring you more customers. | AND THEN AN APP / OFFERS MORE **CUSTOMERS** |
+| 57 | THE MENU | Contribution is what one sale puts toward the rent. | WHAT ONE SALE / PUTS TOWARD THE **RENT** |
+| 58 | THE MENU | That is the number to compare, not the percentage. | COMPARE THE / **NUMBER**, NOT THE PERCENT |
+| 59 | THE MENU | The percentage does not know what one sale takes out. | THE PERCENTAGE / DOES NOT **KNOW** |
+| 60 | THE MENU | A big percentage on a small price is still a small dollar. | BIG PERCENT, SMALL / PRICE, **SMALL** DOLLAR |
+| 61 | THE MENU | This is why menu design is not decoration. | MENU DESIGN IS / NOT **DECORATION** |
+| 62 | THE MENU | It is which items you push, and which items you keep. | WHICH ITEMS YOU / **PUSH**, AND KEEP |
+| 63 | THE MENU | The items that sell themselves need no help from you. | THE BESTSELLERS / NEED NO **HELP** |
+| 64 | THE MENU | The items that pay the rent need the sign. | THE ONES THAT PAY / NEED THE **SIGN** |
+| 65 | THE MENU | So put the box on the board at eye level. | PUT THE BOX AT / EYE **LEVEL** |
+| 66 | THE MENU | And stop calling it the special. | STOP CALLING IT / THE **SPECIAL** |
+| 67 | THE MENU | Call it the lunch. | CALL IT / THE **LUNCH** |
+| 68 | THE MENU | The bestseller is a habit. The quiet item is a business. | A HABIT AGAINST / A **BUSINESS** |
+| 69 | THE MENU | Both belong on the menu. | BOTH BELONG / ON THE **MENU** |
+| 70 | THE MENU | But only one of them is paying for the room. | ONLY ONE PAYS / FOR THE **ROOM** |
+| 71 | THE APP | Then an app offers to bring you more orders. | AN APP OFFERS / MORE **ORDERS** |
+| 72 | THE APP | It charges thirty percent of the price. | IT CHARGES / **30%** OF THE PRICE |
+| 73 | THE APP | Thirty percent of five dollars is one dollar fifty. | 30% OF 5 IS / **1.50** |
+| 74 | THE APP | And the order needs a bag and a lid: fifty cents more. | A BAG AND A LID: / **0.50** MORE |
+| 75 | THE APP | That is called the commission, and those are called packaging. | IT IS CALLED / THE **COMMISSION** |
+| 76 | THE APP | Now do the arithmetic on the bestseller. | NOW DO THE SUM / ON THE **BESTSELLER** |
+| 77 | THE APP | Five dollars, minus three ten, minus one fifty, minus fifty. | 5.00 − 3.10 / − **1.50** − 0.50 |
+| 78 | THE APP | Minus ten cents. | MINUS **0.10** |
+| 79 | THE APP | Every green juice sold through the app loses ten cents. | EVERY JUICE ON THE APP / **LOSES** TEN CENTS |
+| 80 | THE APP | The more the app sells, the more you lose. | THE MORE IT SELLS, / THE MORE YOU **LOSE** |
+| 81 | THE APP | Now do the same sum on the box. | NOW THE SAME SUM / ON THE **BOX** |
+| 82 | THE APP | Twelve, minus four twenty, minus three sixty, minus fifty. | 12.00 − 4.20 / − **3.60** − 0.50 |
+| 83 | THE APP | Three dollars seventy. | **3.70** |
+| 84 | THE APP | The box nobody ordered is the only thing on the app making money. | THE BOX NOBODY ORDERS / **PAYS** |
+| 85 | THE PRICE | So the answer is not more customers. | THE ANSWER IS / NOT MORE **CUSTOMERS** |
+| 86 | THE PRICE | The answer is a price. | THE ANSWER IS / A **PRICE** |
+| 87 | THE PRICE | Raise the juice to six dollars. | RAISE IT TO / **SIX** DOLLARS |
+| 88 | THE PRICE | Some people will stop buying. How many? | SOME WILL STOP. / HOW **MANY** |
+| 89 | THE PRICE | That is the question every owner guesses wrong. | THE QUESTION / OWNERS **GUESS** WRONG |
+| 90 | THE PRICE | It is called price elasticity. | IT IS CALLED / **PRICE ELASTICITY** |
+| 91 | THE PRICE | Elasticity measures how much volume falls when a price rises. | HOW MUCH VOLUME FALLS / WHEN A **PRICE** RISES |
+| 92 | THE PRICE | Here, a fifth of the queue walks away, and the shop is fine. | A FIFTH WALKS, / AND THE SHOP IS **FINE** |
+| 93 | THE PRICE | Six dollars minus three ten, is two ninety. | 6.00 − 3.10 / = **2.90** |
+| 94 | THE PRICE | The queue is shorter, and there is more money in the drawer. | SHORTER QUEUE, / **MORE** MONEY |
+| 95 | THE PRICE | Break-even now: forty-six cups a day. | BREAK-EVEN NOW: / **46** CUPS A DAY |
+| 96 | THE PRICE | From seventy to forty-six, from one price change. | 70 TO 46, FROM / ONE **PRICE** CHANGE |
+| 97 | THE PRICE | Cheap is not a strategy. Cheap is a gap you have to pay for. | CHEAP IS A GAP / YOU HAVE TO **PAY** FOR |
+| 98 | THE PRICE | And there is always somebody willing to be cheaper than you. | SOMEBODY IS ALWAYS / **CHEAPER** |
+| 99 | THE REGULARS | There is a second way to know if a sale is worth it. | A SECOND WAY TO KNOW / A SALE IS **WORTH** IT |
+| 100 | THE REGULARS | Count the cost of getting the customer, not just the cup. | COUNT THE COST / OF GETTING THE **CUSTOMER** |
+| 101 | THE REGULARS | You print a flyer, and you hand out a free sample. | A FLYER AND / A FREE **SAMPLE** |
+| 102 | THE REGULARS | It costs one dollar twenty to bring one new person in. | IT COSTS / **1.20** PER PERSON |
+| 103 | THE REGULARS | That is called the cost of acquiring a customer. | IT IS CALLED THE COST / OF **ACQUIRING** A CUSTOMER |
+| 104 | THE REGULARS | The short name is C A C. | THE SHORT NAME / IS **CAC** |
+| 105 | THE REGULARS | Now what is that person worth? | AND WHAT IS THAT / PERSON **WORTH** |
+| 106 | THE REGULARS | A regular comes twice a week, for a year. | TWICE A WEEK, / FOR A **YEAR** |
+| 107 | THE REGULARS | Two times two ninety, times fifty weeks. | 2 × 2.90 / × **50** WEEKS |
+| 108 | THE REGULARS | That is two hundred and ninety dollars a year. | THAT IS **290** / DOLLARS A YEAR |
+| 109 | THE REGULARS | That is called the lifetime value, and the ratio is the whole business. | IT IS CALLED THE / **LIFETIME VALUE** |
+| 110 | THE REGULARS | If a customer costs one twenty, and is worth two ninety, you can buy them all day. | 1.20 IN, **2.90** OUT |
+| 111 | THE REGULARS | If the cost is above the value, you are buying strangers at a loss. | COST ABOVE VALUE: / BUYING **STRANGERS** |
+| 112 | THE REGULARS | So measure both, and stop guessing. | MEASURE BOTH, / STOP **GUESSING** |
+| 113 | THE DISCOUNT | Now the oldest trick, and the fastest way to lose the margin. | THE OLDEST TRICK, / THE FASTEST **LOSS** |
+| 114 | THE DISCOUNT | Two for one, on a slow Tuesday. | TWO FOR ONE, / ON A **SLOW** TUESDAY |
+| 115 | THE DISCOUNT | It fills the shop. It empties the drawer. | IT FILLS THE SHOP / AND **EMPTIES** THE DRAWER |
+| 116 | THE DISCOUNT | Look at one free juice. | LOOK AT ONE / **FREE** JUICE |
+| 117 | THE DISCOUNT | The second cup costs three ten in ingredients. | THE SECOND CUP / COSTS **3.10** |
+| 118 | THE DISCOUNT | So two cups at five dollars bring in five dollars. | TWO CUPS BRING IN / **5.00** |
+| 119 | THE DISCOUNT | Minus six twenty in ingredients. | MINUS **6.20** / IN INGREDIENTS |
+| 120 | THE DISCOUNT | That is a loss of one dollar twenty on the pair. | A LOSS OF / **1.20** ON THE PAIR |
+| 121 | THE DISCOUNT | And the rent is still there. | AND THE RENT / IS STILL **THERE** |
+| 122 | THE DISCOUNT | A discount is not a sale. It is a price cut on every cup. | NOT A SALE, A PRICE CUT / ON **EVERY** CUP |
+| 123 | THE DISCOUNT | The only question is whether the new people come back. | DO THE NEW PEOPLE / COME **BACK** |
+| 124 | THE DISCOUNT | If they do, it was marketing. | IF THEY DO, / IT WAS **MARKETING** |
+| 125 | THE DISCOUNT | If they do not, it was a donation. | IF THEY DO NOT, / IT WAS A **DONATION** |
+| 126 | THE DISCOUNT | So count the ones who come back twice. | COUNT THE ONES / WHO COME BACK **TWICE** |
+| 127 | THE NUMBERS | So what should you write on the wall of that shop? | WHAT SHOULD HANG / ON THE **WALL** |
+| 128 | THE NUMBERS | Five numbers, once a week, on one page. | FIVE NUMBERS, / ON ONE **PAGE** |
+| 129 | THE NUMBERS | One: the margin on each item, in dollars. | ONE: MARGIN IN / **DOLLARS** |
+| 130 | THE NUMBERS | Two: the fixed costs of the month. | TWO: FIXED COSTS / FOR THE **MONTH** |
+| 131 | THE NUMBERS | Three: the break-even cups, fixed costs divided by the margin. | THREE: BREAK-EVEN CUPS, / **DIVIDED** |
+| 132 | THE NUMBERS | Four: the cost of a new customer. | FOUR: COST OF / A NEW **CUSTOMER** |
+| 133 | THE NUMBERS | Five: what a regular is worth in a year. | FIVE: WHAT A / **REGULAR** IS WORTH |
+| 134 | THE NUMBERS | Those five answer almost every question you will ask. | THOSE FIVE ANSWER / ALMOST **EVERY** QUESTION |
+| 135 | THE NUMBERS | Should we discount? Look at the margin. | DISCOUNT? LOOK / AT THE **MARGIN** |
+| 136 | THE NUMBERS | Should we open longer? Look at the break-even. | OPEN LONGER? LOOK / AT THE **BREAK-EVEN** |
+| 137 | THE NUMBERS | Should we run ads? Look at the ratio. | RUN ADS? LOOK / AT THE **RATIO** |
+| 138 | THE NUMBERS | Should we drop an item? Look at the contribution. | DROP AN ITEM? LOOK / AT THE **CONTRIBUTION** |
+| 139 | THE NUMBERS | None of it needs software, or a consultant, or a course. | NO SOFTWARE, NO / **CONSULTANT**, NO COURSE |
+| 140 | THE NUMBERS | It needs one page and one honest hour a week. | ONE PAGE, ONE / HONEST **HOUR** A WEEK |
+| 141 | THE FIX | So here is the same shop, after the hour. | THE SAME SHOP, / AFTER THE **HOUR** |
+| 142 | THE FIX | The green juice is six dollars, and the queue is shorter. | SIX DOLLARS, / A **SHORTER** QUEUE |
+| 143 | THE FIX | The box is on the board, and it is called lunch. | THE BOX IS ON THE / BOARD AS **LUNCH** |
+| 144 | THE FIX | The app keeps the juice, but the juice no longer loses money on it. | AND THE JUICE / NO LONGER **LOSES** ON IT |
+| 145 | THE FIX | Break-even is forty-six cups a day. | BREAK-EVEN: / **46** CUPS |
+| 146 | THE FIX | The flyer still costs one twenty, and it still works. | THE FLYER STILL / COSTS **1.20** |
+| 147 | THE FIX | The two-for-one is gone, except on the day the apples are cheap. | TWO-FOR-ONE IS / **GONE** |
+| 148 | THE FIX | Nothing was added. Nothing was invented. | NOTHING WAS / **ADDED** |
+| 149 | THE FIX | The shop did not get more popular. | IT DID NOT GET / MORE **POPULAR** |
+| 150 | THE FIX | It stopped selling the thing that cost it money. | IT STOPPED SELLING / THE THING THAT **COST** IT |
+| 151 | THE FIX | Most small businesses do not die of a bad product. | MOST DO NOT DIE / OF A **BAD** PRODUCT |
+| 152 | THE FIX | They die of a good product with a thin margin. | A **GOOD** PRODUCT, / A THIN MARGIN |
+| 153 | THE FIX | And of a number nobody ever wrote on the wall. | AND A NUMBER / NOBODY **WROTE** |
+| 154 | THE FIX | The price is not the problem. The cost you never added up is. | THE COST YOU / NEVER **ADDED** UP |
+| 155 | THE ANSWER | So how much do you keep from the last thing you sold? | HOW MUCH DO YOU / **KEEP** FROM IT |
+| 156 | THE ANSWER | Not the price. The part that stays. | NOT THE PRICE. / THE PART THAT **STAYS** |
+| 157 | THE ANSWER | Price minus the product, minus the bills it has to carry. | MINUS THE PRODUCT, / MINUS THE **BILLS** |
+| 158 | THE ANSWER | That is the number that decides whether the shop is still there. | THAT IS THE / **NUMBER** |
+| 159 | THE ANSWER | The bestseller is not the answer. The margin is. | NOT THE BESTSELLER. / THE **MARGIN** |
+| 160 | THE ANSWER | So is your bestseller paying the rent, or eating it? | IS IT PAYING / OR **EATING** THE RENT |
+| 161 | THE ANSWER | Look at the item with the longest queue. | LOOK AT THE / **LONGEST** QUEUE |
+| 162 | THE ANSWER | Then look at its margin in dollars, not percent. | ITS MARGIN IN / **DOLLARS**, NOT PERCENT |
+| 163 | THE ANSWER | If it is thin, you found the leak. | IF IT IS THIN, / YOU FOUND THE **LEAK** |
+| 164 | THE ANSWER | And it was never in the marketing. It was in the price list. | NEVER THE **MARKETING** — / THE PRICE LIST |
+| 165 | THE ANSWER | You do not need a new recipe. | YOU DO NOT NEED / A NEW **RECIPE** |
+| 166 | THE ANSWER | You need to know what one sale actually gives you. | WHAT ONE SALE / ACTUALLY **GIVES** YOU |
+| 167 | THE ANSWER | Every cup has a number under it. | EVERY CUP HAS / A **NUMBER** UNDER IT |
+| 168 | THE ANSWER | So what is yours: what is left after the last thing you sold? | WHAT IS LEFT / AFTER THE **LAST** SALE |
+
+در تصویر این فیلم: پنل راست برچسب «ONE CUP, ONE PRICE» دارد و دو ستون قیمت را نشان می‌دهد — JUICE (قیمت ۵ دلار در ۰۹، و در ۸۷ تا ۹۲ به ۶ دلار می‌رود) و BOX (۱۲ دلار) — که پشته‌ی هزینه‌ها از خط پایه بالا می‌رود (مواد با مرکبی پررنگ، کمیسیون اپ با مرکبی کم‌رنگ که از ۷۲ تا ۷۶ اضافه می‌شود، بسته‌بندی با مرکبی کم‌رنگ‌تر)؛ خط افقی مرکبی قیمت است و فاصله‌ی خط قیمت تا بالای پشته، اگر مثبت باشد فیروزه‌ای (سود) و اگر منفی باشد نارنجی (ضرر) پر می‌شود — در ۷۶ تا ۸۴ ستون JUICE نارنجی می‌شود و زیرش «−0.10» می‌آید؛ سمت راست شمارنده‌ی «CUPS A DAY / TO BREAK EVEN» با عدد درشت ۷۰ که در ۹۵ به ۴۶ نارنجی تغییر می‌کند و زیرش «4,000 ÷ MARGIN ÷ 30»؛ پایین پنل «INGREDIENTS · COMMISSION · BAG»؛ و زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (REVENUE، GROSS MARGIN، FIXED COSTS، BREAK-EVEN، COMMISSION، ELASTICITY، CAC، LIFETIME VALUE).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1497,6 +1675,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/raise/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم ترم‌شیت
 - `src/raise/components/Table.tsx` — نمودار حلقه‌ای جدول سهام (بنیان‌گذار، استخر سهام، سرمایه‌گذار اول، دور دوم)، فهرست درصدها و کارت واژه‌ها
 - `src/raise/RaiseLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۹ (1920×1080)
+- `src/margin/narration.json` — روایت فیلم بلند قسمت ۲۰ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/margin/timeline.ts` — فصل‌های فیلم بلند، مدت و اندازه‌ی افقی
+- `src/margin/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم حاشیه‌ی سود
+- `src/margin/components/Scoreboard.tsx` — نقشه‌ی «ONE CUP, ONE PRICE»: دو ستون قیمت با پشته‌ی هزینه‌ها، خط قیمت، سود یا ضرر هر فروش، شمارنده‌ی سربه‌سر (۷۰ → ۴۶) و کارت واژه‌ها
+- `src/margin/MarginLong.tsx` — کامپوزیشن فیلم بلند قسمت ۲۰ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1506,7 +1689,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1526,8 +1709,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/gps/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۷
 - `public/voice/truck/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۸
 - `public/voice/raise/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۹
+- `public/voice/margin/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۰
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering.

@@ -132,6 +132,14 @@ const videos = {
       "99": 2.5, "113": 2.5, "127": 2.5, "141": 2.5, "155": 2.5,
     },
   },
+  margin: {
+    narration: "src/margin/narration.json",
+    voice: "public/voice/margin",
+    pauseBefore: {
+      "15": 2.5, "29": 2.5, "43": 2.5, "57": 2.5, "71": 2.5, "85": 2.5,
+      "99": 2.5, "113": 2.5, "127": 2.5, "141": 2.5, "155": 2.5,
+    },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];

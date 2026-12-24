@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 0,
+    "text": "The most popular cup on your menu is the one that closes your shop.",
+    "screen": [
+      "THE MOST POPULAR CUP",
+      "CLOSES YOUR *SHOP*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 0,
+    "end": 0,
+    "text": "A juice bar opens on the corner with one recipe and one price.",
+    "screen": [
+      "ONE RECIPE,",
+      "ONE *PRICE*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 0,
+    "end": 0,
+    "text": "You see, selling more of the wrong thing can lose money faster.",
+    "screen": [
+      "SELLING MORE CAN",
+      "*LOSE* MONEY FASTER"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 0,
+    "end": 0,
+    "text": "Every sale has a price on top and a cost underneath it.",
+    "screen": [
+      "A PRICE ON TOP,",
+      "A *COST* UNDER IT"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 0,
+    "end": 0,
+    "text": "Most owners know the price. Almost none know the cost.",
+    "screen": [
+      "MOST KNOW THE PRICE,",
+      "NOT THE *COST*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 0,
+    "end": 0,
+    "text": "So let us open one cup and look inside.",
+    "screen": [
+      "OPEN ONE CUP",
+      "AND LOOK *INSIDE*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 0,
+    "end": 0,
+    "text": "This is a juice bar, a quiet box on the menu, and five numbers.",
+    "screen": [
+      "A JUICE BAR, AND",
+      "*FIVE* NUMBERS"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 0,
+    "end": 0,
+    "text": "The first is the price you write on the board.",
+    "screen": [
+      "FIRST: THE PRICE",
+      "ON THE *BOARD*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 0,
+    "end": 0,
+    "text": "Five dollars for the green juice, every day, no change.",
+    "screen": [
+      "FIVE DOLLARS,",
+      "EVERY *DAY*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 0,
+    "end": 0,
+    "text": "You think that is your income. It is not.",
+    "screen": [
+      "THAT IS NOT",
+      "YOUR *INCOME*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 0,
+    "end": 0,
+    "text": "Income is what the whole shop takes in. It has a name.",
+    "screen": [
+      "WHAT THE WHOLE",
+      "SHOP *TAKES IN*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 0,
+    "end": 0,
+    "text": "It is called revenue.",
+    "screen": [
+      "IT IS CALLED",
+      "*REVENUE*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 0,
+    "end": 0,
+    "text": "Five dollars, times the cups you sell.",
+    "screen": [
+      "PRICE TIMES",
+      "THE *CUPS*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 0,
+    "end": 0,
+    "text": "A hundred cups is five hundred dollars of revenue.",
+    "screen": [
+      "100 CUPS =",
+      "*500* IN REVENUE"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 0,
+    "end": 0,
+    "text": "Now subtract the one thing that leaves with every cup.",
+    "screen": [
+      "SUBTRACT WHAT",
+      "LEAVES WITH THE *CUP*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 0,
+    "end": 0,
+    "text": "The ingredients: the leaves, the apple, the ginger, the bottle.",
+    "screen": [
+      "LEAVES, APPLE,",
+      "GINGER, *BOTTLE*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 0,
+    "end": 0,
+    "text": "They cost three dollars and ten cents.",
+    "screen": [
+      "THEY COST",
+      "*3.10*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 0,
+    "end": 0,
+    "text": "That leaves one dollar and ninety cents.",
+    "screen": [
+      "THAT LEAVES",
+      "*1.90*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 0,
+    "end": 0,
+    "text": "This gap has a name, and it is the only reason to sell anything.",
+    "screen": [
+      "THE ONLY REASON",
+      "TO SELL *ANYTHING*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 0,
+    "end": 0,
+    "text": "It is called the gross margin.",
+    "screen": [
+      "IT IS CALLED",
+      "THE *GROSS MARGIN*"
+    ]
+  },
+  {
+    "id": "21",
+    "start": 0,
+    "end": 0,
+    "text": "Gross margin is price minus what the product itself costs.",
+    "screen": [
+      "PRICE MINUS THE",
+      "*PRODUCT* COST"
+    ]
+  },
+  {
+    "id": "22",
+    "start": 0,
+    "end": 0,
+    "text": "On this cup it is thirty-eight percent.",
+    "screen": [
+      "ON THIS CUP:",
+      "*38%*"
+    ]
+  },
+  {
+    "id": "23",
+    "start": 0,
+    "end": 0,
+    "text": "Thirty-eight percent sounds healthy.",
+    "screen": [
+      "IT SOUNDS",
+      "*HEALTHY*"
+    ]
+  },
+  {
+    "id": "24",
+    "start": 0,
+    "end": 0,
+    "text": "It is not healthy. It is just the beginning.",
+    "screen": [
+      "IT IS JUST",
+      "THE *BEGINNING*"
+    ]
+  },
+  {
+    "id": "25",
+    "start": 0,
+    "end": 0,
+    "text": "Because the shop has bills that ignore how many cups you sell.",
+    "screen": [
+      "BILLS THAT IGNORE",
+      "HOW MANY YOU *SELL*"
+    ]
+  },
+  {
+    "id": "26",
+    "start": 0,
+    "end": 0,
+    "text": "They arrive on the first of the month whether you sell or not.",
+    "screen": [
+      "THEY ARRIVE ON",
+      "THE *FIRST*"
+    ]
+  },
+  {
+    "id": "27",
+    "start": 0,
+    "end": 0,
+    "text": "Rent. The machine. The loan on the machine.",
+    "screen": [
+      "RENT. THE MACHINE.",
+      "THE *LOAN* ON IT"
+    ]
+  },
+  {
+    "id": "28",
+    "start": 0,
+    "end": 0,
+    "text": "Together: four thousand dollars a month.",
+    "screen": [
+      "TOGETHER:",
+      "*4,000* A MONTH"
+    ]
+  },
+  {
+    "id": "29",
+    "start": 0,
+    "end": 0,
+    "text": "These have a name too. Fixed costs.",
+    "screen": [
+      "THEY HAVE A NAME:",
+      "*FIXED COSTS*"
+    ]
+  },
+  {
+    "id": "30",
+    "start": 0,
+    "end": 0,
+    "text": "Fixed costs do not move when the cups move.",
+    "screen": [
+      "THEY DO NOT MOVE",
+      "WHEN THE *CUPS* DO"
+    ]
+  },
+  {
+    "id": "31",
+    "start": 0,
+    "end": 0,
+    "text": "Their job is to be paid, whether you sell or not.",
+    "screen": [
+      "THEY GET PAID",
+      "EITHER *WAY*"
+    ]
+  },
+  {
+    "id": "32",
+    "start": 0,
+    "end": 0,
+    "text": "So each cup has to carry its share of them.",
+    "screen": [
+      "EVERY CUP CARRIES",
+      "ITS *SHARE*"
+    ]
+  },
+  {
+    "id": "33",
+    "start": 0,
+    "end": 0,
+    "text": "Four thousand a month, and thirty days in the month.",
+    "screen": [
+      "4,000 A MONTH,",
+      "*30* DAYS"
+    ]
+  },
+  {
+    "id": "34",
+    "start": 0,
+    "end": 0,
+    "text": "That is a hundred and thirty-three dollars every day.",
+    "screen": [
+      "*133* DOLLARS",
+      "EVERY DAY"
+    ]
+  },
+  {
+    "id": "35",
+    "start": 0,
+    "end": 0,
+    "text": "At one dollar and ninety cents a cup, how many cups cover it?",
+    "screen": [
+      "HOW MANY CUPS",
+      "COVER *THAT*"
+    ]
+  },
+  {
+    "id": "36",
+    "start": 0,
+    "end": 0,
+    "text": "Seventy cups a day. That is the door.",
+    "screen": [
+      "SEVENTY CUPS",
+      "A DAY IS THE *DOOR*"
+    ]
+  },
+  {
+    "id": "37",
+    "start": 0,
+    "end": 0,
+    "text": "Selling seventy cups is not success. It is the start.",
+    "screen": [
+      "SEVENTY IS NOT",
+      "SUCCESS, IT IS THE *START*"
+    ]
+  },
+  {
+    "id": "38",
+    "start": 0,
+    "end": 0,
+    "text": "The first seventy pay the shop. The seventy-first picks up the profit.",
+    "screen": [
+      "THE 71ST CUP IS",
+      "THE *FIRST* ONE YOURS"
+    ]
+  },
+  {
+    "id": "39",
+    "start": 0,
+    "end": 0,
+    "text": "This number has a name. It is called the break-even point.",
+    "screen": [
+      "IT IS CALLED THE",
+      "*BREAK-EVEN POINT*"
+    ]
+  },
+  {
+    "id": "40",
+    "start": 0,
+    "end": 0,
+    "text": "Below it, you lose. Above it, you keep.",
+    "screen": [
+      "BELOW: YOU LOSE.",
+      "ABOVE: YOU *KEEP*"
+    ]
+  },
+  {
+    "id": "41",
+    "start": 0,
+    "end": 0,
+    "text": "And the line is not a feeling. It is a division.",
+    "screen": [
+      "NOT A FEELING.",
+      "A *DIVISION*"
+    ]
+  },
+  {
+    "id": "42",
+    "start": 0,
+    "end": 0,
+    "text": "Fixed costs, divided by the margin of one cup.",
+    "screen": [
+      "FIXED COSTS ÷",
+      "THE *MARGIN* OF ONE CUP"
+    ]
+  },
+  {
+    "id": "43",
+    "start": 0,
+    "end": 0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "44",
+    "start": 0,
+    "end": 0,
+    "text": "You have two things on that menu.",
+    "screen": [
+      "TWO THINGS ON",
+      "THAT *MENU*"
+    ]
+  },
+  {
+    "id": "45",
+    "start": 0,
+    "end": 0,
+    "text": "A green juice at five dollars, which is the bestseller.",
+    "screen": [
+      "THE FIVE DOLLAR JUICE",
+      "IS THE *BESTSELLER*"
+    ]
+  },
+  {
+    "id": "46",
+    "start": 0,
+    "end": 0,
+    "text": "And a granola box at twelve dollars, which almost nobody orders.",
+    "screen": [
+      "THE TWELVE DOLLAR BOX",
+      "NOBODY *ORDERS*"
+    ]
+  },
+  {
+    "id": "47",
+    "start": 0,
+    "end": 0,
+    "text": "Look at the margin as a percentage.",
+    "screen": [
+      "LOOK AT IT AS",
+      "A *PERCENTAGE*"
+    ]
+  },
+  {
+    "id": "48",
+    "start": 0,
+    "end": 0,
+    "text": "The juice makes thirty-eight percent. The box makes sixty-five.",
+    "screen": [
+      "38% AGAINST",
+      "*65%*"
+    ]
+  },
+  {
+    "id": "49",
+    "start": 0,
+    "end": 0,
+    "text": "Now look at the dollars.",
+    "screen": [
+      "NOW LOOK AT",
+      "THE *DOLLARS*"
+    ]
+  },
+  {
+    "id": "50",
+    "start": 0,
+    "end": 0,
+    "text": "The juice leaves one dollar ninety. The box leaves seven dollars eighty.",
+    "screen": [
+      "1.90 AGAINST",
+      "*7.80*"
+    ]
+  },
+  {
+    "id": "51",
+    "start": 0,
+    "end": 0,
+    "text": "One box is worth four juices.",
+    "screen": [
+      "ONE BOX IS",
+      "*FOUR* JUICES"
+    ]
+  },
+  {
+    "id": "52",
+    "start": 0,
+    "end": 0,
+    "text": "But the juice is the one with the queue.",
+    "screen": [
+      "BUT THE JUICE",
+      "HAS THE *QUEUE*"
+    ]
+  },
+  {
+    "id": "53",
+    "start": 0,
+    "end": 0,
+    "text": "So the sign, the flyer, and the queue all push the weak cup.",
+    "screen": [
+      "THE SIGN AND THE QUEUE",
+      "PUSH THE *WEAK* CUP"
+    ]
+  },
+  {
+    "id": "54",
+    "start": 0,
+    "end": 0,
+    "text": "You are working hard, selling the thing that pays the least.",
+    "screen": [
+      "WORKING HARD ON",
+      "WHAT PAYS YOU *LEAST*"
+    ]
+  },
+  {
+    "id": "55",
+    "start": 0,
+    "end": 0,
+    "text": "Worse: you are paying the rent with the weakest cup you have.",
+    "screen": [
+      "PAYING THE RENT",
+      "WITH A *WEAK* CUP"
+    ]
+  },
+  {
+    "id": "56",
+    "start": 0,
+    "end": 0,
+    "text": "And then an app offers to bring you more customers.",
+    "screen": [
+      "AND THEN AN APP",
+      "OFFERS MORE *CUSTOMERS*"
+    ]
+  },
+  {
+    "id": "57",
+    "start": 0,
+    "end": 0,
+    "text": "Contribution is what one sale puts toward the rent.",
+    "screen": [
+      "WHAT ONE SALE",
+      "PUTS TOWARD THE *RENT*"
+    ]
+  },
+  {
+    "id": "58",
+    "start": 0,
+    "end": 0,
+    "text": "That is the number to compare, not the percentage.",
+    "screen": [
+      "COMPARE THE",
+      "*NUMBER*, NOT THE PERCENT"
+    ]
+  },
+  {
+    "id": "59",
+    "start": 0,
+    "end": 0,
+    "text": "The percentage does not know what one sale takes out.",
+    "screen": [
+      "THE PERCENTAGE",
+      "DOES NOT *KNOW*"
+    ]
+  },
+  {
+    "id": "60",
+    "start": 0,
+    "end": 0,
+    "text": "A big percentage on a small price is still a small dollar.",
+    "screen": [
+      "BIG PERCENT, SMALL",
+      "PRICE, *SMALL* DOLLAR"
+    ]
+  },
+  {
+    "id": "61",
+    "start": 0,
+    "end": 0,
+    "text": "This is why menu design is not decoration.",
+    "screen": [
+      "MENU DESIGN IS",
+      "NOT *DECORATION*"
+    ]
+  },
+  {
+    "id": "62",
+    "start": 0,
+    "end": 0,
+    "text": "It is which items you push, and which items you keep.",
+    "screen": [
+      "WHICH ITEMS YOU",
+      "*PUSH*, AND KEEP"
+    ]
+  },
+  {
+    "id": "63",
+    "start": 0,
+    "end": 0,
+    "text": "The items that sell themselves need no help from you.",
+    "screen": [
+      "THE BESTSELLERS",
+      "NEED NO *HELP*"
+    ]
+  },
+  {
+    "id": "64",
+    "start": 0,
+    "end": 0,
+    "text": "The items that pay the rent need the sign.",
+    "screen": [
+      "THE ONES THAT PAY",
+      "NEED THE *SIGN*"
+    ]
+  },
+  {
+    "id": "65",
+    "start": 0,
+    "end": 0,
+    "text": "So put the box on the board at eye level.",
+    "screen": [
+      "PUT THE BOX AT",
+      "EYE *LEVEL*"
+    ]
+  },
+  {
+    "id": "66",
+    "start": 0,
+    "end": 0,
+    "text": "And stop calling it the special.",
+    "screen": [
+      "STOP CALLING IT",
+      "THE *SPECIAL*"
+    ]
+  },
+  {
+    "id": "67",
+    "start": 0,
+    "end": 0,
+    "text": "Call it the lunch.",
+    "screen": [
+      "CALL IT",
+      "THE *LUNCH*"
+    ]
+  },
+  {
+    "id": "68",
+    "start": 0,
+    "end": 0,
+    "text": "The bestseller is a habit. The quiet item is a business.",
+    "screen": [
+      "A HABIT AGAINST",
+      "A *BUSINESS*"
+    ]
+  },
+  {
+    "id": "69",
+    "start": 0,
+    "end": 0,
+    "text": "Both belong on the menu.",
+    "screen": [
+      "BOTH BELONG",
+      "ON THE *MENU*"
+    ]
+  },
+  {
+    "id": "70",
+    "start": 0,
+    "end": 0,
+    "text": "But only one of them is paying for the room.",
+    "screen": [
+      "ONLY ONE PAYS",
+      "FOR THE *ROOM*"
+    ]
+  },
+  {
+    "id": "71",
+    "start": 0,
+    "end": 0,
+    "text": "Then an app offers to bring you more orders.",
+    "screen": [
+      "AN APP OFFERS",
+      "MORE *ORDERS*"
+    ]
+  },
+  {
+    "id": "72",
+    "start": 0,
+    "end": 0,
+    "text": "It charges thirty percent of the price.",
+    "screen": [
+      "IT CHARGES",
+      "*30%* OF THE PRICE"
+    ]
+  },
+  {
+    "id": "73",
+    "start": 0,
+    "end": 0,
+    "text": "Thirty percent of five dollars is one dollar fifty.",
+    "screen": [
+      "30% OF 5 IS",
+      "*1.50*"
+    ]
+  },
+  {
+    "id": "74",
+    "start": 0,
+    "end": 0,
+    "text": "And the order needs a bag and a lid: fifty cents more.",
+    "screen": [
+      "A BAG AND A LID:",
+      "*0.50* MORE"
+    ]
+  },
+  {
+    "id": "75",
+    "start": 0,
+    "end": 0,
+    "text": "That is called the commission, and those are called packaging.",
+    "screen": [
+      "IT IS CALLED",
+      "THE *COMMISSION*"
+    ]
+  },
+  {
+    "id": "76",
+    "start": 0,
+    "end": 0,
+    "text": "Now do the arithmetic on the bestseller.",
+    "screen": [
+      "NOW DO THE SUM",
+      "ON THE *BESTSELLER*"
+    ]
+  },
+  {
+    "id": "77",
+    "start": 0,
+    "end": 0,
+    "text": "Five dollars, minus three ten, minus one fifty, minus fifty.",
+    "screen": [
+      "5.00 − 3.10",
+      "− *1.50* − 0.50"
+    ]
+  },
+  {
+    "id": "78",
+    "start": 0,
+    "end": 0,
+    "text": "Minus ten cents.",
+    "screen": [
+      "MINUS *0.10*"
+    ]
+  },
+  {
+    "id": "79",
+    "start": 0,
+    "end": 0,
+    "text": "Every green juice sold through the app loses ten cents.",
+    "screen": [
+      "EVERY JUICE ON THE APP",
+      "*LOSES* TEN CENTS"
+    ]
+  },
+  {
+    "id": "80",
+    "start": 0,
+    "end": 0,
+    "text": "The more the app sells, the more you lose.",
+    "screen": [
+      "THE MORE IT SELLS,",
+      "THE MORE YOU *LOSE*"
+    ]
+  },
+  {
+    "id": "81",
+    "start": 0,
+    "end": 0,
+    "text": "Now do the same sum on the box.",
+    "screen": [
+      "NOW THE SAME SUM",
+      "ON THE *BOX*"
+    ]
+  },
+  {
+    "id": "82",
+    "start": 0,
+    "end": 0,
+    "text": "Twelve, minus four twenty, minus three sixty, minus fifty.",
+    "screen": [
+      "12.00 − 4.20",
+      "− *3.60* − 0.50"
+    ]
+  },
+  {
+    "id": "83",
+    "start": 0,
+    "end": 0,
+    "text": "Three dollars seventy.",
+    "screen": [
+      "*3.70*"
+    ]
+  },
+  {
+    "id": "84",
+    "start": 0,
+    "end": 0,
+    "text": "The box nobody ordered is the only thing on the app making money.",
+    "screen": [
+      "THE BOX NOBODY ORDERS",
+      "*PAYS*"
+    ]
+  },
+  {
+    "id": "85",
+    "start": 0,
+    "end": 0,
+    "text": "So the answer is not more customers.",
+    "screen": [
+      "THE ANSWER IS",
+      "NOT MORE *CUSTOMERS*"
+    ]
+  },
+  {
+    "id": "86",
+    "start": 0,
+    "end": 0,
+    "text": "The answer is a price.",
+    "screen": [
+      "THE ANSWER IS",
+      "A *PRICE*"
+    ]
+  },
+  {
+    "id": "87",
+    "start": 0,
+    "end": 0,
+    "text": "Raise the juice to six dollars.",
+    "screen": [
+      "RAISE IT TO",
+      "*SIX* DOLLARS"
+    ]
+  },
+  {
+    "id": "88",
+    "start": 0,
+    "end": 0,
+    "text": "Some people will stop buying. How many?",
+    "screen": [
+      "SOME WILL STOP.",
+      "HOW *MANY*"
+    ]
+  },
+  {
+    "id": "89",
+    "start": 0,
+    "end": 0,
+    "text": "That is the question every owner guesses wrong.",
+    "screen": [
+      "THE QUESTION",
+      "OWNERS *GUESS* WRONG"
+    ]
+  },
+  {
+    "id": "90",
+    "start": 0,
+    "end": 0,
+    "text": "It is called price elasticity.",
+    "screen": [
+      "IT IS CALLED",
+      "*PRICE ELASTICITY*"
+    ]
+  },
+  {
+    "id": "91",
+    "start": 0,
+    "end": 0,
+    "text": "Elasticity measures how much volume falls when a price rises.",
+    "screen": [
+      "HOW MUCH VOLUME FALLS",
+      "WHEN A *PRICE* RISES"
+    ]
+  },
+  {
+    "id": "92",
+    "start": 0,
+    "end": 0,
+    "text": "Here, a fifth of the queue walks away, and the shop is fine.",
+    "screen": [
+      "A FIFTH WALKS,",
+      "AND THE SHOP IS *FINE*"
+    ]
+  },
+  {
+    "id": "93",
+    "start": 0,
+    "end": 0,
+    "text": "Six dollars minus three ten, is two ninety.",
+    "screen": [
+      "6.00 − 3.10",
+      "= *2.90*"
+    ]
+  },
+  {
+    "id": "94",
+    "start": 0,
+    "end": 0,
+    "text": "The queue is shorter, and there is more money in the drawer.",
+    "screen": [
+      "SHORTER QUEUE,",
+      "*MORE* MONEY"
+    ]
+  },
+  {
+    "id": "95",
+    "start": 0,
+    "end": 0,
+    "text": "Break-even now: forty-six cups a day.",
+    "screen": [
+      "BREAK-EVEN NOW:",
+      "*46* CUPS A DAY"
+    ]
+  },
+  {
+    "id": "96",
+    "start": 0,
+    "end": 0,
+    "text": "From seventy to forty-six, from one price change.",
+    "screen": [
+      "70 TO 46, FROM",
+      "ONE *PRICE* CHANGE"
+    ]
+  },
+  {
+    "id": "97",
+    "start": 0,
+    "end": 0,
+    "text": "Cheap is not a strategy. Cheap is a gap you have to pay for.",
+    "screen": [
+      "CHEAP IS A GAP",
+      "YOU HAVE TO *PAY* FOR"
+    ]
+  },
+  {
+    "id": "98",
+    "start": 0,
+    "end": 0,
+    "text": "And there is always somebody willing to be cheaper than you.",
+    "screen": [
+      "SOMEBODY IS ALWAYS",
+      "*CHEAPER*"
+    ]
+  },
+  {
+    "id": "99",
+    "start": 0,
+    "end": 0,
+    "text": "There is a second way to know if a sale is worth it.",
+    "screen": [
+      "A SECOND WAY TO KNOW",
+      "A SALE IS *WORTH* IT"
+    ]
+  },
+  {
+    "id": "100",
+    "start": 0,
+    "end": 0,
+    "text": "Count the cost of getting the customer, not just the cup.",
+    "screen": [
+      "COUNT THE COST",
+      "OF GETTING THE *CUSTOMER*"
+    ]
+  },
+  {
+    "id": "101",
+    "start": 0,
+    "end": 0,
+    "text": "You print a flyer, and you hand out a free sample.",
+    "screen": [
+      "A FLYER AND",
+      "A FREE *SAMPLE*"
+    ]
+  },
+  {
+    "id": "102",
+    "start": 0,
+    "end": 0,
+    "text": "It costs one dollar twenty to bring one new person in.",
+    "screen": [
+      "IT COSTS",
+      "*1.20* PER PERSON"
+    ]
+  },
+  {
+    "id": "103",
+    "start": 0,
+    "end": 0,
+    "text": "That is called the cost of acquiring a customer.",
+    "screen": [
+      "IT IS CALLED THE COST",
+      "OF *ACQUIRING* A CUSTOMER"
+    ]
+  },
+  {
+    "id": "104",
+    "start": 0,
+    "end": 0,
+    "text": "The short name is C A C.",
+    "screen": [
+      "THE SHORT NAME",
+      "IS *CAC*"
+    ]
+  },
+  {
+    "id": "105",
+    "start": 0,
+    "end": 0,
+    "text": "Now what is that person worth?",
+    "screen": [
+      "AND WHAT IS THAT",
+      "PERSON *WORTH*"
+    ]
+  },
+  {
+    "id": "106",
+    "start": 0,
+    "end": 0,
+    "text": "A regular comes twice a week, for a year.",
+    "screen": [
+      "TWICE A WEEK,",
+      "FOR A *YEAR*"
+    ]
+  },
+  {
+    "id": "107",
+    "start": 0,
+    "end": 0,
+    "text": "Two times two ninety, times fifty weeks.",
+    "screen": [
+      "2 × 2.90",
+      "× *50* WEEKS"
+    ]
+  },
+  {
+    "id": "108",
+    "start": 0,
+    "end": 0,
+    "text": "That is two hundred and ninety dollars a year.",
+    "screen": [
+      "THAT IS *290*",
+      "DOLLARS A YEAR"
+    ]
+  },
+  {
+    "id": "109",
+    "start": 0,
+    "end": 0,
+    "text": "That is called the lifetime value, and the ratio is the whole business.",
+    "screen": [
+      "IT IS CALLED THE",
+      "*LIFETIME VALUE*"
+    ]
+  },
+  {
+    "id": "110",
+    "start": 0,
+    "end": 0,
+    "text": "If a customer costs one twenty, and is worth two ninety, you can buy them all day.",
+    "screen": [
+      "1.20 IN, *2.90* OUT"
+    ]
+  },
+  {
+    "id": "111",
+    "start": 0,
+    "end": 0,
+    "text": "If the cost is above the value, you are buying strangers at a loss.",
+    "screen": [
+      "COST ABOVE VALUE:",
+      "BUYING *STRANGERS*"
+    ]
+  },
+  {
+    "id": "112",
+    "start": 0,
+    "end": 0,
+    "text": "So measure both, and stop guessing.",
+    "screen": [
+      "MEASURE BOTH,",
+      "STOP *GUESSING*"
+    ]
+  },
+  {
+    "id": "113",
+    "start": 0,
+    "end": 0,
+    "text": "Now the oldest trick, and the fastest way to lose the margin.",
+    "screen": [
+      "THE OLDEST TRICK,",
+      "THE FASTEST *LOSS*"
+    ]
+  },
+  {
+    "id": "114",
+    "start": 0,
+    "end": 0,
+    "text": "Two for one, on a slow Tuesday.",
+    "screen": [
+      "TWO FOR ONE,",
+      "ON A *SLOW* TUESDAY"
+    ]
+  },
+  {
+    "id": "115",
+    "start": 0,
+    "end": 0,
+    "text": "It fills the shop. It empties the drawer.",
+    "screen": [
+      "IT FILLS THE SHOP",
+      "AND *EMPTIES* THE DRAWER"
+    ]
+  },
+  {
+    "id": "116",
+    "start": 0,
+    "end": 0,
+    "text": "Look at one free juice.",
+    "screen": [
+      "LOOK AT ONE",
+      "*FREE* JUICE"
+    ]
+  },
+  {
+    "id": "117",
+    "start": 0,
+    "end": 0,
+    "text": "The second cup costs three ten in ingredients.",
+    "screen": [
+      "THE SECOND CUP",
+      "COSTS *3.10*"
+    ]
+  },
+  {
+    "id": "118",
+    "start": 0,
+    "end": 0,
+    "text": "So two cups at five dollars bring in five dollars.",
+    "screen": [
+      "TWO CUPS BRING IN",
+      "*5.00*"
+    ]
+  },
+  {
+    "id": "119",
+    "start": 0,
+    "end": 0,
+    "text": "Minus six twenty in ingredients.",
+    "screen": [
+      "MINUS *6.20*",
+      "IN INGREDIENTS"
+    ]
+  },
+  {
+    "id": "120",
+    "start": 0,
+    "end": 0,
+    "text": "That is a loss of one dollar twenty on the pair.",
+    "screen": [
+      "A LOSS OF",
+      "*1.20* ON THE PAIR"
+    ]
+  },
+  {
+    "id": "121",
+    "start": 0,
+    "end": 0,
+    "text": "And the rent is still there.",
+    "screen": [
+      "AND THE RENT",
+      "IS STILL *THERE*"
+    ]
+  },
+  {
+    "id": "122",
+    "start": 0,
+    "end": 0,
+    "text": "A discount is not a sale. It is a price cut on every cup.",
+    "screen": [
+      "NOT A SALE, A PRICE CUT",
+      "ON *EVERY* CUP"
+    ]
+  },
+  {
+    "id": "123",
+    "start": 0,
+    "end": 0,
+    "text": "The only question is whether the new people come back.",
+    "screen": [
+      "DO THE NEW PEOPLE",
+      "COME *BACK*"
+    ]
+  },
+  {
+    "id": "124",
+    "start": 0,
+    "end": 0,
+    "text": "If they do, it was marketing.",
+    "screen": [
+      "IF THEY DO,",
+      "IT WAS *MARKETING*"
+    ]
+  },
+  {
+    "id": "125",
+    "start": 0,
+    "end": 0,
+    "text": "If they do not, it was a donation.",
+    "screen": [
+      "IF THEY DO NOT,",
+      "IT WAS A *DONATION*"
+    ]
+  },
+  {
+    "id": "126",
+    "start": 0,
+    "end": 0,
+    "text": "So count the ones who come back twice.",
+    "screen": [
+      "COUNT THE ONES",
+      "WHO COME BACK *TWICE*"
+    ]
+  },
+  {
+    "id": "127",
+    "start": 0,
+    "end": 0,
+    "text": "So what should you write on the wall of that shop?",
+    "screen": [
+      "WHAT SHOULD HANG",
+      "ON THE *WALL*"
+    ]
+  },
+  {
+    "id": "128",
+    "start": 0,
+    "end": 0,
+    "text": "Five numbers, once a week, on one page.",
+    "screen": [
+      "FIVE NUMBERS,",
+      "ON ONE *PAGE*"
+    ]
+  },
+  {
+    "id": "129",
+    "start": 0,
+    "end": 0,
+    "text": "One: the margin on each item, in dollars.",
+    "screen": [
+      "ONE: MARGIN IN",
+      "*DOLLARS*"
+    ]
+  },
+  {
+    "id": "130",
+    "start": 0,
+    "end": 0,
+    "text": "Two: the fixed costs of the month.",
+    "screen": [
+      "TWO: FIXED COSTS",
+      "FOR THE *MONTH*"
+    ]
+  },
+  {
+    "id": "131",
+    "start": 0,
+    "end": 0,
+    "text": "Three: the break-even cups, fixed costs divided by the margin.",
+    "screen": [
+      "THREE: BREAK-EVEN CUPS,",
+      "*DIVIDED*"
+    ]
+  },
+  {
+    "id": "132",
+    "start": 0,
+    "end": 0,
+    "text": "Four: the cost of a new customer.",
+    "screen": [
+      "FOUR: COST OF",
+      "A NEW *CUSTOMER*"
+    ]
+  },
+  {
+    "id": "133",
+    "start": 0,
+    "end": 0,
+    "text": "Five: what a regular is worth in a year.",
+    "screen": [
+      "FIVE: WHAT A",
+      "*REGULAR* IS WORTH"
+    ]
+  },
+  {
+    "id": "134",
+    "start": 0,
+    "end": 0,
+    "text": "Those five answer almost every question you will ask.",
+    "screen": [
+      "THOSE FIVE ANSWER",
+      "ALMOST *EVERY* QUESTION"
+    ]
+  },
+  {
+    "id": "135",
+    "start": 0,
+    "end": 0,
+    "text": "Should we discount? Look at the margin.",
+    "screen": [
+      "DISCOUNT? LOOK",
+      "AT THE *MARGIN*"
+    ]
+  },
+  {
+    "id": "136",
+    "start": 0,
+    "end": 0,
+    "text": "Should we open longer? Look at the break-even.",
+    "screen": [
+      "OPEN LONGER? LOOK",
+      "AT THE *BREAK-EVEN*"
+    ]
+  },
+  {
+    "id": "137",
+    "start": 0,
+    "end": 0,
+    "text": "Should we run ads? Look at the ratio.",
+    "screen": [
+      "RUN ADS? LOOK",
+      "AT THE *RATIO*"
+    ]
+  },
+  {
+    "id": "138",
+    "start": 0,
+    "end": 0,
+    "text": "Should we drop an item? Look at the contribution.",
+    "screen": [
+      "DROP AN ITEM? LOOK",
+      "AT THE *CONTRIBUTION*"
+    ]
+  },
+  {
+    "id": "139",
+    "start": 0,
+    "end": 0,
+    "text": "None of it needs software, or a consultant, or a course.",
+    "screen": [
+      "NO SOFTWARE, NO",
+      "*CONSULTANT*, NO COURSE"
+    ]
+  },
+  {
+    "id": "140",
+    "start": 0,
+    "end": 0,
+    "text": "It needs one page and one honest hour a week.",
+    "screen": [
+      "ONE PAGE, ONE",
+      "HONEST *HOUR* A WEEK"
+    ]
+  },
+  {
+    "id": "141",
+    "start": 0,
+    "end": 0,
+    "text": "So here is the same shop, after the hour.",
+    "screen": [
+      "THE SAME SHOP,",
+      "AFTER THE *HOUR*"
+    ]
+  },
+  {
+    "id": "142",
+    "start": 0,
+    "end": 0,
+    "text": "The green juice is six dollars, and the queue is shorter.",
+    "screen": [
+      "SIX DOLLARS,",
+      "A *SHORTER* QUEUE"
+    ]
+  },
+  {
+    "id": "143",
+    "start": 0,
+    "end": 0,
+    "text": "The box is on the board, and it is called lunch.",
+    "screen": [
+      "THE BOX IS ON THE",
+      "BOARD AS *LUNCH*"
+    ]
+  },
+  {
+    "id": "144",
+    "start": 0,
+    "end": 0,
+    "text": "The app keeps the juice, but the juice no longer loses money on it.",
+    "screen": [
+      "AND THE JUICE",
+      "NO LONGER *LOSES* ON IT"
+    ]
+  },
+  {
+    "id": "145",
+    "start": 0,
+    "end": 0,
+    "text": "Break-even is forty-six cups a day.",
+    "screen": [
+      "BREAK-EVEN:",
+      "*46* CUPS"
+    ]
+  },
+  {
+    "id": "146",
+    "start": 0,
+    "end": 0,
+    "text": "The flyer still costs one twenty, and it still works.",
+    "screen": [
+      "THE FLYER STILL",
+      "COSTS *1.20*"
+    ]
+  },
+  {
+    "id": "147",
+    "start": 0,
+    "end": 0,
+    "text": "The two-for-one is gone, except on the day the apples are cheap.",
+    "screen": [
+      "TWO-FOR-ONE IS",
+      "*GONE*"
+    ]
+  },
+  {
+    "id": "148",
+    "start": 0,
+    "end": 0,
+    "text": "Nothing was added. Nothing was invented.",
+    "screen": [
+      "NOTHING WAS",
+      "*ADDED*"
+    ]
+  },
+  {
+    "id": "149",
+    "start": 0,
+    "end": 0,
+    "text": "The shop did not get more popular.",
+    "screen": [
+      "IT DID NOT GET",
+      "MORE *POPULAR*"
+    ]
+  },
+  {
+    "id": "150",
+    "start": 0,
+    "end": 0,
+    "text": "It stopped selling the thing that cost it money.",
+    "screen": [
+      "IT STOPPED SELLING",
+      "THE THING THAT *COST* IT"
+    ]
+  },
+  {
+    "id": "151",
+    "start": 0,
+    "end": 0,
+    "text": "Most small businesses do not die of a bad product.",
+    "screen": [
+      "MOST DO NOT DIE",
+      "OF A *BAD* PRODUCT"
+    ]
+  },
+  {
+    "id": "152",
+    "start": 0,
+    "end": 0,
+    "text": "They die of a good product with a thin margin.",
+    "screen": [
+      "A *GOOD* PRODUCT,",
+      "A THIN MARGIN"
+    ]
+  },
+  {
+    "id": "153",
+    "start": 0,
+    "end": 0,
+    "text": "And of a number nobody ever wrote on the wall.",
+    "screen": [
+      "AND A NUMBER",
+      "NOBODY *WROTE*"
+    ]
+  },
+  {
+    "id": "154",
+    "start": 0,
+    "end": 0,
+    "text": "The price is not the problem. The cost you never added up is.",
+    "screen": [
+      "THE COST YOU",
+      "NEVER *ADDED* UP"
+    ]
+  },
+  {
+    "id": "155",
+    "start": 0,
+    "end": 0,
+    "text": "So how much do you keep from the last thing you sold?",
+    "screen": [
+      "HOW MUCH DO YOU",
+      "*KEEP* FROM IT"
+    ]
+  },
+  {
+    "id": "156",
+    "start": 0,
+    "end": 0,
+    "text": "Not the price. The part that stays.",
+    "screen": [
+      "NOT THE PRICE.",
+      "THE PART THAT *STAYS*"
+    ]
+  },
+  {
+    "id": "157",
+    "start": 0,
+    "end": 0,
+    "text": "Price minus the product, minus the bills it has to carry.",
+    "screen": [
+      "MINUS THE PRODUCT,",
+      "MINUS THE *BILLS*"
+    ]
+  },
+  {
+    "id": "158",
+    "start": 0,
+    "end": 0,
+    "text": "That is the number that decides whether the shop is still there.",
+    "screen": [
+      "THAT IS THE",
+      "*NUMBER*"
+    ]
+  },
+  {
+    "id": "159",
+    "start": 0,
+    "end": 0,
+    "text": "The bestseller is not the answer. The margin is.",
+    "screen": [
+      "NOT THE BESTSELLER.",
+      "THE *MARGIN*"
+    ]
+  },
+  {
+    "id": "160",
+    "start": 0,
+    "end": 0,
+    "text": "So is your bestseller paying the rent, or eating it?",
+    "screen": [
+      "IS IT PAYING",
+      "OR *EATING* THE RENT"
+    ]
+  },
+  {
+    "id": "161",
+    "start": 0,
+    "end": 0,
+    "text": "Look at the item with the longest queue.",
+    "screen": [
+      "LOOK AT THE",
+      "*LONGEST* QUEUE"
+    ]
+  },
+  {
+    "id": "162",
+    "start": 0,
+    "end": 0,
+    "text": "Then look at its margin in dollars, not percent.",
+    "screen": [
+      "ITS MARGIN IN",
+      "*DOLLARS*, NOT PERCENT"
+    ]
+  },
+  {
+    "id": "163",
+    "start": 0,
+    "end": 0,
+    "text": "If it is thin, you found the leak.",
+    "screen": [
+      "IF IT IS THIN,",
+      "YOU FOUND THE *LEAK*"
+    ]
+  },
+  {
+    "id": "164",
+    "start": 0,
+    "end": 0,
+    "text": "And it was never in the marketing. It was in the price list.",
+    "screen": [
+      "NEVER THE *MARKETING* —",
+      "THE PRICE LIST"
+    ]
+  },
+  {
+    "id": "165",
+    "start": 0,
+    "end": 0,
+    "text": "You do not need a new recipe.",
+    "screen": [
+      "YOU DO NOT NEED",
+      "A NEW *RECIPE*"
+    ]
+  },
+  {
+    "id": "166",
+    "start": 0,
+    "end": 0,
+    "text": "You need to know what one sale actually gives you.",
+    "screen": [
+      "WHAT ONE SALE",
+      "ACTUALLY *GIVES* YOU"
+    ]
+  },
+  {
+    "id": "167",
+    "start": 0,
+    "end": 0,
+    "text": "Every cup has a number under it.",
+    "screen": [
+      "EVERY CUP HAS",
+      "A *NUMBER* UNDER IT"
+    ]
+  },
+  {
+    "id": "168",
+    "start": 0,
+    "end": 0,
+    "text": "So what is yours: what is left after the last thing you sold?",
+    "screen": [
+      "WHAT IS LEFT",
+      "AFTER THE *LAST* SALE"
+    ]
+  }
+]

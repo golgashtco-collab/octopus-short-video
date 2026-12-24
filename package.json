@@ -23,6 +23,7 @@
     "voice:gps": "node scripts/generate-voice.mjs gps",
     "voice:truck": "node scripts/generate-voice.mjs truck",
     "voice:raise": "node scripts/generate-voice.mjs raise",
+    "voice:margin": "node scripts/generate-voice.mjs margin",
     "render": "remotion render OctopusShort out/octopus-short.mp4",
     "render:hearts": "remotion render OctopusHearts out/octopus-hearts.mp4",
     "render:stomach": "remotion render StomachShort out/stomach-short.mp4",
@@ -41,7 +42,8 @@
     "render:hiccup": "remotion render HiccupShort out/hiccup-short.mp4",
     "render:gps": "remotion render GpsLong out/gps-long.mp4",
     "render:truck": "remotion render TruckLong out/truck-long.mp4",
-    "render:raise": "remotion render RaiseLong out/raise-long.mp4"
+    "render:raise": "remotion render RaiseLong out/raise-long.mp4",
+    "render:margin": "remotion render MarginLong out/margin-long.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
