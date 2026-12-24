@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "What is your roastery worth?",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "Neither of you knows, so you use a shortcut.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "A multiple of what it earns.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "If it earns two hundred and twenty-five thousand a year, and the multiple is four,",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "then the shop is worth nine hundred thousand.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "That is the number the whole page hangs on. It has a name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "It is called the valuation.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "And there are two of them, which is where people get lost.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "The first is what you are worth before the money: pre-money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "The second is what you are worth after it: post-money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "Pre-money plus the cheque equals post-money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "So nine hundred thousand, plus a hundred thousand, is one million.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "The hundred thousand is one tenth of that.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "The investor owns ten percent, and you own ninety.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "This is not theft. This is the deal you agreed to.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "You sold a slice to buy a bigger shop.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "But notice what was not discussed yet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "Nothing about who decides. Nothing about who gets paid first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "Both of those are worth more than the percentage.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "Now draw the company as a circle, and cut it into pieces.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "Whoever owns a piece, gets a piece.",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "You: ninety percent. The investor: ten.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "This page has a name too. It is called the cap table.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "The cap table is who owns what, written down.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "It is the first thing a serious investor asks to see.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "And the first thing a buyer will change.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "For now the table is simple: two names, two slices.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "But the money does its job.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "You buy a real roaster. You hire a second pair of hands.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "The shop earns more, and it needs more to keep earning.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "The next machine costs money you do not have.",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "So you go back to the same table with a bigger number.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "This is called a round.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "The first cheque was a seed round.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "The next one is bigger, and it comes with more people.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "Before that money arrives, two slices are cut.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "The first slice is for the people you will hire.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "It is called the option pool.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "Staff take shares instead of a higher salary.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "The pool is ten percent of the company.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "And it does not come from the new investor.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "It comes out of your slice, and the first investor's.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "Then the new investor writes a cheque for one million,",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "at a valuation of four million before the cheque.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "Five million after. The new investor owns twenty percent.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "Your ninety is now sixty-two.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "You did nothing wrong, and you own much less than you did.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "The percentage was never the important part of the deal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "Because shares are not all the same.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "The investor did not buy your shares. They bought a different kind.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "Yours are ordinary. Theirs are preferred.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "Preferred shares come with a list of advantages.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "All of it is written on one page, before the money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "That page is called the term sheet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "A term sheet is short, and almost nobody reads it twice.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "It says the price, the percentage, and the words that matter later.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "Words like preference, participation, board and veto.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "Each one is worth more than a point of percentage.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "And each one is decided before you ever need it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "Here is the one that has cost more founders more money than any other.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "It is called liquidation preference.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "Liquidation sounds like a disaster. It is not.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "It just means the company is sold, or its assets are turned into cash.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "On that day, the money does not split by percentage first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "The preferred investor is paid back first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "Their cheque, before your share.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "So a one million dollar cheque is paid before a one million dollar sale splits.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "And then there is one extra word: participating.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "Participating means they take the money back, and their share of what remains.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "Without it, they choose one or the other.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "With it, they take both.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "That single word can be worth more than the percentage you argued over.",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "And it is usually sitting on page four.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "Nobody photographs page four.",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "Now the second thing the percentage does not tell you.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "Who decides.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "The investor owns a fifth. They ask for one chair.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "A board seat sounds like an honour.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "It is a seat where the big decisions are made.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "Hiring the boss. Selling the company. Raising money again.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "One chair among three is not a majority.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "But the term sheet also has a list of vetoes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "They are called protective provisions.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "A veto means: you may not do this without us.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "Sell the business? Borrow money? Pay yourself?",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "Some of those need the investor's signature.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "So the cap table said: you own sixty-two percent.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "And the term sheet said: not alone, on these questions.",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "There is one more word, and it is a friendly one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "Pro-rata rights.",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "Pro-rata means the right to buy more in the next round.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "Enough to keep their percentage exactly where it is.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "It sounds fair, and it is.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "It also means every new round needs their money or their permission.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "So the person who wrote the first small cheque",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "is in every conversation after it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "Now the shop is growing, and the phone rings.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "Someone wants to buy the whole company.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "The offer is three million.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "You think: three million, and I own most of it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "You start counting what you will keep.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "Do not count yet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "Because the money does not split by the cap table.",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "It splits by the term sheet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "First, the second investor is paid back.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "One million dollars, before anything else.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "Two million is left.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "Then the participating word does its work.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "The same investor also takes twenty percent of what remains.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "Four hundred thousand more.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "You own sixty-two percent of the two million.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "One million two hundred and forty thousand.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "A business you built, sold for three million, and you keep less than half.",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "Nothing illegal happened. Nobody lied to you.",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "A word on page four did exactly what it said.",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "And if the preference was not participating, you would keep far more.",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "So what should you have done, back in the garage?",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "Nothing dishonest. Nothing clever. Just two habits.",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "The first is to read the page before you need it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "A term sheet is not a form. It is a negotiation.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "The percentage is loud, and it is the easiest thing to argue.",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "The words are quiet, and they are the price.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "The second habit is to ask what happens at the end.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "Not if it works. If it is sold, and for how much.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "Ask for a number that splits by percentage first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "That is called non-participating.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "Ask for a cap, so the preference has a ceiling.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "Ask what the board can decide without you in the room.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "And ask for the right to buy your own shares back.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "None of that is rude. All of it is normal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "In the industry, this kind of deal has a name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "It is called a clean term sheet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "Clean does not mean generous. It means no surprises.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "One class of shares. One price. One page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "No side letters, and nothing agreed at dinner.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "The best investors ask for less than they could.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "Because a founder who is trapped stops building.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "And a shop that stops building is worth less than the paper it sits on.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "So the money is not the deal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "The page is the deal.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "Read it with someone who has signed one before.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "It is the cheapest hour you will ever pay for.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "Because the terms you sign in a good week",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "are the ones that decide a bad one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So how much of your company should you keep?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "The honest answer is: less than you think, and it can be fine.",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "A small slice of something real beats all of nothing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "But only if you know which slice you sold.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "Valuation is a guess. Dilution is arithmetic.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "Preference is the number that gets paid first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "Participation is the word that takes the rest.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "And the board is who decides at the end.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "You do not need to be a lawyer to survive a term sheet.",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "You need to read one page slowly, once.",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "And to remember what you were actually selling.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "It was never ten percent of a coffee shop.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "It was ten percent of every decision you will make there.",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "So who is buying into your idea, and what exactly did you just sign?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "You built a coffee roastery out of a garage, and somebody offers to buy ten percent of it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "It is real money, and it feels like a compliment.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "You see, that cheque is not buying profit. It is buying the company itself.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "And the company comes with a page of terms.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Most people read the percentage and skip the page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "The percentage is the part you can negotiate in a week.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "The page is the part you will live with for ten years.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "So here is what is on that page, one word at a time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "Start with the most ordinary number in the room.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
