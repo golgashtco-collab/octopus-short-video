@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "A few months in, your friend misses one night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "The next week he misses two.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "So you cook the burgers and you take the orders alone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "You close the truck and you count the money yourself.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "At the end of the month he asks for half of it again.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "You tell him it is not fair. You did most of the work.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "He says he paid for half the truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "You say the truck is not the point.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "He says it is exactly the point.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "And here is what makes it painful.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "You are both right.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "There are two different things sitting in that cash box.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "One of them is pay for the work of the night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "The other is profit for owning half the truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "You mixed them together in one drawer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "Nobody wrote down which is which.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "So every night you work becomes an argument.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "And the friendship starts to pay for it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "You need two words, and two separate movements of money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "So you make one rule before the next shift.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "Whoever works a night takes their pay first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "Only what is left after that gets split in two.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "That pay has a name. It is called salary.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "Salary is what the work is worth, paid to whoever did it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "It belongs to the person who showed up.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "It does not depend on how much of the truck you own.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "It is a cost of the business, like the gas or the bread.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "Pay it first, and it is an expense, not a favour.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "Whoever cooks that night gets paid for cooking.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "If he does not come, he does not get it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "And if you do the shift, you do.",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "That one line removes half of the anger.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "Now watch what happens to the rest.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "After the pay comes what is left over.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "That belongs to the owners, in proportion to their shares.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "Each of you owns half, so each of you gets half of it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "It has a name too. It is called a dividend.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "A dividend is paid for the share you own, not the hours you gave.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "So your friend still gets his half of the profit.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "Even on the nights he did not come.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "And now you are not angry about it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "Because the work was paid as work, and the share as a share.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "Two pots, two names, two different reasons.",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "The salary belongs to whoever works.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "The dividend belongs to whoever owns.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "That is the whole difference between a wage and a return.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "Now the truck works, and you are still friends.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "A fifty-fifty deal is not a friendship with paperwork.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "It is a two-key lock on every single door.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "Nothing moves unless you both turn at the same time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "For a while that changes nothing, because you agree.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "Then the line outside the truck reaches the corner.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "Every night you sell out before the end of the shift.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "You say: let us buy a second truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "He says: I do not want the risk.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "This profit is enough for me, he says.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "You own half. He owns half. The decision needs both.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "You cannot buy it alone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "And you cannot make him say yes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "So it sits there, hanging between the two of you.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "There is a name for that.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "It is called a deadlock.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "A deadlock is a decision locked shut.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "Neither side can make the last call.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "Not a fight. Nothing is broken. Just no decision at all.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "And while you wait, the market does not wait.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "A second food truck opens across the street.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "The people who hate the queue walk over to it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "Some of them do not come back.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "So the deadlock had a price.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "It was paid in customers you never counted.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "A deadlock is not free just because nobody lost an argument.",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "Every month you did not decide, you decided to wait.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "And waiting is a decision too.",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "This time you sit down with a piece of paper.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "You write down who has the last word on what.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "Food and the menu: your friend decides.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "Money, prices, growth: you decide.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "That is called decision rights.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "Decision rights say who decides what, before the argument.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "So a decision cannot be held hostage by the other side.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "You do not have to agree on everything.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "You only have to agree on who decides.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "It sounds like giving something away.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "It is the opposite. It is how you keep moving.",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "Without it, two owners can freeze a business by disagreeing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "With it, one of you can say yes and open the next truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "So the second truck gets bought.",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "And here is what happens when it works.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "The second truck fills up just like the first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "Two trucks, two shifts, one shared name on the side.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "The salary is paid first, every single week.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "The dividend is what remains, and it is real money now.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "You hire someone for the second window.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "Your friend trains them on the grill.",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "For a year, nothing goes wrong.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "This is the part nobody makes a film about.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "Two people, two pots, one page with names on it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "Because the rules were written before they were needed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "That is the only time rules are easy to write.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "Now the hard part starts, and it starts with a phone call.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "Your friend calls you on a Sunday night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "He says: I am leaving the country.",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "I am moving. I want to sell you my share.",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "You say: okay. I will give you what you put in.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "He says: on day one we had one truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "Now we have two, and a queue, and a name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "He wants more. You think he is being greedy.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "He thinks you are trying to steal his half.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "And here the friendship is in real danger.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "Because you never agreed what a share is worth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "You never agreed how the money would be paid.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "All of it at once? Over a year? Out of the profit?",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "Nobody knows, because nobody wrote it down.",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "Two people who cooked together for years are now negotiating.",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "And one of them is leaving anyway.",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "So what is half of two trucks actually worth?",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "The money you put in, or the value of what exists now?",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "A share is worth what a buyer will pay for it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "And the only buyer here is the other owner.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "That is a bad place to negotiate from.",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "Because he can say no, and you can say no.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "Another deadlock, and this time over a friendship.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "So the honest question is not what a share is worth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "The honest question is: who decides the price, and how?",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "That question has a simple answer, and it costs nothing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "You answer it on day one, on one page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "You write a rule for the day somebody wants out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "It has a name, and it is the most useful page you will ever sign.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "It is called a buy-sell agreement.",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "A buy-sell agreement is a contract between the owners.",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "It answers what happens when one of them wants out.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "First: how the share is priced.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "A formula, not a guess in a difficult week.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "A multiple of profit, or a value a neutral person sets.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "Second: how the money is paid, and when.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "A lump sum, or instalments out of the dividend.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "Third: who is allowed to buy the share.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "The other owner first, before anyone outside.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "Fourth: what happens if nobody can agree on the number.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "An independent valuer decides, and both accept it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "The contract is not for the exit. It is for the friendship.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "It lets you argue about a number instead of a person.",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "And it means leaving never has to feel like stealing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So what does the food truck actually teach you?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "Three things that are really one thing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "Separate the work from the ownership: salary, then dividend.",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "Give each owner the right to decide something: decision rights.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "And write what happens when someone leaves: buy-sell.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "None of that costs money.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "All of it fits on a few pages.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "The silence is what costs you, and it bills you in friends.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "So before you go into business with someone you love,",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "write down the things that are hard to say out loud.",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "Not because you distrust them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "Because you would like them to still be there at the end.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "The best contract is the one you never have to open.",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "So who are you going to start something with, and what have you not written down yet?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "The fastest way to lose a friend is to buy a food truck with them.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "Not a loan, not an argument. A business, split fifty fifty.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "You see, on the first night the deal feels completely fair.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "You both put in the same money for the same truck.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Your friend cooks. You take the orders. The cash box fills.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "At the end of the month you split the profit down the middle.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Nothing is written down, and nothing has to be decided.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "There is no contract, because friends do not need one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "That sentence is the whole film.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
