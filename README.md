@@ -25,6 +25,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۶ | چرا سکسکه می‌کنیم / why we hiccup | [`video/hiccup-short.mp4`](video/hiccup-short.mp4) | `HiccupShort` | `stills/hiccup-*.png` |
 | ۱۷ | گوشی‌مان از کجا می‌داند کجاییم / how your phone knows where you are (long film, 16:9, GPS) | [`video/gps-long.mp4`](video/gps-long.mp4) | `GpsLong` | `stills/gps-*.png` |
 | ۱۸ | سریع‌ترین راه برای از دست دادن یک رفیق / the fastest way to lose a friend (long film, 16:9, food truck) | [`video/truck-long.mp4`](video/truck-long.mp4) | `TruckLong` | `stills/truck-*.png` |
+| ۱۹ | ده درصدی که فروختی / the ten percent you sold (long film, 16:9, term sheet) | [`video/raise-long.mp4`](video/raise-long.mp4) | `RaiseLong` | `stills/raise-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1174,6 +1175,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: پنل راست یک نقشه‌ی شماتیک است با برچسب «ONE TRUCK, TWO POTS» — یک فودتراک خط‌کشی‌شده (بدنه‌ی کرم با خط مرکبی، پنجره، سایبان راه‌راه نارنجی و مرکبی، دو چرخ) که از ۰۵ دو خط‌چین نارنجیِ متحرک از آن به دو ظرف کنارش می‌رود؛ دو ظرف (SALARY با فیروزه‌ای و DIVIDEND با نارنجی) از ۰۶ تا ۱۴ با هم بالا می‌آیند (پولِ قاطی، خاکستری)، در ۲۹ تا ۳۶ ظرف اول فیروزه‌ای می‌شود و در ۴۳ تا ۵۰ ظرف دوم نارنجی؛ در ۷۲ تا ۸۵ یک قفل نارنجی روی پنجره‌ی تراک می‌آید (ددلاک) و در ۸۵ محو می‌شود؛ در ۹۸ تا ۱۰۱ تراک دوم کوچک‌تر زیر تراک اول ظاهر می‌شود و در ۱۰۰ تا ۱۰۸ هر دو ظرف تا نزدیک لبه پر می‌شوند (دو تراک)؛ زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسب آن (۵۰/۵۰، SALARY، DIVIDEND، DEADLOCK، DECISION RIGHTS، BUY-SELL، VALUER).
 
+## قسمت ۱۹: ده درصدی که فروختی / Episode 19: the ten percent you sold (long film, term sheet)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه. ایده: یک کافی‌رُستری کوچک و چکی که برای ۱۰٪ آن پیشنهاد می‌شود — و این‌که آن صفحه‌ی شرایط از خودِ درصد مهم‌تر است. عددهای فیلم با هم می‌خوانند: سود سالانه ۲۲۵٬۰۰۰ ضربدر ۴ = ارزش ۹۰۰٬۰۰۰ پیش از چک؛ چک ۱۰۰٬۰۰۰ → یک میلیون پس از چک و ۱۰٪ سهم سرمایه‌گذار؛ در دور دوم، استخر سهام کارکنان ۱۰٪ (از سهم بنیان‌گذار و سرمایه‌گذار اول کسر می‌شود، نه از پول تازه) و چک ۱٬۰۰۰٬۰۰۰ روی ارزش ۴٬۰۰۰٬۰۰۰ پیش از چک → پنج میلیون پس از چک و ۲۰٪ سهم سرمایه‌گذار جدید؛ نتیجه: بنیان‌گذار ۶۲٪، استخر ۱۰٪، سرمایه‌گذار اول ۸٪، دور دوم ۲۰٪. اصطلاح‌ها: valuation، pre-money و post-money، cap table، option pool، term sheet، liquidation preference (سرمایه‌گذار ترجیحی اول پولش را پس می‌گیرد)، participating (پول را پس می‌گیرد و بعد سهمش از باقی را هم برمی‌دارد) در برابر non-participating، board seat و protective provisions (حق وتو)، pro-rata rights، و clean term sheet. حساب فروش سه میلیونی: اول یک میلیون به سرمایه‌گذار دور دوم برمی‌گردد، دو میلیون می‌ماند، ۲۰٪ آن (۴۰۰٬۰۰۰) هم به او می‌رسد و ۶۲٪ از دو میلیون (۱٬۲۴۰٬۰۰۰) به بنیان‌گذار.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE OFFER | You built a coffee roastery out of a garage, and somebody offers to buy ten percent of it. | SOMEBODY OFFERS TO / BUY **10%** |
+| 02 | THE OFFER | It is real money, and it feels like a compliment. | IT FEELS LIKE / A **COMPLIMENT** |
+| 03 | THE OFFER | You see, that cheque is not buying profit. It is buying the company itself. | IT IS BUYING / THE **COMPANY** ITSELF |
+| 04 | THE OFFER | And the company comes with a page of terms. | AND A PAGE / OF **TERMS** |
+| 05 | THE OFFER | Most people read the percentage and skip the page. | READ THE / **PERCENTAGE** |
+| 06 | THE OFFER | The percentage is the part you can negotiate in a week. | THE PERCENTAGE / TAKES A **WEEK** |
+| 07 | THE OFFER | The page is the part you will live with for ten years. | THE PAGE LAST / TEN **YEARS** |
+| 08 | THE OFFER | So here is what is on that page, one word at a time. | ONE WORD / AT A **TIME** |
+| 09 | THE OFFER | Start with the most ordinary number in the room. | START WITH THE / **NUMBER** |
+| 10 | THE OFFER | What is your roastery worth? | WHAT IS YOUR / ROASTERY **WORTH** |
+| 11 | THE OFFER | Neither of you knows, so you use a shortcut. | NEITHER OF YOU / KNOWS, SO A **SHORTCUT** |
+| 12 | THE OFFER | A multiple of what it earns. | A MULTIPLE OF / WHAT IT **EARNS** |
+| 13 | THE OFFER | If it earns two hundred and twenty-five thousand a year, and the multiple is four, | EARNINGS TIMES / A **MULTIPLE** |
+| 14 | THE OFFER | then the shop is worth nine hundred thousand. | THE SHOP IS WORTH / **900,000** |
+| 15 | THE NUMBER | That is the number the whole page hangs on. It has a name. | THIS NUMBER HAS / A **NAME** |
+| 16 | THE NUMBER | It is called the valuation. | IT IS CALLED / THE **VALUATION** |
+| 17 | THE NUMBER | And there are two of them, which is where people get lost. | THERE ARE **TWO** / OF THEM |
+| 18 | THE NUMBER | The first is what you are worth before the money: pre-money. | BEFORE THE CHEQUE: / **PRE-MONEY** |
+| 19 | THE NUMBER | The second is what you are worth after it: post-money. | AFTER THE CHEQUE: / **POST-MONEY** |
+| 20 | THE NUMBER | Pre-money plus the cheque equals post-money. | PRE-MONEY + CHEQUE / = **POST-MONEY** |
+| 21 | THE NUMBER | So nine hundred thousand, plus a hundred thousand, is one million. | 900,000 + 100,000 / = **1,000,000** |
+| 22 | THE NUMBER | The hundred thousand is one tenth of that. | THE CHEQUE IS / A **TENTH** |
+| 23 | THE NUMBER | The investor owns ten percent, and you own ninety. | THE INVESTOR 10% / YOU **90%** |
+| 24 | THE NUMBER | This is not theft. This is the deal you agreed to. | NOT THEFT. THE / DEAL YOU **AGREED** |
+| 25 | THE NUMBER | You sold a slice to buy a bigger shop. | A SLICE FOR / A BIGGER **SHOP** |
+| 26 | THE NUMBER | But notice what was not discussed yet. | NOTICE WHAT WAS / NOT **DISCUSSED** |
+| 27 | THE NUMBER | Nothing about who decides. Nothing about who gets paid first. | NOT WHO DECIDES. / NOT WHO GETS **PAID** |
+| 28 | THE NUMBER | Both of those are worth more than the percentage. | BOTH ARE WORTH / MORE THAN **10%** |
+| 29 | THE TABLE | Now draw the company as a circle, and cut it into pieces. | DRAW THE COMPANY / AS A **CIRCLE** |
+| 30 | THE TABLE | Whoever owns a piece, gets a piece. | WHOEVER OWNS / A **PIECE** |
+| 31 | THE TABLE | You: ninety percent. The investor: ten. | YOU 90% / THE INVESTOR **10%** |
+| 32 | THE TABLE | This page has a name too. It is called the cap table. | IT IS CALLED THE / **CAP TABLE** |
+| 33 | THE TABLE | The cap table is who owns what, written down. | WHO OWNS WHAT, / WRITTEN **DOWN** |
+| 34 | THE TABLE | It is the first thing a serious investor asks to see. | THE FIRST THING / THEY ASK TO **SEE** |
+| 35 | THE TABLE | And the first thing a buyer will change. | THE FIRST THING / A **BUYER** CHANGES |
+| 36 | THE TABLE | For now the table is simple: two names, two slices. | FOR NOW: TWO / NAMES, TWO **SLICES** |
+| 37 | THE TABLE | But the money does its job. | BUT THE MONEY / **WORKS** |
+| 38 | THE TABLE | You buy a real roaster. You hire a second pair of hands. | A REAL ROASTER. / A SECOND **PAIR OF HANDS** |
+| 39 | THE TABLE | The shop earns more, and it needs more to keep earning. | IT EARNS MORE / AND NEEDS **MORE** |
+| 40 | THE TABLE | The next machine costs money you do not have. | THE NEXT MACHINE / COSTS **MONEY** |
+| 41 | THE TABLE | So you go back to the same table with a bigger number. | BACK TO THE / SAME **PAGE** |
+| 42 | THE TABLE | This is called a round. | THIS IS CALLED / A **ROUND** |
+| 43 | THE ROUNDS | The first cheque was a seed round. | THE FIRST CHEQUE / WAS A **SEED** |
+| 44 | THE ROUNDS | The next one is bigger, and it comes with more people. | THE NEXT ONE / IS **BIGGER** |
+| 45 | THE ROUNDS | Before that money arrives, two slices are cut. | BEFORE IT ARRIVES, / TWO SLICES ARE **CUT** |
+| 46 | THE ROUNDS | The first slice is for the people you will hire. | ONE FOR THE / PEOPLE YOU **HIRE** |
+| 47 | THE ROUNDS | It is called the option pool. | IT IS CALLED / THE **OPTION POOL** |
+| 48 | THE ROUNDS | Staff take shares instead of a higher salary. | SHARES INSTEAD / OF A **SALARY** |
+| 49 | THE ROUNDS | The pool is ten percent of the company. | THE POOL IS / **10%** OF IT |
+| 50 | THE ROUNDS | And it does not come from the new investor. | IT DOES NOT COME / FROM THE **NEW** MONEY |
+| 51 | THE ROUNDS | It comes out of your slice, and the first investor's. | IT COMES OUT / OF **YOURS** |
+| 52 | THE ROUNDS | Then the new investor writes a cheque for one million, | THEN A CHEQUE / FOR **1,000,000** |
+| 53 | THE ROUNDS | at a valuation of four million before the cheque. | AT **4,000,000** / BEFORE IT |
+| 54 | THE ROUNDS | Five million after. The new investor owns twenty percent. | FIVE AFTER. / **20%** TO THE NEW INVESTOR |
+| 55 | THE ROUNDS | Your ninety is now sixty-two. | YOUR 90 IS / NOW **62** |
+| 56 | THE ROUNDS | You did nothing wrong, and you own much less than you did. | NOTHING WRONG, / AND YOU OWN **LESS** |
+| 57 | THE TWIST | Here's the twist. | HERE'S THE / **TWIST** |
+| 58 | THE TWIST | The percentage was never the important part of the deal. | THE PERCENTAGE WAS / NEVER THE **POINT** |
+| 59 | THE TWIST | Because shares are not all the same. | SHARES ARE NOT / ALL THE **SAME** |
+| 60 | THE TWIST | The investor did not buy your shares. They bought a different kind. | THEY BOUGHT A / DIFFERENT **KIND** |
+| 61 | THE TWIST | Yours are ordinary. Theirs are preferred. | YOURS ARE ORDINARY. / THEIRS ARE **PREFERRED** |
+| 62 | THE TWIST | Preferred shares come with a list of advantages. | PREFERRED SHARES / COME WITH A **LIST** |
+| 63 | THE TWIST | All of it is written on one page, before the money. | ALL OF IT ON / ONE **PAGE** |
+| 64 | THE TWIST | That page is called the term sheet. | THAT PAGE IS / THE **TERM SHEET** |
+| 65 | THE TWIST | A term sheet is short, and almost nobody reads it twice. | SHORT, AND ALMOST / NOBODY READS IT **TWICE** |
+| 66 | THE TWIST | It says the price, the percentage, and the words that matter later. | THE PRICE, THE / PERCENTAGE, AND THE **WORDS** |
+| 67 | THE TWIST | Words like preference, participation, board and veto. | PREFERENCE, / PARTICIPATION, **BOARD**, VETO |
+| 68 | THE TWIST | Each one is worth more than a point of percentage. | EACH WORD IS / WORTH MORE THAN **A POINT** |
+| 69 | THE TWIST | And each one is decided before you ever need it. | DECIDED **BEFORE** / YOU NEED IT |
+| 70 | THE TWIST | Here is the one that has cost more founders more money than any other. | THE ONE THAT COST / FOUNDERS THE **MOST** |
+| 71 | THE PREFERENCE | It is called liquidation preference. | IT IS CALLED / **LIQUIDATION PREFERENCE** |
+| 72 | THE PREFERENCE | Liquidation sounds like a disaster. It is not. | IT SOUNDS LIKE / A **DISASTER** |
+| 73 | THE PREFERENCE | It just means the company is sold, or its assets are turned into cash. | IT MEANS THE / COMPANY IS **SOLD** |
+| 74 | THE PREFERENCE | On that day, the money does not split by percentage first. | ON THAT DAY, / THE **PERCENTAGE** WAITS |
+| 75 | THE PREFERENCE | The preferred investor is paid back first. | THE INVESTOR IS / PAID BACK **FIRST** |
+| 76 | THE PREFERENCE | Their cheque, before your share. | THEIR CHEQUE, / BEFORE **YOURS** |
+| 77 | THE PREFERENCE | So a one million dollar cheque is paid before a one million dollar sale splits. | 1,000,000 BACK / **BEFORE** ANYTHING SPLITS |
+| 78 | THE PREFERENCE | And then there is one extra word: participating. | AND ONE EXTRA / WORD: **PARTICIPATING** |
+| 79 | THE PREFERENCE | Participating means they take the money back, and their share of what remains. | MONEY BACK, **AND** / A SHARE OF THE REST |
+| 80 | THE PREFERENCE | Without it, they choose one or the other. | WITHOUT IT, THEY / CHOOSE **ONE** |
+| 81 | THE PREFERENCE | With it, they take both. | WITH IT, THEY / TAKE **BOTH** |
+| 82 | THE PREFERENCE | That single word can be worth more than the percentage you argued over. | ONE WORD, WORTH / MORE THAN **10%** |
+| 83 | THE PREFERENCE | And it is usually sitting on page four. | AND IT SITS / ON PAGE **FOUR** |
+| 84 | THE PREFERENCE | Nobody photographs page four. | NOBODY **PHOTOGRAPHS** / PAGE FOUR |
+| 85 | THE BOARD | Now the second thing the percentage does not tell you. | THE SECOND THING / A **PERCENTAGE** HIDES |
+| 86 | THE BOARD | Who decides. | WHO **DECIDES** |
+| 87 | THE BOARD | The investor owns a fifth. They ask for one chair. | THEY OWN A FIFTH. / THEY ASK FOR A **CHAIR** |
+| 88 | THE BOARD | A board seat sounds like an honour. | A BOARD SEAT / SOUNDS LIKE AN **HONOUR** |
+| 89 | THE BOARD | It is a seat where the big decisions are made. | A SEAT WHERE / THE **BIG** DECISIONS ARE MADE |
+| 90 | THE BOARD | Hiring the boss. Selling the company. Raising money again. | WHO RUNS IT, WHO / **BUYS** IT, WHO PAYS FOR IT |
+| 91 | THE BOARD | One chair among three is not a majority. | ONE CHAIR IN THREE / IS NOT A **MAJORITY** |
+| 92 | THE BOARD | But the term sheet also has a list of vetoes. | BUT THERE IS / A LIST OF **VETOES** |
+| 93 | THE BOARD | They are called protective provisions. | THEY ARE CALLED / **PROTECTIVE PROVISIONS** |
+| 94 | THE BOARD | A veto means: you may not do this without us. | YOU MAY NOT DO / THIS WITHOUT **US** |
+| 95 | THE BOARD | Sell the business? Borrow money? Pay yourself? | SELL IT? BORROW? / **PAY YOURSELF**? |
+| 96 | THE BOARD | Some of those need the investor's signature. | SOME NEED THEIR / **SIGNATURE** |
+| 97 | THE BOARD | So the cap table said: you own sixty-two percent. | THE CAP TABLE / SAID **62%** |
+| 98 | THE BOARD | And the term sheet said: not alone, on these questions. | AND THE TERM SHEET / SAID: NOT **ALONE** |
+| 99 | THE PRO-RATA | There is one more word, and it is a friendly one. | ONE MORE WORD, / AND IT IS **FRIENDLY** |
+| 100 | THE PRO-RATA | Pro-rata rights. | **PRO-RATA** RIGHTS |
+| 101 | THE PRO-RATA | Pro-rata means the right to buy more in the next round. | THE RIGHT TO BUY / MORE **NEXT TIME** |
+| 102 | THE PRO-RATA | Enough to keep their percentage exactly where it is. | ENOUGH TO KEEP / THEIR **PERCENTAGE** |
+| 103 | THE PRO-RATA | It sounds fair, and it is. | IT SOUNDS FAIR, / AND IT **IS** |
+| 104 | THE PRO-RATA | It also means every new round needs their money or their permission. | IT ALSO MEANS / THEY ARE IN **EVERY** ROUND |
+| 105 | THE PRO-RATA | So the person who wrote the first small cheque | THE FIRST SMALL / **CHEQUE** |
+| 106 | THE PRO-RATA | is in every conversation after it. | IS IN EVERY / **CONVERSATION** AFTER |
+| 107 | THE PRO-RATA | Now the shop is growing, and the phone rings. | THE SHOP GROWS, / AND THE PHONE **RINGS** |
+| 108 | THE PRO-RATA | Someone wants to buy the whole company. | SOMEONE WANTS / THE WHOLE **COMPANY** |
+| 109 | THE PRO-RATA | The offer is three million. | THE OFFER IS / **3,000,000** |
+| 110 | THE PRO-RATA | You think: three million, and I own most of it. | THREE MILLION, / AND YOU OWN THE **MOST** |
+| 111 | THE PRO-RATA | You start counting what you will keep. | YOU START / COUNTING WHAT YOU **KEEP** |
+| 112 | THE PRO-RATA | Do not count yet. | DO NOT COUNT / **YET** |
+| 113 | THE SALE | Because the money does not split by the cap table. | THE MONEY DOES / NOT SPLIT BY THE **TABLE** |
+| 114 | THE SALE | It splits by the term sheet. | IT SPLITS BY / THE **TERM SHEET** |
+| 115 | THE SALE | First, the second investor is paid back. | FIRST, THE SECOND / INVESTOR IS **PAID** BACK |
+| 116 | THE SALE | One million dollars, before anything else. | **1,000,000** / BEFORE ANYTHING ELSE |
+| 117 | THE SALE | Two million is left. | TWO MILLION / IS **LEFT** |
+| 118 | THE SALE | Then the participating word does its work. | THEN THE WORD / DOES ITS **WORK** |
+| 119 | THE SALE | The same investor also takes twenty percent of what remains. | AND TAKES **20%** / OF WHAT REMAINS |
+| 120 | THE SALE | Four hundred thousand more. | **400,000** / MORE |
+| 121 | THE SALE | You own sixty-two percent of the two million. | YOU OWN **62%** / OF THE TWO MILLION |
+| 122 | THE SALE | One million two hundred and forty thousand. | **1,240,000** |
+| 123 | THE SALE | A business you built, sold for three million, and you keep less than half. | SOLD FOR 3,000,000, / YOU KEEP **LESS** THAN HALF |
+| 124 | THE SALE | Nothing illegal happened. Nobody lied to you. | NOBODY **LIED** / TO YOU |
+| 125 | THE SALE | A word on page four did exactly what it said. | A WORD ON PAGE / FOUR DID ITS **JOB** |
+| 126 | THE SALE | And if the preference was not participating, you would keep far more. | NON-PARTICIPATING, / YOU KEEP FAR **MORE** |
+| 127 | THE SIGNATURE | So what should you have done, back in the garage? | WHAT SHOULD YOU / HAVE **DONE** |
+| 128 | THE SIGNATURE | Nothing dishonest. Nothing clever. Just two habits. | NOTHING CLEVER. / JUST **TWO** HABITS |
+| 129 | THE SIGNATURE | The first is to read the page before you need it. | READ THE PAGE / **BEFORE** YOU NEED IT |
+| 130 | THE SIGNATURE | A term sheet is not a form. It is a negotiation. | A TERM SHEET IS / A **NEGOTIATION** |
+| 131 | THE SIGNATURE | The percentage is loud, and it is the easiest thing to argue. | THE PERCENTAGE IS / **LOUD** |
+| 132 | THE SIGNATURE | The words are quiet, and they are the price. | THE WORDS ARE / **QUIET** |
+| 133 | THE SIGNATURE | The second habit is to ask what happens at the end. | ASK WHAT HAPPENS / AT THE **END** |
+| 134 | THE SIGNATURE | Not if it works. If it is sold, and for how much. | NOT IF IT WORKS. / IF IT IS **SOLD** |
+| 135 | THE SIGNATURE | Ask for a number that splits by percentage first. | ASK FOR THE / SHARES TO **SPLIT** FIRST |
+| 136 | THE SIGNATURE | That is called non-participating. | IT IS CALLED / **NON-PARTICIPATING** |
+| 137 | THE SIGNATURE | Ask for a cap, so the preference has a ceiling. | ASK FOR A **CAP** / ON IT |
+| 138 | THE SIGNATURE | Ask what the board can decide without you in the room. | ASK WHAT THEY / DECIDE WITHOUT **YOU** |
+| 139 | THE SIGNATURE | And ask for the right to buy your own shares back. | AND ASK TO BUY / YOUR OWN SHARES **BACK** |
+| 140 | THE SIGNATURE | None of that is rude. All of it is normal. | NONE OF IT IS / **RUDE** |
+| 141 | THE CLEAN PAGE | In the industry, this kind of deal has a name. | THIS KIND OF / DEAL HAS A **NAME** |
+| 142 | THE CLEAN PAGE | It is called a clean term sheet. | IT IS CALLED / A **CLEAN** TERM SHEET |
+| 143 | THE CLEAN PAGE | Clean does not mean generous. It means no surprises. | NOT **GENEROUS**. / NO SURPRISES |
+| 144 | THE CLEAN PAGE | One class of shares. One price. One page. | ONE CLASS, ONE / PRICE, ONE **PAGE** |
+| 145 | THE CLEAN PAGE | No side letters, and nothing agreed at dinner. | NOTHING AGREED / AT **DINNER** |
+| 146 | THE CLEAN PAGE | The best investors ask for less than they could. | THE BEST INVESTORS / ASK FOR **LESS** |
+| 147 | THE CLEAN PAGE | Because a founder who is trapped stops building. | A TRAPPED FOUNDER / STOPS **BUILDING** |
+| 148 | THE CLEAN PAGE | And a shop that stops building is worth less than the paper it sits on. | A SHOP THAT STOPS / IS WORTH **LESS** |
+| 149 | THE CLEAN PAGE | So the money is not the deal. | THE MONEY IS / NOT THE **DEAL** |
+| 150 | THE CLEAN PAGE | The page is the deal. | THE **PAGE** / IS THE DEAL |
+| 151 | THE CLEAN PAGE | Read it with someone who has signed one before. | READ IT WITH / SOMEONE WHO HAS **SIGNED** |
+| 152 | THE CLEAN PAGE | It is the cheapest hour you will ever pay for. | THE CHEAPEST / **HOUR** YOU WILL BUY |
+| 153 | THE CLEAN PAGE | Because the terms you sign in a good week | THE TERMS YOU SIGN / IN A **GOOD** WEEK |
+| 154 | THE CLEAN PAGE | are the ones that decide a bad one. | DECIDE A **BAD** / ONE |
+| 155 | THE ANSWER | So how much of your company should you keep? | HOW MUCH SHOULD / YOU **KEEP** |
+| 156 | THE ANSWER | The honest answer is: less than you think, and it can be fine. | LESS THAN YOU / THINK, AND **FINE** |
+| 157 | THE ANSWER | A small slice of something real beats all of nothing. | A SMALL SLICE OF / SOMETHING **REAL** |
+| 158 | THE ANSWER | But only if you know which slice you sold. | IF YOU KNOW / WHICH SLICE YOU **SOLD** |
+| 159 | THE ANSWER | Valuation is a guess. Dilution is arithmetic. | VALUATION IS A / **GUESS**. DILUTION IS MATH |
+| 160 | THE ANSWER | Preference is the number that gets paid first. | PREFERENCE IS / PAID **FIRST** |
+| 161 | THE ANSWER | Participation is the word that takes the rest. | PARTICIPATION TAKES / THE **REST** |
+| 162 | THE ANSWER | And the board is who decides at the end. | AND THE BOARD / **DECIDES** AT THE END |
+| 163 | THE ANSWER | You do not need to be a lawyer to survive a term sheet. | YOU DO NOT NEED / TO BE A **LAWYER** |
+| 164 | THE ANSWER | You need to read one page slowly, once. | READ ONE PAGE / **SLOWLY**, ONCE |
+| 165 | THE ANSWER | And to remember what you were actually selling. | REMEMBER WHAT / YOU ARE **SELLING** |
+| 166 | THE ANSWER | It was never ten percent of a coffee shop. | IT WAS NEVER / **TEN PERCENT** |
+| 167 | THE ANSWER | It was ten percent of every decision you will make there. | IT WAS TEN PERCENT / OF EVERY **DECISION** |
+| 168 | THE ANSWER | So who is buying into your idea, and what exactly did you just sign? | WHO IS BUYING IN, / AND WHAT DID YOU **SIGN** |
+
+در تصویر این فیلم: پنل راست برچسب «THE CAP TABLE» دارد و یک نمودار حلقه‌ای (دونات) است که در مرکز آن «THE COMPANY» نوشته شده؛ در ۲۹ تا ۳۳ حلقه از ۱۰۰٪ به دو برش می‌رسد — بنیان‌گذار (مرکبی) و SEED (نارنجی، ۱۰٪) — و در ۴۷ تا ۵۰ برش OPTION POOL (مرکبی کم‌رنگ، ۱۰٪) و در ۵۲ تا ۵۵ برش SERIES A (فیروزه‌ای، ۲۰٪) اضافه می‌شود، پس بنیان‌گذار به ۶۲٪ می‌رسد؛ کنار حلقه فهرست سهم‌ها با مربع رنگ و درصد (YOU 62%، OPTION POOL 10%، SEED 8%، SERIES A 20%) و زیر آن «WHO OWNS THE COMPANY, TODAY»؛ زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (PRE-MONEY، POST-MONEY، CAP TABLE، OPTION POOL، TERM SHEET، LIQUIDATION PREFERENCE، PARTICIPATING، BOARD SEAT، PROTECTIVE PROVISIONS، PRO-RATA، CLEAN TERM SHEET).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1314,6 +1492,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/truck/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم فودتراک
 - `src/truck/components/Ledger.tsx` — نقشه‌ی «ONE TRUCK, TWO POTS»: فودتراک، دو ظرف حقوق و سود سهم، قفل ددلاک، تراک دوم و کارت واژه‌ها (SALARY، DIVIDEND، DEADLOCK، DECISION RIGHTS، BUY-SELL، VALUER)
 - `src/truck/TruckLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۸ (1920×1080)
+- `src/raise/narration.json` — روایت فیلم بلند قسمت ۱۹ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/raise/timeline.ts` — فصل‌های فیلم بلند، مدت و اندازه‌ی افقی
+- `src/raise/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم ترم‌شیت
+- `src/raise/components/Table.tsx` — نمودار حلقه‌ای جدول سهام (بنیان‌گذار، استخر سهام، سرمایه‌گذار اول، دور دوم)، فهرست درصدها و کارت واژه‌ها
+- `src/raise/RaiseLong.tsx` — کامپوزیشن فیلم بلند قسمت ۱۹ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1323,7 +1506,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1342,8 +1525,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/hiccup/` — روایت یکسره و تک‌خطی‌های قسمت ۱۶
 - `public/voice/gps/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۷
 - `public/voice/truck/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۸
+- `public/voice/raise/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۹
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right.

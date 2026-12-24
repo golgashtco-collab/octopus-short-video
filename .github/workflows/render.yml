@@ -57,9 +57,11 @@ jobs:
           node scripts/generate-voice.mjs hiccup
           node scripts/generate-voice.mjs gps
           node scripts/generate-voice.mjs truck
+          node scripts/generate-voice.mjs raise
 
       - name: Render
         run: |
+          npx remotion render RaiseLong out/raise-long.mp4
           npx remotion render TruckLong out/truck-long.mp4
           npx remotion render GpsLong out/gps-long.mp4
           npx remotion render GtaLong out/gta-long.mp4
@@ -110,6 +112,7 @@ jobs:
           stills GtaLong gta src/gta/narration.json 03,17,32,57,72,87,105,116,129,135,150,168
           stills GpsLong gps src/gps/narration.json 11,20,42,49,64,79,86,100,122,145,153,168
           stills TruckLong truck src/truck/narration.json 06,32,46,72,78,89,100,114,121,140,151,168
+          stills RaiseLong raise src/raise/narration.json 14,31,55,71,79,91,104,119,123,142,151,168
 
       - name: Render the channel logo and banner
         run: |
@@ -152,8 +155,12 @@ jobs:
           if [ "$(stat -c%s video/truck-long.mp4)" -gt 95000000 ]; then
             ffmpeg -y -i out/truck-long.mp4 -vf "scale=1280:720" -c:v libx264 -preset slow -crf 28 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/truck-long.mp4
           fi
+          ffmpeg -y -i out/raise-long.mp4 -c:v libx264 -preset slow -crf 30 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/raise-long.mp4
+          if [ "$(stat -c%s video/raise-long.mp4)" -gt 95000000 ]; then
+            ffmpeg -y -i out/raise-long.mp4 -vf "scale=1280:720" -c:v libx264 -preset slow -crf 28 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/raise-long.mp4
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

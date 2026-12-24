@@ -13,6 +13,8 @@ import { GpsLong } from "./gps/GpsLong";
 import { GPS_FRAMES } from "./gps/timeline";
 import { TruckLong } from "./truck/TruckLong";
 import { TRUCK_FRAMES } from "./truck/timeline";
+import { RaiseLong } from "./raise/RaiseLong";
+import { RAISE_FRAMES } from "./raise/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -173,6 +175,14 @@ export const RemotionRoot: React.FC = () => {
         id="TruckLong"
         component={TruckLong}
         durationInFrames={TRUCK_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="RaiseLong"
+        component={RaiseLong}
+        durationInFrames={RAISE_FRAMES}
         fps={FPS}
         width={1920}
         height={1080}

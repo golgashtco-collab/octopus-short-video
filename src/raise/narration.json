@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 0,
+    "text": "You built a coffee roastery out of a garage, and somebody offers to buy ten percent of it.",
+    "screen": [
+      "SOMEBODY OFFERS TO",
+      "BUY *10%*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 0,
+    "end": 0,
+    "text": "It is real money, and it feels like a compliment.",
+    "screen": [
+      "IT FEELS LIKE",
+      "A *COMPLIMENT*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 0,
+    "end": 0,
+    "text": "You see, that cheque is not buying profit. It is buying the company itself.",
+    "screen": [
+      "IT IS BUYING",
+      "THE *COMPANY* ITSELF"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 0,
+    "end": 0,
+    "text": "And the company comes with a page of terms.",
+    "screen": [
+      "AND A PAGE",
+      "OF *TERMS*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 0,
+    "end": 0,
+    "text": "Most people read the percentage and skip the page.",
+    "screen": [
+      "READ THE",
+      "*PERCENTAGE*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 0,
+    "end": 0,
+    "text": "The percentage is the part you can negotiate in a week.",
+    "screen": [
+      "THE PERCENTAGE",
+      "TAKES A *WEEK*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 0,
+    "end": 0,
+    "text": "The page is the part you will live with for ten years.",
+    "screen": [
+      "THE PAGE LAST",
+      "TEN *YEARS*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 0,
+    "end": 0,
+    "text": "So here is what is on that page, one word at a time.",
+    "screen": [
+      "ONE WORD",
+      "AT A *TIME*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 0,
+    "end": 0,
+    "text": "Start with the most ordinary number in the room.",
+    "screen": [
+      "START WITH THE",
+      "*NUMBER*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 0,
+    "end": 0,
+    "text": "What is your roastery worth?",
+    "screen": [
+      "WHAT IS YOUR",
+      "ROASTERY *WORTH*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 0,
+    "end": 0,
+    "text": "Neither of you knows, so you use a shortcut.",
+    "screen": [
+      "NEITHER OF YOU",
+      "KNOWS, SO A *SHORTCUT*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 0,
+    "end": 0,
+    "text": "A multiple of what it earns.",
+    "screen": [
+      "A MULTIPLE OF",
+      "WHAT IT *EARNS*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 0,
+    "end": 0,
+    "text": "If it earns two hundred and twenty-five thousand a year, and the multiple is four,",
+    "screen": [
+      "EARNINGS TIMES",
+      "A *MULTIPLE*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 0,
+    "end": 0,
+    "text": "then the shop is worth nine hundred thousand.",
+    "screen": [
+      "THE SHOP IS WORTH",
+      "*900,000*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 0,
+    "end": 0,
+    "text": "That is the number the whole page hangs on. It has a name.",
+    "screen": [
+      "THIS NUMBER HAS",
+      "A *NAME*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 0,
+    "end": 0,
+    "text": "It is called the valuation.",
+    "screen": [
+      "IT IS CALLED",
+      "THE *VALUATION*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 0,
+    "end": 0,
+    "text": "And there are two of them, which is where people get lost.",
+    "screen": [
+      "THERE ARE *TWO*",
+      "OF THEM"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 0,
+    "end": 0,
+    "text": "The first is what you are worth before the money: pre-money.",
+    "screen": [
+      "BEFORE THE CHEQUE:",
+      "*PRE-MONEY*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 0,
+    "end": 0,
+    "text": "The second is what you are worth after it: post-money.",
+    "screen": [
+      "AFTER THE CHEQUE:",
+      "*POST-MONEY*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 0,
+    "end": 0,
+    "text": "Pre-money plus the cheque equals post-money.",
+    "screen": [
+      "PRE-MONEY + CHEQUE",
+      "= *POST-MONEY*"
+    ]
+  },
+  {
+    "id": "21",
+    "start": 0,
+    "end": 0,
+    "text": "So nine hundred thousand, plus a hundred thousand, is one million.",
+    "screen": [
+      "900,000 + 100,000",
+      "= *1,000,000*"
+    ]
+  },
+  {
+    "id": "22",
+    "start": 0,
+    "end": 0,
+    "text": "The hundred thousand is one tenth of that.",
+    "screen": [
+      "THE CHEQUE IS",
+      "A *TENTH*"
+    ]
+  },
+  {
+    "id": "23",
+    "start": 0,
+    "end": 0,
+    "text": "The investor owns ten percent, and you own ninety.",
+    "screen": [
+      "THE INVESTOR 10%",
+      "YOU *90%*"
+    ]
+  },
+  {
+    "id": "24",
+    "start": 0,
+    "end": 0,
+    "text": "This is not theft. This is the deal you agreed to.",
+    "screen": [
+      "NOT THEFT. THE",
+      "DEAL YOU *AGREED*"
+    ]
+  },
+  {
+    "id": "25",
+    "start": 0,
+    "end": 0,
+    "text": "You sold a slice to buy a bigger shop.",
+    "screen": [
+      "A SLICE FOR",
+      "A BIGGER *SHOP*"
+    ]
+  },
+  {
+    "id": "26",
+    "start": 0,
+    "end": 0,
+    "text": "But notice what was not discussed yet.",
+    "screen": [
+      "NOTICE WHAT WAS",
+      "NOT *DISCUSSED*"
+    ]
+  },
+  {
+    "id": "27",
+    "start": 0,
+    "end": 0,
+    "text": "Nothing about who decides. Nothing about who gets paid first.",
+    "screen": [
+      "NOT WHO DECIDES.",
+      "NOT WHO GETS *PAID*"
+    ]
+  },
+  {
+    "id": "28",
+    "start": 0,
+    "end": 0,
+    "text": "Both of those are worth more than the percentage.",
+    "screen": [
+      "BOTH ARE WORTH",
+      "MORE THAN *10%*"
+    ]
+  },
+  {
+    "id": "29",
+    "start": 0,
+    "end": 0,
+    "text": "Now draw the company as a circle, and cut it into pieces.",
+    "screen": [
+      "DRAW THE COMPANY",
+      "AS A *CIRCLE*"
+    ]
+  },
+  {
+    "id": "30",
+    "start": 0,
+    "end": 0,
+    "text": "Whoever owns a piece, gets a piece.",
+    "screen": [
+      "WHOEVER OWNS",
+      "A *PIECE*"
+    ]
+  },
+  {
+    "id": "31",
+    "start": 0,
+    "end": 0,
+    "text": "You: ninety percent. The investor: ten.",
+    "screen": [
+      "YOU 90%",
+      "THE INVESTOR *10%*"
+    ]
+  },
+  {
+    "id": "32",
+    "start": 0,
+    "end": 0,
+    "text": "This page has a name too. It is called the cap table.",
+    "screen": [
+      "IT IS CALLED THE",
+      "*CAP TABLE*"
+    ]
+  },
+  {
+    "id": "33",
+    "start": 0,
+    "end": 0,
+    "text": "The cap table is who owns what, written down.",
+    "screen": [
+      "WHO OWNS WHAT,",
+      "WRITTEN *DOWN*"
+    ]
+  },
+  {
+    "id": "34",
+    "start": 0,
+    "end": 0,
+    "text": "It is the first thing a serious investor asks to see.",
+    "screen": [
+      "THE FIRST THING",
+      "THEY ASK TO *SEE*"
+    ]
+  },
+  {
+    "id": "35",
+    "start": 0,
+    "end": 0,
+    "text": "And the first thing a buyer will change.",
+    "screen": [
+      "THE FIRST THING",
+      "A *BUYER* CHANGES"
+    ]
+  },
+  {
+    "id": "36",
+    "start": 0,
+    "end": 0,
+    "text": "For now the table is simple: two names, two slices.",
+    "screen": [
+      "FOR NOW: TWO",
+      "NAMES, TWO *SLICES*"
+    ]
+  },
+  {
+    "id": "37",
+    "start": 0,
+    "end": 0,
+    "text": "But the money does its job.",
+    "screen": [
+      "BUT THE MONEY",
+      "*WORKS*"
+    ]
+  },
+  {
+    "id": "38",
+    "start": 0,
+    "end": 0,
+    "text": "You buy a real roaster. You hire a second pair of hands.",
+    "screen": [
+      "A REAL ROASTER.",
+      "A SECOND *PAIR OF HANDS*"
+    ]
+  },
+  {
+    "id": "39",
+    "start": 0,
+    "end": 0,
+    "text": "The shop earns more, and it needs more to keep earning.",
+    "screen": [
+      "IT EARNS MORE",
+      "AND NEEDS *MORE*"
+    ]
+  },
+  {
+    "id": "40",
+    "start": 0,
+    "end": 0,
+    "text": "The next machine costs money you do not have.",
+    "screen": [
+      "THE NEXT MACHINE",
+      "COSTS *MONEY*"
+    ]
+  },
+  {
+    "id": "41",
+    "start": 0,
+    "end": 0,
+    "text": "So you go back to the same table with a bigger number.",
+    "screen": [
+      "BACK TO THE",
+      "SAME *PAGE*"
+    ]
+  },
+  {
+    "id": "42",
+    "start": 0,
+    "end": 0,
+    "text": "This is called a round.",
+    "screen": [
+      "THIS IS CALLED",
+      "A *ROUND*"
+    ]
+  },
+  {
+    "id": "43",
+    "start": 0,
+    "end": 0,
+    "text": "The first cheque was a seed round.",
+    "screen": [
+      "THE FIRST CHEQUE",
+      "WAS A *SEED*"
+    ]
+  },
+  {
+    "id": "44",
+    "start": 0,
+    "end": 0,
+    "text": "The next one is bigger, and it comes with more people.",
+    "screen": [
+      "THE NEXT ONE",
+      "IS *BIGGER*"
+    ]
+  },
+  {
+    "id": "45",
+    "start": 0,
+    "end": 0,
+    "text": "Before that money arrives, two slices are cut.",
+    "screen": [
+      "BEFORE IT ARRIVES,",
+      "TWO SLICES ARE *CUT*"
+    ]
+  },
+  {
+    "id": "46",
+    "start": 0,
+    "end": 0,
+    "text": "The first slice is for the people you will hire.",
+    "screen": [
+      "ONE FOR THE",
+      "PEOPLE YOU *HIRE*"
+    ]
+  },
+  {
+    "id": "47",
+    "start": 0,
+    "end": 0,
+    "text": "It is called the option pool.",
+    "screen": [
+      "IT IS CALLED",
+      "THE *OPTION POOL*"
+    ]
+  },
+  {
+    "id": "48",
+    "start": 0,
+    "end": 0,
+    "text": "Staff take shares instead of a higher salary.",
+    "screen": [
+      "SHARES INSTEAD",
+      "OF A *SALARY*"
+    ]
+  },
+  {
+    "id": "49",
+    "start": 0,
+    "end": 0,
+    "text": "The pool is ten percent of the company.",
+    "screen": [
+      "THE POOL IS",
+      "*10%* OF IT"
+    ]
+  },
+  {
+    "id": "50",
+    "start": 0,
+    "end": 0,
+    "text": "And it does not come from the new investor.",
+    "screen": [
+      "IT DOES NOT COME",
+      "FROM THE *NEW* MONEY"
+    ]
+  },
+  {
+    "id": "51",
+    "start": 0,
+    "end": 0,
+    "text": "It comes out of your slice, and the first investor's.",
+    "screen": [
+      "IT COMES OUT",
+      "OF *YOURS*"
+    ]
+  },
+  {
+    "id": "52",
+    "start": 0,
+    "end": 0,
+    "text": "Then the new investor writes a cheque for one million,",
+    "screen": [
+      "THEN A CHEQUE",
+      "FOR *1,000,000*"
+    ]
+  },
+  {
+    "id": "53",
+    "start": 0,
+    "end": 0,
+    "text": "at a valuation of four million before the cheque.",
+    "screen": [
+      "AT *4,000,000*",
+      "BEFORE IT"
+    ]
+  },
+  {
+    "id": "54",
+    "start": 0,
+    "end": 0,
+    "text": "Five million after. The new investor owns twenty percent.",
+    "screen": [
+      "FIVE AFTER.",
+      "*20%* TO THE NEW INVESTOR"
+    ]
+  },
+  {
+    "id": "55",
+    "start": 0,
+    "end": 0,
+    "text": "Your ninety is now sixty-two.",
+    "screen": [
+      "YOUR 90 IS",
+      "NOW *62*"
+    ]
+  },
+  {
+    "id": "56",
+    "start": 0,
+    "end": 0,
+    "text": "You did nothing wrong, and you own much less than you did.",
+    "screen": [
+      "NOTHING WRONG,",
+      "AND YOU OWN *LESS*"
+    ]
+  },
+  {
+    "id": "57",
+    "start": 0,
+    "end": 0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "58",
+    "start": 0,
+    "end": 0,
+    "text": "The percentage was never the important part of the deal.",
+    "screen": [
+      "THE PERCENTAGE WAS",
+      "NEVER THE *POINT*"
+    ]
+  },
+  {
+    "id": "59",
+    "start": 0,
+    "end": 0,
+    "text": "Because shares are not all the same.",
+    "screen": [
+      "SHARES ARE NOT",
+      "ALL THE *SAME*"
+    ]
+  },
+  {
+    "id": "60",
+    "start": 0,
+    "end": 0,
+    "text": "The investor did not buy your shares. They bought a different kind.",
+    "screen": [
+      "THEY BOUGHT A",
+      "DIFFERENT *KIND*"
+    ]
+  },
+  {
+    "id": "61",
+    "start": 0,
+    "end": 0,
+    "text": "Yours are ordinary. Theirs are preferred.",
+    "screen": [
+      "YOURS ARE ORDINARY.",
+      "THEIRS ARE *PREFERRED*"
+    ]
+  },
+  {
+    "id": "62",
+    "start": 0,
+    "end": 0,
+    "text": "Preferred shares come with a list of advantages.",
+    "screen": [
+      "PREFERRED SHARES",
+      "COME WITH A *LIST*"
+    ]
+  },
+  {
+    "id": "63",
+    "start": 0,
+    "end": 0,
+    "text": "All of it is written on one page, before the money.",
+    "screen": [
+      "ALL OF IT ON",
+      "ONE *PAGE*"
+    ]
+  },
+  {
+    "id": "64",
+    "start": 0,
+    "end": 0,
+    "text": "That page is called the term sheet.",
+    "screen": [
+      "THAT PAGE IS",
+      "THE *TERM SHEET*"
+    ]
+  },
+  {
+    "id": "65",
+    "start": 0,
+    "end": 0,
+    "text": "A term sheet is short, and almost nobody reads it twice.",
+    "screen": [
+      "SHORT, AND ALMOST",
+      "NOBODY READS IT *TWICE*"
+    ]
+  },
+  {
+    "id": "66",
+    "start": 0,
+    "end": 0,
+    "text": "It says the price, the percentage, and the words that matter later.",
+    "screen": [
+      "THE PRICE, THE",
+      "PERCENTAGE, AND THE *WORDS*"
+    ]
+  },
+  {
+    "id": "67",
+    "start": 0,
+    "end": 0,
+    "text": "Words like preference, participation, board and veto.",
+    "screen": [
+      "PREFERENCE,",
+      "PARTICIPATION, *BOARD*, VETO"
+    ]
+  },
+  {
+    "id": "68",
+    "start": 0,
+    "end": 0,
+    "text": "Each one is worth more than a point of percentage.",
+    "screen": [
+      "EACH WORD IS",
+      "WORTH MORE THAN *A POINT*"
+    ]
+  },
+  {
+    "id": "69",
+    "start": 0,
+    "end": 0,
+    "text": "And each one is decided before you ever need it.",
+    "screen": [
+      "DECIDED *BEFORE*",
+      "YOU NEED IT"
+    ]
+  },
+  {
+    "id": "70",
+    "start": 0,
+    "end": 0,
+    "text": "Here is the one that has cost more founders more money than any other.",
+    "screen": [
+      "THE ONE THAT COST",
+      "FOUNDERS THE *MOST*"
+    ]
+  },
+  {
+    "id": "71",
+    "start": 0,
+    "end": 0,
+    "text": "It is called liquidation preference.",
+    "screen": [
+      "IT IS CALLED",
+      "*LIQUIDATION PREFERENCE*"
+    ]
+  },
+  {
+    "id": "72",
+    "start": 0,
+    "end": 0,
+    "text": "Liquidation sounds like a disaster. It is not.",
+    "screen": [
+      "IT SOUNDS LIKE",
+      "A *DISASTER*"
+    ]
+  },
+  {
+    "id": "73",
+    "start": 0,
+    "end": 0,
+    "text": "It just means the company is sold, or its assets are turned into cash.",
+    "screen": [
+      "IT MEANS THE",
+      "COMPANY IS *SOLD*"
+    ]
+  },
+  {
+    "id": "74",
+    "start": 0,
+    "end": 0,
+    "text": "On that day, the money does not split by percentage first.",
+    "screen": [
+      "ON THAT DAY,",
+      "THE *PERCENTAGE* WAITS"
+    ]
+  },
+  {
+    "id": "75",
+    "start": 0,
+    "end": 0,
+    "text": "The preferred investor is paid back first.",
+    "screen": [
+      "THE INVESTOR IS",
+      "PAID BACK *FIRST*"
+    ]
+  },
+  {
+    "id": "76",
+    "start": 0,
+    "end": 0,
+    "text": "Their cheque, before your share.",
+    "screen": [
+      "THEIR CHEQUE,",
+      "BEFORE *YOURS*"
+    ]
+  },
+  {
+    "id": "77",
+    "start": 0,
+    "end": 0,
+    "text": "So a one million dollar cheque is paid before a one million dollar sale splits.",
+    "screen": [
+      "1,000,000 BACK",
+      "*BEFORE* ANYTHING SPLITS"
+    ]
+  },
+  {
+    "id": "78",
+    "start": 0,
+    "end": 0,
+    "text": "And then there is one extra word: participating.",
+    "screen": [
+      "AND ONE EXTRA",
+      "WORD: *PARTICIPATING*"
+    ]
+  },
+  {
+    "id": "79",
+    "start": 0,
+    "end": 0,
+    "text": "Participating means they take the money back, and their share of what remains.",
+    "screen": [
+      "MONEY BACK, *AND*",
+      "A SHARE OF THE REST"
+    ]
+  },
+  {
+    "id": "80",
+    "start": 0,
+    "end": 0,
+    "text": "Without it, they choose one or the other.",
+    "screen": [
+      "WITHOUT IT, THEY",
+      "CHOOSE *ONE*"
+    ]
+  },
+  {
+    "id": "81",
+    "start": 0,
+    "end": 0,
+    "text": "With it, they take both.",
+    "screen": [
+      "WITH IT, THEY",
+      "TAKE *BOTH*"
+    ]
+  },
+  {
+    "id": "82",
+    "start": 0,
+    "end": 0,
+    "text": "That single word can be worth more than the percentage you argued over.",
+    "screen": [
+      "ONE WORD, WORTH",
+      "MORE THAN *10%*"
+    ]
+  },
+  {
+    "id": "83",
+    "start": 0,
+    "end": 0,
+    "text": "And it is usually sitting on page four.",
+    "screen": [
+      "AND IT SITS",
+      "ON PAGE *FOUR*"
+    ]
+  },
+  {
+    "id": "84",
+    "start": 0,
+    "end": 0,
+    "text": "Nobody photographs page four.",
+    "screen": [
+      "NOBODY *PHOTOGRAPHS*",
+      "PAGE FOUR"
+    ]
+  },
+  {
+    "id": "85",
+    "start": 0,
+    "end": 0,
+    "text": "Now the second thing the percentage does not tell you.",
+    "screen": [
+      "THE SECOND THING",
+      "A *PERCENTAGE* HIDES"
+    ]
+  },
+  {
+    "id": "86",
+    "start": 0,
+    "end": 0,
+    "text": "Who decides.",
+    "screen": [
+      "WHO *DECIDES*"
+    ]
+  },
+  {
+    "id": "87",
+    "start": 0,
+    "end": 0,
+    "text": "The investor owns a fifth. They ask for one chair.",
+    "screen": [
+      "THEY OWN A FIFTH.",
+      "THEY ASK FOR A *CHAIR*"
+    ]
+  },
+  {
+    "id": "88",
+    "start": 0,
+    "end": 0,
+    "text": "A board seat sounds like an honour.",
+    "screen": [
+      "A BOARD SEAT",
+      "SOUNDS LIKE AN *HONOUR*"
+    ]
+  },
+  {
+    "id": "89",
+    "start": 0,
+    "end": 0,
+    "text": "It is a seat where the big decisions are made.",
+    "screen": [
+      "A SEAT WHERE",
+      "THE *BIG* DECISIONS ARE MADE"
+    ]
+  },
+  {
+    "id": "90",
+    "start": 0,
+    "end": 0,
+    "text": "Hiring the boss. Selling the company. Raising money again.",
+    "screen": [
+      "WHO RUNS IT, WHO",
+      "*BUYS* IT, WHO PAYS FOR IT"
+    ]
+  },
+  {
+    "id": "91",
+    "start": 0,
+    "end": 0,
+    "text": "One chair among three is not a majority.",
+    "screen": [
+      "ONE CHAIR IN THREE",
+      "IS NOT A *MAJORITY*"
+    ]
+  },
+  {
+    "id": "92",
+    "start": 0,
+    "end": 0,
+    "text": "But the term sheet also has a list of vetoes.",
+    "screen": [
+      "BUT THERE IS",
+      "A LIST OF *VETOES*"
+    ]
+  },
+  {
+    "id": "93",
+    "start": 0,
+    "end": 0,
+    "text": "They are called protective provisions.",
+    "screen": [
+      "THEY ARE CALLED",
+      "*PROTECTIVE PROVISIONS*"
+    ]
+  },
+  {
+    "id": "94",
+    "start": 0,
+    "end": 0,
+    "text": "A veto means: you may not do this without us.",
+    "screen": [
+      "YOU MAY NOT DO",
+      "THIS WITHOUT *US*"
+    ]
+  },
+  {
+    "id": "95",
+    "start": 0,
+    "end": 0,
+    "text": "Sell the business? Borrow money? Pay yourself?",
+    "screen": [
+      "SELL IT? BORROW?",
+      "*PAY YOURSELF*?"
+    ]
+  },
+  {
+    "id": "96",
+    "start": 0,
+    "end": 0,
+    "text": "Some of those need the investor's signature.",
+    "screen": [
+      "SOME NEED THEIR",
+      "*SIGNATURE*"
+    ]
+  },
+  {
+    "id": "97",
+    "start": 0,
+    "end": 0,
+    "text": "So the cap table said: you own sixty-two percent.",
+    "screen": [
+      "THE CAP TABLE",
+      "SAID *62%*"
+    ]
+  },
+  {
+    "id": "98",
+    "start": 0,
+    "end": 0,
+    "text": "And the term sheet said: not alone, on these questions.",
+    "screen": [
+      "AND THE TERM SHEET",
+      "SAID: NOT *ALONE*"
+    ]
+  },
+  {
+    "id": "99",
+    "start": 0,
+    "end": 0,
+    "text": "There is one more word, and it is a friendly one.",
+    "screen": [
+      "ONE MORE WORD,",
+      "AND IT IS *FRIENDLY*"
+    ]
+  },
+  {
+    "id": "100",
+    "start": 0,
+    "end": 0,
+    "text": "Pro-rata rights.",
+    "screen": [
+      "*PRO-RATA* RIGHTS"
+    ]
+  },
+  {
+    "id": "101",
+    "start": 0,
+    "end": 0,
+    "text": "Pro-rata means the right to buy more in the next round.",
+    "screen": [
+      "THE RIGHT TO BUY",
+      "MORE *NEXT TIME*"
+    ]
+  },
+  {
+    "id": "102",
+    "start": 0,
+    "end": 0,
+    "text": "Enough to keep their percentage exactly where it is.",
+    "screen": [
+      "ENOUGH TO KEEP",
+      "THEIR *PERCENTAGE*"
+    ]
+  },
+  {
+    "id": "103",
+    "start": 0,
+    "end": 0,
+    "text": "It sounds fair, and it is.",
+    "screen": [
+      "IT SOUNDS FAIR,",
+      "AND IT *IS*"
+    ]
+  },
+  {
+    "id": "104",
+    "start": 0,
+    "end": 0,
+    "text": "It also means every new round needs their money or their permission.",
+    "screen": [
+      "IT ALSO MEANS",
+      "THEY ARE IN *EVERY* ROUND"
+    ]
+  },
+  {
+    "id": "105",
+    "start": 0,
+    "end": 0,
+    "text": "So the person who wrote the first small cheque",
+    "screen": [
+      "THE FIRST SMALL",
+      "*CHEQUE*"
+    ]
+  },
+  {
+    "id": "106",
+    "start": 0,
+    "end": 0,
+    "text": "is in every conversation after it.",
+    "screen": [
+      "IS IN EVERY",
+      "*CONVERSATION* AFTER"
+    ]
+  },
+  {
+    "id": "107",
+    "start": 0,
+    "end": 0,
+    "text": "Now the shop is growing, and the phone rings.",
+    "screen": [
+      "THE SHOP GROWS,",
+      "AND THE PHONE *RINGS*"
+    ]
+  },
+  {
+    "id": "108",
+    "start": 0,
+    "end": 0,
+    "text": "Someone wants to buy the whole company.",
+    "screen": [
+      "SOMEONE WANTS",
+      "THE WHOLE *COMPANY*"
+    ]
+  },
+  {
+    "id": "109",
+    "start": 0,
+    "end": 0,
+    "text": "The offer is three million.",
+    "screen": [
+      "THE OFFER IS",
+      "*3,000,000*"
+    ]
+  },
+  {
+    "id": "110",
+    "start": 0,
+    "end": 0,
+    "text": "You think: three million, and I own most of it.",
+    "screen": [
+      "THREE MILLION,",
+      "AND YOU OWN THE *MOST*"
+    ]
+  },
+  {
+    "id": "111",
+    "start": 0,
+    "end": 0,
+    "text": "You start counting what you will keep.",
+    "screen": [
+      "YOU START",
+      "COUNTING WHAT YOU *KEEP*"
+    ]
+  },
+  {
+    "id": "112",
+    "start": 0,
+    "end": 0,
+    "text": "Do not count yet.",
+    "screen": [
+      "DO NOT COUNT",
+      "*YET*"
+    ]
+  },
+  {
+    "id": "113",
+    "start": 0,
+    "end": 0,
+    "text": "Because the money does not split by the cap table.",
+    "screen": [
+      "THE MONEY DOES",
+      "NOT SPLIT BY THE *TABLE*"
+    ]
+  },
+  {
+    "id": "114",
+    "start": 0,
+    "end": 0,
+    "text": "It splits by the term sheet.",
+    "screen": [
+      "IT SPLITS BY",
+      "THE *TERM SHEET*"
+    ]
+  },
+  {
+    "id": "115",
+    "start": 0,
+    "end": 0,
+    "text": "First, the second investor is paid back.",
+    "screen": [
+      "FIRST, THE SECOND",
+      "INVESTOR IS *PAID* BACK"
+    ]
+  },
+  {
+    "id": "116",
+    "start": 0,
+    "end": 0,
+    "text": "One million dollars, before anything else.",
+    "screen": [
+      "*1,000,000*",
+      "BEFORE ANYTHING ELSE"
+    ]
+  },
+  {
+    "id": "117",
+    "start": 0,
+    "end": 0,
+    "text": "Two million is left.",
+    "screen": [
+      "TWO MILLION",
+      "IS *LEFT*"
+    ]
+  },
+  {
+    "id": "118",
+    "start": 0,
+    "end": 0,
+    "text": "Then the participating word does its work.",
+    "screen": [
+      "THEN THE WORD",
+      "DOES ITS *WORK*"
+    ]
+  },
+  {
+    "id": "119",
+    "start": 0,
+    "end": 0,
+    "text": "The same investor also takes twenty percent of what remains.",
+    "screen": [
+      "AND TAKES *20%*",
+      "OF WHAT REMAINS"
+    ]
+  },
+  {
+    "id": "120",
+    "start": 0,
+    "end": 0,
+    "text": "Four hundred thousand more.",
+    "screen": [
+      "*400,000*",
+      "MORE"
+    ]
+  },
+  {
+    "id": "121",
+    "start": 0,
+    "end": 0,
+    "text": "You own sixty-two percent of the two million.",
+    "screen": [
+      "YOU OWN *62%*",
+      "OF THE TWO MILLION"
+    ]
+  },
+  {
+    "id": "122",
+    "start": 0,
+    "end": 0,
+    "text": "One million two hundred and forty thousand.",
+    "screen": [
+      "*1,240,000*"
+    ]
+  },
+  {
+    "id": "123",
+    "start": 0,
+    "end": 0,
+    "text": "A business you built, sold for three million, and you keep less than half.",
+    "screen": [
+      "SOLD FOR 3,000,000,",
+      "YOU KEEP *LESS* THAN HALF"
+    ]
+  },
+  {
+    "id": "124",
+    "start": 0,
+    "end": 0,
+    "text": "Nothing illegal happened. Nobody lied to you.",
+    "screen": [
+      "NOBODY *LIED*",
+      "TO YOU"
+    ]
+  },
+  {
+    "id": "125",
+    "start": 0,
+    "end": 0,
+    "text": "A word on page four did exactly what it said.",
+    "screen": [
+      "A WORD ON PAGE",
+      "FOUR DID ITS *JOB*"
+    ]
+  },
+  {
+    "id": "126",
+    "start": 0,
+    "end": 0,
+    "text": "And if the preference was not participating, you would keep far more.",
+    "screen": [
+      "NON-PARTICIPATING,",
+      "YOU KEEP FAR *MORE*"
+    ]
+  },
+  {
+    "id": "127",
+    "start": 0,
+    "end": 0,
+    "text": "So what should you have done, back in the garage?",
+    "screen": [
+      "WHAT SHOULD YOU",
+      "HAVE *DONE*"
+    ]
+  },
+  {
+    "id": "128",
+    "start": 0,
+    "end": 0,
+    "text": "Nothing dishonest. Nothing clever. Just two habits.",
+    "screen": [
+      "NOTHING CLEVER.",
+      "JUST *TWO* HABITS"
+    ]
+  },
+  {
+    "id": "129",
+    "start": 0,
+    "end": 0,
+    "text": "The first is to read the page before you need it.",
+    "screen": [
+      "READ THE PAGE",
+      "*BEFORE* YOU NEED IT"
+    ]
+  },
+  {
+    "id": "130",
+    "start": 0,
+    "end": 0,
+    "text": "A term sheet is not a form. It is a negotiation.",
+    "screen": [
+      "A TERM SHEET IS",
+      "A *NEGOTIATION*"
+    ]
+  },
+  {
+    "id": "131",
+    "start": 0,
+    "end": 0,
+    "text": "The percentage is loud, and it is the easiest thing to argue.",
+    "screen": [
+      "THE PERCENTAGE IS",
+      "*LOUD*"
+    ]
+  },
+  {
+    "id": "132",
+    "start": 0,
+    "end": 0,
+    "text": "The words are quiet, and they are the price.",
+    "screen": [
+      "THE WORDS ARE",
+      "*QUIET*"
+    ]
+  },
+  {
+    "id": "133",
+    "start": 0,
+    "end": 0,
+    "text": "The second habit is to ask what happens at the end.",
+    "screen": [
+      "ASK WHAT HAPPENS",
+      "AT THE *END*"
+    ]
+  },
+  {
+    "id": "134",
+    "start": 0,
+    "end": 0,
+    "text": "Not if it works. If it is sold, and for how much.",
+    "screen": [
+      "NOT IF IT WORKS.",
+      "IF IT IS *SOLD*"
+    ]
+  },
+  {
+    "id": "135",
+    "start": 0,
+    "end": 0,
+    "text": "Ask for a number that splits by percentage first.",
+    "screen": [
+      "ASK FOR THE",
+      "SHARES TO *SPLIT* FIRST"
+    ]
+  },
+  {
+    "id": "136",
+    "start": 0,
+    "end": 0,
+    "text": "That is called non-participating.",
+    "screen": [
+      "IT IS CALLED",
+      "*NON-PARTICIPATING*"
+    ]
+  },
+  {
+    "id": "137",
+    "start": 0,
+    "end": 0,
+    "text": "Ask for a cap, so the preference has a ceiling.",
+    "screen": [
+      "ASK FOR A *CAP*",
+      "ON IT"
+    ]
+  },
+  {
+    "id": "138",
+    "start": 0,
+    "end": 0,
+    "text": "Ask what the board can decide without you in the room.",
+    "screen": [
+      "ASK WHAT THEY",
+      "DECIDE WITHOUT *YOU*"
+    ]
+  },
+  {
+    "id": "139",
+    "start": 0,
+    "end": 0,
+    "text": "And ask for the right to buy your own shares back.",
+    "screen": [
+      "AND ASK TO BUY",
+      "YOUR OWN SHARES *BACK*"
+    ]
+  },
+  {
+    "id": "140",
+    "start": 0,
+    "end": 0,
+    "text": "None of that is rude. All of it is normal.",
+    "screen": [
+      "NONE OF IT IS",
+      "*RUDE*"
+    ]
+  },
+  {
+    "id": "141",
+    "start": 0,
+    "end": 0,
+    "text": "In the industry, this kind of deal has a name.",
+    "screen": [
+      "THIS KIND OF",
+      "DEAL HAS A *NAME*"
+    ]
+  },
+  {
+    "id": "142",
+    "start": 0,
+    "end": 0,
+    "text": "It is called a clean term sheet.",
+    "screen": [
+      "IT IS CALLED",
+      "A *CLEAN* TERM SHEET"
+    ]
+  },
+  {
+    "id": "143",
+    "start": 0,
+    "end": 0,
+    "text": "Clean does not mean generous. It means no surprises.",
+    "screen": [
+      "NOT *GENEROUS*.",
+      "NO SURPRISES"
+    ]
+  },
+  {
+    "id": "144",
+    "start": 0,
+    "end": 0,
+    "text": "One class of shares. One price. One page.",
+    "screen": [
+      "ONE CLASS, ONE",
+      "PRICE, ONE *PAGE*"
+    ]
+  },
+  {
+    "id": "145",
+    "start": 0,
+    "end": 0,
+    "text": "No side letters, and nothing agreed at dinner.",
+    "screen": [
+      "NOTHING AGREED",
+      "AT *DINNER*"
+    ]
+  },
+  {
+    "id": "146",
+    "start": 0,
+    "end": 0,
+    "text": "The best investors ask for less than they could.",
+    "screen": [
+      "THE BEST INVESTORS",
+      "ASK FOR *LESS*"
+    ]
+  },
+  {
+    "id": "147",
+    "start": 0,
+    "end": 0,
+    "text": "Because a founder who is trapped stops building.",
+    "screen": [
+      "A TRAPPED FOUNDER",
+      "STOPS *BUILDING*"
+    ]
+  },
+  {
+    "id": "148",
+    "start": 0,
+    "end": 0,
+    "text": "And a shop that stops building is worth less than the paper it sits on.",
+    "screen": [
+      "A SHOP THAT STOPS",
+      "IS WORTH *LESS*"
+    ]
+  },
+  {
+    "id": "149",
+    "start": 0,
+    "end": 0,
+    "text": "So the money is not the deal.",
+    "screen": [
+      "THE MONEY IS",
+      "NOT THE *DEAL*"
+    ]
+  },
+  {
+    "id": "150",
+    "start": 0,
+    "end": 0,
+    "text": "The page is the deal.",
+    "screen": [
+      "THE *PAGE*",
+      "IS THE DEAL"
+    ]
+  },
+  {
+    "id": "151",
+    "start": 0,
+    "end": 0,
+    "text": "Read it with someone who has signed one before.",
+    "screen": [
+      "READ IT WITH",
+      "SOMEONE WHO HAS *SIGNED*"
+    ]
+  },
+  {
+    "id": "152",
+    "start": 0,
+    "end": 0,
+    "text": "It is the cheapest hour you will ever pay for.",
+    "screen": [
+      "THE CHEAPEST",
+      "*HOUR* YOU WILL BUY"
+    ]
+  },
+  {
+    "id": "153",
+    "start": 0,
+    "end": 0,
+    "text": "Because the terms you sign in a good week",
+    "screen": [
+      "THE TERMS YOU SIGN",
+      "IN A *GOOD* WEEK"
+    ]
+  },
+  {
+    "id": "154",
+    "start": 0,
+    "end": 0,
+    "text": "are the ones that decide a bad one.",
+    "screen": [
+      "DECIDE A *BAD*",
+      "ONE"
+    ]
+  },
+  {
+    "id": "155",
+    "start": 0,
+    "end": 0,
+    "text": "So how much of your company should you keep?",
+    "screen": [
+      "HOW MUCH SHOULD",
+      "YOU *KEEP*"
+    ]
+  },
+  {
+    "id": "156",
+    "start": 0,
+    "end": 0,
+    "text": "The honest answer is: less than you think, and it can be fine.",
+    "screen": [
+      "LESS THAN YOU",
+      "THINK, AND *FINE*"
+    ]
+  },
+  {
+    "id": "157",
+    "start": 0,
+    "end": 0,
+    "text": "A small slice of something real beats all of nothing.",
+    "screen": [
+      "A SMALL SLICE OF",
+      "SOMETHING *REAL*"
+    ]
+  },
+  {
+    "id": "158",
+    "start": 0,
+    "end": 0,
+    "text": "But only if you know which slice you sold.",
+    "screen": [
+      "IF YOU KNOW",
+      "WHICH SLICE YOU *SOLD*"
+    ]
+  },
+  {
+    "id": "159",
+    "start": 0,
+    "end": 0,
+    "text": "Valuation is a guess. Dilution is arithmetic.",
+    "screen": [
+      "VALUATION IS A",
+      "*GUESS*. DILUTION IS MATH"
+    ]
+  },
+  {
+    "id": "160",
+    "start": 0,
+    "end": 0,
+    "text": "Preference is the number that gets paid first.",
+    "screen": [
+      "PREFERENCE IS",
+      "PAID *FIRST*"
+    ]
+  },
+  {
+    "id": "161",
+    "start": 0,
+    "end": 0,
+    "text": "Participation is the word that takes the rest.",
+    "screen": [
+      "PARTICIPATION TAKES",
+      "THE *REST*"
+    ]
+  },
+  {
+    "id": "162",
+    "start": 0,
+    "end": 0,
+    "text": "And the board is who decides at the end.",
+    "screen": [
+      "AND THE BOARD",
+      "*DECIDES* AT THE END"
+    ]
+  },
+  {
+    "id": "163",
+    "start": 0,
+    "end": 0,
+    "text": "You do not need to be a lawyer to survive a term sheet.",
+    "screen": [
+      "YOU DO NOT NEED",
+      "TO BE A *LAWYER*"
+    ]
+  },
+  {
+    "id": "164",
+    "start": 0,
+    "end": 0,
+    "text": "You need to read one page slowly, once.",
+    "screen": [
+      "READ ONE PAGE",
+      "*SLOWLY*, ONCE"
+    ]
+  },
+  {
+    "id": "165",
+    "start": 0,
+    "end": 0,
+    "text": "And to remember what you were actually selling.",
+    "screen": [
+      "REMEMBER WHAT",
+      "YOU ARE *SELLING*"
+    ]
+  },
+  {
+    "id": "166",
+    "start": 0,
+    "end": 0,
+    "text": "It was never ten percent of a coffee shop.",
+    "screen": [
+      "IT WAS NEVER",
+      "*TEN PERCENT*"
+    ]
+  },
+  {
+    "id": "167",
+    "start": 0,
+    "end": 0,
+    "text": "It was ten percent of every decision you will make there.",
+    "screen": [
+      "IT WAS TEN PERCENT",
+      "OF EVERY *DECISION*"
+    ]
+  },
+  {
+    "id": "168",
+    "start": 0,
+    "end": 0,
+    "text": "So who is buying into your idea, and what exactly did you just sign?",
+    "screen": [
+      "WHO IS BUYING IN,",
+      "AND WHAT DID YOU *SIGN*"
+    ]
+  }
+]
