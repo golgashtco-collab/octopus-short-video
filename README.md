@@ -30,6 +30,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۱ | سود، پول نقد نیست / a profitable shop that cannot pay a wage (long film, 16:9, cash flow) | [`video/cash-long.mp4`](video/cash-long.mp4) | `CashLong` | `stills/cash-*.png` |
 | ۲۲ | تله‌ی گزینه‌ی سوم / the price that is never bought (short, decoy effect) | [`video/decoy-short.mp4`](video/decoy-short.mp4) | `DecoyShort` | `stills/decoy-*.png` |
 | ۲۳ | چرا قیمت‌ها به ۹ ختم می‌شوند / the nine is not a discount (short, left-digit effect) | [`video/nine-short.mp4`](video/nine-short.mp4) | `NineShort` | `stills/nine-*.png` |
+| ۲۴ | هیچ‌کس موهای بدت را ندید / nobody noticed your bad haircut (short, spotlight effect) | [`video/spot-short.mp4`](video/spot-short.mp4) | `SpotShort` | `stills/spot-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1768,6 +1769,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۲۳: تگ قیمت درشت وسط صحنه با رقم چپ نارنجی — «$9.99» که در ۰۴ به «$10.00» تبدیل می‌شود، و در ۰۶ برچسب «THE LEFT-DIGIT EFFECT»؛ در ۰۷ تا ۱۲ صحنه‌ی آزمایش فروشگاه: دو قیمت «$39» و «$34» و دو ستون که ستون ۳۹ در ۱۱ بلندتر می‌شود و «SOLD MORE / LESS» زیرشان می‌آید؛ در ۱۳ تا ۱۶ دوباره «$9.99» با «LOOKS LIKE A SALE / IT IS NOT ONE»؛ و در ۱۷ تا پایان «$1,200» با «NO NINE» و «$1,199» که خط نارنجی رویش کشیده می‌شود.
 
+## قسمت ۲۴: هیچ‌کس موهای بدت را ندید / Episode 24: nobody noticed your bad haircut (short, spotlight effect)
+
+شورت عمودی ۱۰۸۰×۱۹۲۰، ۲۰ ضربه، حدود ۳۰ ثانیه. منبع: Gilovich, Medvec & Savitsky (2000)، «The spotlight effect in social judgment» — دانشجویانی که پیراهن خجالت‌آور پوشیده بودند حدس زدند حدود ۴۶٪ اتاق به یادشان می‌ماند و واقعاً ۲۳٪ به یادشان ماند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | Nobody noticed your bad haircut. Not one person. | NOBODY NOTICED / YOUR **BAD** HAIRCUT |
+| 02 | You think everybody is looking. They are not. | YOU THINK THEY / ARE **LOOKING** |
+| 03 | You see, your attention is on you, so you assume theirs is too. | YOUR ATTENTION IS / ON **YOU** |
+| 04 | It has a name: the spotlight effect. | THE **SPOTLIGHT** / EFFECT |
+| 05 | In the year two thousand, three psychologists tested it. | THEY **TESTED** IT / IN 2000 |
+| 06 | A student walks into a room wearing an embarrassing shirt. | AN **EMBARRASSING** / SHIRT |
+| 07 | Before he walks in, he guesses how many will remember him. | HE **GUESSES** / HOW MANY |
+| 08 | He is sure almost half the room will. | ALMOST **HALF** / OF THE ROOM |
+| 09 | Here's the twist. | HERE'S / THE **TWIST** |
+| 10 | Only twenty-three percent did. | ONLY **23%** DID |
+| 11 | About half of what he feared. | HALF OF WHAT / HE **FEARED** |
+| 12 | The room was not looking at him. | THE ROOM WAS / NOT **LOOKING** |
+| 13 | The room was looking at itself. | IT WAS LOOKING / AT **ITSELF** |
+| 14 | The same goes for your voice, your hair, your shirt. | YOUR VOICE, YOUR / HAIR, YOUR **SHIRT** |
+| 15 | Everybody is busy being watched in their own mind. | EVERYONE IS BEING / WATCHED IN THEIR **HEAD** |
+| 16 | So the fear is real, and the audience is imaginary. | A REAL FEAR, / AN **IMAGINARY** AUDIENCE |
+| 17 | That is why the moment passes and nothing happens. | NOTHING **HAPPENS** |
+| 18 | You remember it for years. They forgot it by lunch. | THEY FORGOT IT / BY **LUNCH** |
+| 19 | The spotlight is on, and it is only in your head. | IT IS ONLY IN / YOUR **HEAD** |
+| 20 | So who exactly is watching you right now? | WHO IS WATCHING / YOU **NOW** |
+
+در تصویر قسمت ۲۴: یک آدمک مرکبی زیر یک مخروط نور نارنجی وسط صحنه و هشت ناظر روی یک بیضی دور او که در ۰۱ تا ۰۴ خط‌چین نارنجی‌شان به سمت آدمک است؛ در ۰۵ تا ۱۲ صحنه‌ی آزمایش: نوار «HE PREDICTED 46%» و بعد نوار کوتاه‌تر «THEY REMEMBERED 23%» با ارجاع «GILOVICH, MEDVEC & SAVITSKY, 2000»؛ در ۱۳ تا ۱۶ همان هشت نفر که هر کدام مخروط نور کوچک خودشان را دارند؛ و در ۱۷ تا پایان آدمک تنها که نورش کم‌رنگ می‌شود.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1931,6 +1961,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/nine/timeline.ts` — مدت و ضربه‌های قسمت ۲۳
 - `src/nine/NineShort.tsx` — کامپوزیشن قسمت ۲۳
 - `src/nine/components/Nine.tsx` — قسمت ۲۳: تگ قیمت با رقم چپ نارنجی (۹٫۹۹ و ۱۰٫۰۰)، آزمایش ۳۹ در برابر ۳۴ و صحنه‌ی برند لوکس
+- `src/spot/narration.json` — روایت قسمت ۲۴ (۲۰ ضربه، شورت عمودی)
+- `src/spot/timeline.ts` — مدت و ضربه‌های قسمت ۲۴
+- `src/spot/SpotShort.tsx` — کامپوزیشن قسمت ۲۴
+- `src/spot/components/Spot.tsx` — قسمت ۲۴: آدمک زیر مخروط نور، هشت ناظر، نوارهای ۴۶٪ و ۲۳٪ و مخروط‌های نور خودشان
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1940,7 +1974,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1964,8 +1998,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/cash/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۱
 - `public/voice/decoy/` — روایت یکسره (۲۰ خط) قسمت ۲۲
 - `public/voice/nine/` — روایت یکسره (۲۰ خط) قسمت ۲۳
+- `public/voice/spot/` — روایت یکسره (۲۰ خط) قسمت ۲۴
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect.

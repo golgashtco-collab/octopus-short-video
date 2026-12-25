@@ -62,69 +62,101 @@ jobs:
           node scripts/generate-voice.mjs cash
           node scripts/generate-voice.mjs decoy
           node scripts/generate-voice.mjs nine
+          node scripts/generate-voice.mjs spot
 
       - name: Render
         run: |
-          npx remotion render CashLong out/cash-long.mp4
-          npx remotion render MarginLong out/margin-long.mp4
-          npx remotion render RaiseLong out/raise-long.mp4
-          npx remotion render TruckLong out/truck-long.mp4
-          npx remotion render GpsLong out/gps-long.mp4
-          npx remotion render GtaLong out/gta-long.mp4
-          npx remotion render OctopusShort out/octopus-short.mp4
-          npx remotion render OctopusHearts out/octopus-hearts.mp4
-          npx remotion render StomachShort out/stomach-short.mp4
-          npx remotion render IceShort out/ice-short.mp4
-          npx remotion render WrinkleShort out/wrinkle-short.mp4
-          npx remotion render TimeLong out/time-long.mp4
-          npx remotion render PopcornShort out/popcorn-short.mp4
-          npx remotion render OnionShort out/onion-short.mp4
-          npx remotion render BreadShort out/bread-short.mp4
-          npx remotion render MetalShort out/metal-short.mp4
-          npx remotion render AutumnShort out/autumn-short.mp4
-          npx remotion render SunsetShort out/sunset-short.mp4
-          npx remotion render SleepLong out/sleep-long.mp4
-          npx remotion render FreezeShort out/freeze-short.mp4
-          npx remotion render HiccupShort out/hiccup-short.mp4
-          npx remotion render DecoyShort out/decoy-short.mp4
-          npx remotion render NineShort out/nine-short.mp4
+          before="${{ github.event.before }}"
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then before="HEAD~1"; fi
+          if git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
+            force=1
+          else
+            force=0
+          fi
+          need() { git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
+          render() {
+            comp="$1"
+            name="$2"
+            dir="$3"
+            if [ "$force" = "1" ] || need "$dir" || [ ! -f "video/$name.mp4" ]; then
+              npx remotion render "$comp" "out/$name.mp4"
+            else
+              cp "video/$name.mp4" "out/$name.mp4"
+            fi
+          }
+          render CashLong cash-long src/cash
+          render MarginLong margin-long src/margin
+          render RaiseLong raise-long src/raise
+          render TruckLong truck-long src/truck
+          render GpsLong gps-long src/gps
+          render GtaLong gta-long src/gta
+          render OctopusShort octopus-short src/narration.json
+          render OctopusHearts octopus-hearts src/hearts
+          render StomachShort stomach-short src/stomach
+          render IceShort ice-short src/ice
+          render WrinkleShort wrinkle-short src/wrinkle
+          render TimeLong time-long src/long
+          render PopcornShort popcorn-short src/popcorn
+          render OnionShort onion-short src/onion
+          render BreadShort bread-short src/bread
+          render MetalShort metal-short src/metal
+          render AutumnShort autumn-short src/autumn
+          render SunsetShort sunset-short src/sunset
+          render SleepLong sleep-long src/sleeplong
+          render FreezeShort freeze-short src/freeze
+          render HiccupShort hiccup-short src/hiccup
+          render DecoyShort decoy-short src/decoy
+          render NineShort nine-short src/nine
+          render SpotShort spot-short src/spot
 
       - name: Render review stills at the beats
         run: |
-          rm -f stills/*.png
           mkdir -p stills
+          before="${{ github.event.before }}"
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then before="HEAD~1"; fi
+          if git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
+            force=1
+          else
+            force=0
+          fi
+          need() { git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
           stills() {
             comp="$1"
             prefix="$2"
             narr="$3"
             beats="$4"
-            for f in $(node scripts/still-frames.mjs "$narr" "$beats"); do
-              npx remotion still "$comp" "stills/$prefix-$f.png" --frame=$f --image-format=png
-            done
+            dir="$5"
+            if [ "$force" = "1" ] || need "$dir"; then
+              rm -f stills/${prefix}-*.png
+              for f in $(node scripts/still-frames.mjs "$narr" "$beats"); do
+                npx remotion still "$comp" "stills/$prefix-$f.png" --frame=$f --image-format=png
+              done
+            fi
           }
-          stills OctopusShort frame src/narration.json 01,07,11,15,20
-          stills OctopusHearts hearts src/hearts/narration.json 01,07,11,15,20
-          stills StomachShort stomach src/stomach/narration.json 01,07,11,15,20
-          stills IceShort ice src/ice/narration.json 01,07,11,15,20
-          stills WrinkleShort wrinkle src/wrinkle/narration.json 01,07,11,15,20
-          stills TimeLong long src/long/narration.json 01,09,17,25,33,41,48
-          stills PopcornShort popcorn src/popcorn/narration.json 01,07,11,15,20
-          stills OnionShort onion src/onion/narration.json 01,07,11,15,20
-          stills BreadShort bread src/bread/narration.json 01,07,11,15,20
-          stills MetalShort metal src/metal/narration.json 01,07,11,15,20
-          stills AutumnShort autumn src/autumn/narration.json 01,07,11,15,20
-          stills SunsetShort sunset src/sunset/narration.json 01,07,11,15,20
-          stills SleepLong sleeplong src/sleeplong/narration.json 01,15,29,43,57,71,85,99,113,127,141,155
-          stills FreezeShort freeze src/freeze/narration.json 01,07,11,15,20
-          stills HiccupShort hiccup src/hiccup/narration.json 01,05,10,12,17,20
-          stills DecoyShort decoy src/decoy/narration.json 01,07,11,14,17,20
-          stills NineShort nine src/nine/narration.json 01,06,11,13,18,20
-          stills GtaLong gta src/gta/narration.json 03,17,32,57,72,87,105,116,129,135,150,168
-          stills GpsLong gps src/gps/narration.json 11,20,42,49,64,79,86,100,122,145,153,168
-          stills TruckLong truck src/truck/narration.json 06,32,46,72,78,89,100,114,121,140,151,168
-          stills RaiseLong raise src/raise/narration.json 14,31,55,71,79,91,104,119,123,142,151,168
-          stills MarginLong margin src/margin/narration.json 14,29,39,48,57,78,84,95,110,128,145,168
-          stills CashLong cash src/cash/narration.json 08,34,50,62,75,94,110,120,133,150,160,168
+          stills OctopusShort frame src/narration.json 01,07,11,15,20 src/narration.json
+          stills OctopusHearts hearts src/hearts/narration.json 01,07,11,15,20 src/hearts
+          stills StomachShort stomach src/stomach/narration.json 01,07,11,15,20 src/stomach
+          stills IceShort ice src/ice/narration.json 01,07,11,15,20 src/ice
+          stills WrinkleShort wrinkle src/wrinkle/narration.json 01,07,11,15,20 src/wrinkle
+          stills TimeLong long src/long/narration.json 01,09,17,25,33,41,48 src/long
+          stills PopcornShort popcorn src/popcorn/narration.json 01,07,11,15,20 src/popcorn
+          stills OnionShort onion src/onion/narration.json 01,07,11,15,20 src/onion
+          stills BreadShort bread src/bread/narration.json 01,07,11,15,20 src/bread
+          stills MetalShort metal src/metal/narration.json 01,07,11,15,20 src/metal
+          stills AutumnShort autumn src/autumn/narration.json 01,07,11,15,20 src/autumn
+          stills SunsetShort sunset src/sunset/narration.json 01,07,11,15,20 src/sunset
+          stills SleepLong sleeplong src/sleeplong/narration.json 01,15,29,43,57,71,85,99,113,127,141,155 src/sleeplong
+          stills FreezeShort freeze src/freeze/narration.json 01,07,11,15,20 src/freeze
+          stills HiccupShort hiccup src/hiccup/narration.json 01,05,10,12,17,20 src/hiccup
+          stills DecoyShort decoy src/decoy/narration.json 01,07,11,14,17,20 src/decoy
+          stills NineShort nine src/nine/narration.json 01,06,11,13,18,20 src/nine
+          stills SpotShort spot src/spot/narration.json 01,06,10,14,18,20 src/spot
+          stills GtaLong gta src/gta/narration.json 03,17,32,57,72,87,105,116,129,135,150,168 src/gta
+          stills GpsLong gps src/gps/narration.json 11,20,42,49,64,79,86,100,122,145,153,168 src/gps
+          stills TruckLong truck src/truck/narration.json 06,32,46,72,78,89,100,114,121,140,151,168 src/truck
+          stills RaiseLong raise src/raise/narration.json 14,31,55,71,79,91,104,119,123,142,151,168 src/raise
+          stills MarginLong margin src/margin/narration.json 14,29,39,48,57,78,84,95,110,128,145,168 src/margin
+          stills CashLong cash src/cash/narration.json 08,34,50,62,75,94,110,120,133,150,160,168 src/cash
 
       - name: Render the channel logo and banner
         run: |
@@ -151,6 +183,7 @@ jobs:
           cp out/hiccup-short.mp4 video/hiccup-short.mp4
           cp out/decoy-short.mp4 video/decoy-short.mp4
           cp out/nine-short.mp4 video/nine-short.mp4
+          cp out/spot-short.mp4 video/spot-short.mp4
           # The raw eight-minute 1080p renders are over GitHub's 100 MB file
           # limit, so they are encoded down before they are committed.
           ffmpeg -y -i out/sleep-long.mp4 -c:v libx264 -preset slow -crf 30 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/sleep-long.mp4
@@ -183,6 +216,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json stills brand
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

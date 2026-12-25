@@ -23,6 +23,8 @@ import { DecoyShort } from "./decoy/DecoyShort";
 import { DECOY_FRAMES } from "./decoy/timeline";
 import { NineShort } from "./nine/NineShort";
 import { NINE_FRAMES } from "./nine/timeline";
+import { SpotShort } from "./spot/SpotShort";
+import { SPOT_FRAMES } from "./spot/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -143,6 +145,14 @@ export const RemotionRoot: React.FC = () => {
         id="NineShort"
         component={NineShort}
         durationInFrames={NINE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="SpotShort"
+        component={SpotShort}
+        durationInFrames={SPOT_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
