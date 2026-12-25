@@ -64,6 +64,15 @@ jobs:
           node scripts/generate-voice.mjs nine
           node scripts/generate-voice.mjs spot
 
+      - name: Fetch stock media for the new episode
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          if [ ! -d public/stock/spot ]; then
+            node scripts/fetch-stock.mjs spot image "spotlight shadow person" 3 || true
+          fi
+
       - name: Render
         run: |
           before="${{ github.event.before }}"
@@ -216,6 +225,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json stills brand
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json stills brand public/stock
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push
