@@ -28,6 +28,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۹ | ده درصدی که فروختی / the ten percent you sold (long film, 16:9, term sheet) | [`video/raise-long.mp4`](video/raise-long.mp4) | `RaiseLong` | `stills/raise-*.png` |
 | ۲۰ | پرطرفدارترین آیتم منو / the bestseller that closes the shop (long film, 16:9, unit economics) | [`video/margin-long.mp4`](video/margin-long.mp4) | `MarginLong` | `stills/margin-*.png` |
 | ۲۱ | سود، پول نقد نیست / a profitable shop that cannot pay a wage (long film, 16:9, cash flow) | [`video/cash-long.mp4`](video/cash-long.mp4) | `CashLong` | `stills/cash-*.png` |
+| ۲۲ | تله‌ی گزینه‌ی سوم / the price that is never bought (short, decoy effect) | [`video/decoy-short.mp4`](video/decoy-short.mp4) | `DecoyShort` | `stills/decoy-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1708,6 +1709,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: پنل راست برچسب «PROFIT AND CASH, WEEK BY WEEK» دارد و یک نمودار شانزده‌هفته‌ای است — خط چین‌دار مرکبی صفر، شبکه‌ی هفته‌ها (۰، ۴، ۸، ۱۲، ۱۶) و برچسب‌های «0» و «16K» و «WEEKS»؛ خط فیروزه‌ایِ چین‌دار سود که هفته‌ای ۰٫۳۷۵ هزار بالا می‌رود تا ۶٬۰۰۰ در هفته‌ی ۱۶، و خط نارنجیِ ضخیم نقد که از ۱۴٬۰۰۰ شروع می‌کند، هفته‌ای ۲٫۱۲۵ هزار پایین می‌آید، در هفته‌ی نهم به حدود منفی ۳٬۰۰۰ می‌رسد و بعد با رسیدن پول فاکتورها (۲٫۵ هزار در هفته) آرام بالا می‌آید؛ هر دو خط با پیشرفت فیلم (از ضربه‌ی ۱۵ تا ۹۸) کشیده می‌شوند، برچسب «PROFIT» و «CASH» در انتهای نمودار و «THE FRIDAY IT BOUNCES» زیر نقطه‌ی زیر صفر در فصل «THE WALL»؛ و زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (PROFIT، RECEIVABLE، PAYABLE، WORKING CAPITAL، CASH CYCLE، 13-WEEK FORECAST، 2/10 NET 60، FACTORING).
 
+## قسمت ۲۲: تله‌ی گزینه‌ی سوم / Episode 22: the price that is never bought (short, decoy effect)
+
+شورت عمودی ۱۰۸۰×۱۹۲۰، ۲۰ ضربه، حدود ۵۰ ثانیه. منبع: مجله‌ی اکونومیست (سه اشتراک: وب‌فقط ۵۹ دلار، چاپی‌فقط ۱۲۵، چاپی+وب ۱۲۵) که دنیل آریلی در «Predictably Irrational» گزارش کرد — با هر سه گزینه ۱۶٪ وب‌فقط، ۰٪ چاپی‌فقط و ۸۴٪ چاپی+وب را انتخاب کردند؛ وقتی خط «چاپی‌فقط» حذف شد، ۶۸٪ وب‌فقط و ۳۲٪ چاپی+وب ماندند. همان اثر در سایزهای پاپ‌کورن سینما: کوچک ۳، متوسط ۶٫۵۰، بزرگ ۷ — متوسط دکوی است و بزرگ هدف. اصطلاح: decoy effect (asymmetric dominance).
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This price is here to sell a different one. | THIS PRICE IS HERE TO / SELL A **DIFFERENT** ONE |
+| 02 | You see, a choice changes when a third option appears. | A CHOICE CHANGES WHEN / A **THIRD** APPEARS |
+| 03 | The Economist once listed three subscriptions. | THREE / **SUBSCRIPTIONS** |
+| 04 | Web only, fifty-nine dollars. | WEB ONLY / **59** |
+| 05 | Print only, one hundred and twenty-five. | PRINT ONLY / **125** |
+| 06 | Print and web, also one hundred and twenty-five. | PRINT AND WEB / ALSO **125** |
+| 07 | Print only looks like a mistake. Same price, less. | SAME PRICE, / **LESS** |
+| 08 | Nobody picks it. It is not there to be picked. | NOT THERE TO BE / **PICKED** |
+| 09 | It is there to make the third option obvious. | IT MAKES THE THIRD / OPTION **OBVIOUS** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | With all three on the page, eighty-four percent chose print and web. | 84% CHOSE / **PRINT AND WEB** |
+| 12 | Web only, sixteen percent. Print only, zero. | 16% AGAINST / **0%** |
+| 13 | Now remove that one line from the page. | REMOVE THAT / **ONE** LINE |
+| 14 | Sixty-eight percent choose web only, and thirty-two choose both. | 68% AGAINST / **32%** |
+| 15 | The same product, the same prices, a different page. | SAME PRICES, / A **DIFFERENT** PAGE |
+| 16 | It has a name: the decoy effect. | IT IS CALLED THE / **DECOY EFFECT** |
+| 17 | At the cinema: small three, medium six fifty, large seven. | 3 — **6.50** — 7 |
+| 18 | The medium is the decoy. The large is the target. | THE MEDIUM IS / THE **DECOY** |
+| 19 | A decoy is never meant to be bought. | NEVER MEANT / TO BE **BOUGHT** |
+| 20 | So which option on your menu is there to move you? | WHICH ONE IS THERE / TO **MOVE** YOU |
+
+در تصویر قسمت ۲۲: سه کارت اشتراک روی هم — «WEB ONLY $59»، «PRINT ONLY $125» و «PRINT + WEB $125» که یکی‌یکی از ضربه‌ی ۰۴ تا ۰۶ می‌آیند؛ در ۰۷ کارت «PRINT ONLY» کم‌رنگ و خط‌خورده می‌شود (دکو)، در ۰۹ دور کارت سوم کادر نارنجی می‌آید (هدف)؛ از ۱۱ درصدها به‌صورت نوار داخل کارت‌ها و عدد در گوشه می‌آیند (۱۶٪ و ۸۴٪)؛ در ۱۳ خط وسط پاک می‌شود، کارت‌ها بالا می‌آیند و درصدها به ۶۸٪ و ۳۲٪ تغییر می‌کنند؛ از ۱۷ صحنه‌ی سینما می‌آید: سه جعبه‌ی پاپ‌کورن (۳، ۶٫۵۰، ۷) که جعبه‌ی متوسط با کادر خط‌چین نارنجی و جعبه‌ی بزرگ کادر نارنجی می‌گیرد و زیرشان «THE MEDIUM IS THE DECOY» می‌آید.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1863,6 +1893,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/cash/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم جریان نقد
 - `src/cash/components/Flow.tsx` — نمودار «PROFIT AND CASH, WEEK BY WEEK»: خط سود و خط نقد روی شانزده هفته، خط صفر، برچسب‌ها و کارت واژه‌ها
 - `src/cash/CashLong.tsx` — کامپوزیشن فیلم بلند قسمت ۲۱ (1920×1080)
+- `src/decoy/narration.json` — روایت قسمت ۲۲ (۲۰ ضربه، شورت عمودی)
+- `src/decoy/timeline.ts` — مدت و ضربه‌های قسمت ۲۲
+- `src/decoy/DecoyShort.tsx` — کامپوزیشن قسمت ۲۲
+- `src/decoy/components/Decoy.tsx` — قسمت ۲۲: سه کارت اشتراک اکونومیست (دکو و هدف)، نوار درصدها، حذف خط دکو و صحنه‌ی سایزهای پاپ‌کورن سینما
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1872,7 +1906,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1894,8 +1928,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/raise/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۹
 - `public/voice/margin/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۰
 - `public/voice/cash/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۱
+- `public/voice/decoy/` — روایت یکسره (۲۰ خط) قسمت ۲۲
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance.

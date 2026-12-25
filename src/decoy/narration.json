@@ -1,0 +1,201 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 0,
+    "text": "This price is here to sell a different one.",
+    "screen": [
+      "THIS PRICE IS HERE TO",
+      "SELL A *DIFFERENT* ONE"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 0,
+    "end": 0,
+    "text": "You see, a choice changes when a third option appears.",
+    "screen": [
+      "A CHOICE CHANGES WHEN",
+      "A *THIRD* APPEARS"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 0,
+    "end": 0,
+    "text": "The Economist once listed three subscriptions.",
+    "screen": [
+      "THREE",
+      "*SUBSCRIPTIONS*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 0,
+    "end": 0,
+    "text": "Web only, fifty-nine dollars.",
+    "screen": [
+      "WEB ONLY",
+      "*59*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 0,
+    "end": 0,
+    "text": "Print only, one hundred and twenty-five.",
+    "screen": [
+      "PRINT ONLY",
+      "*125*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 0,
+    "end": 0,
+    "text": "Print and web, also one hundred and twenty-five.",
+    "screen": [
+      "PRINT AND WEB",
+      "ALSO *125*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 0,
+    "end": 0,
+    "text": "Print only looks like a mistake. Same price, less.",
+    "screen": [
+      "SAME PRICE,",
+      "*LESS*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 0,
+    "end": 0,
+    "text": "Nobody picks it. It is not there to be picked.",
+    "screen": [
+      "NOT THERE TO BE",
+      "*PICKED*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 0,
+    "end": 0,
+    "text": "It is there to make the third option obvious.",
+    "screen": [
+      "IT MAKES THE THIRD",
+      "OPTION *OBVIOUS*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 0,
+    "end": 0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 0,
+    "end": 0,
+    "text": "With all three on the page, eighty-four percent chose print and web.",
+    "screen": [
+      "84% CHOSE",
+      "*PRINT AND WEB*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 0,
+    "end": 0,
+    "text": "Web only, sixteen percent. Print only, zero.",
+    "screen": [
+      "16% AGAINST",
+      "*0%*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 0,
+    "end": 0,
+    "text": "Now remove that one line from the page.",
+    "screen": [
+      "REMOVE THAT",
+      "*ONE* LINE"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 0,
+    "end": 0,
+    "text": "Sixty-eight percent choose web only, and thirty-two choose both.",
+    "screen": [
+      "68% AGAINST",
+      "*32%*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 0,
+    "end": 0,
+    "text": "The same product, the same prices, a different page.",
+    "screen": [
+      "SAME PRICES,",
+      "A *DIFFERENT* PAGE"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 0,
+    "end": 0,
+    "text": "It has a name: the decoy effect.",
+    "screen": [
+      "IT IS CALLED THE",
+      "*DECOY EFFECT*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 0,
+    "end": 0,
+    "text": "At the cinema: small three, medium six fifty, large seven.",
+    "screen": [
+      "3 — *6.50* — 7"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 0,
+    "end": 0,
+    "text": "The medium is the decoy. The large is the target.",
+    "screen": [
+      "THE MEDIUM IS",
+      "THE *DECOY*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 0,
+    "end": 0,
+    "text": "A decoy is never meant to be bought.",
+    "screen": [
+      "NEVER MEANT",
+      "TO BE *BOUGHT*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 0,
+    "end": 0,
+    "text": "So which option on your menu is there to move you?",
+    "screen": [
+      "WHICH ONE IS THERE",
+      "TO *MOVE* YOU"
+    ]
+  }
+]

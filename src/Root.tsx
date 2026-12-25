@@ -19,6 +19,8 @@ import { MarginLong } from "./margin/MarginLong";
 import { MARGIN_FRAMES } from "./margin/timeline";
 import { CashLong } from "./cash/CashLong";
 import { CASH_FRAMES } from "./cash/timeline";
+import { DecoyShort } from "./decoy/DecoyShort";
+import { DECOY_FRAMES } from "./decoy/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -123,6 +125,14 @@ export const RemotionRoot: React.FC = () => {
         id="HiccupShort"
         component={HiccupShort}
         durationInFrames={HICCUP_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="DecoyShort"
+        component={DecoyShort}
+        durationInFrames={DECOY_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
