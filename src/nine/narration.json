@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 0,
+    "text": "This nine is not a discount. It is a trick on your brain.",
+    "screen": [
+      "THIS 9 IS NOT",
+      "A *DISCOUNT*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 0,
+    "end": 0,
+    "text": "You see, your brain reads a price from the left, and it stops early.",
+    "screen": [
+      "YOUR BRAIN READS",
+      "FROM THE *LEFT*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 0,
+    "end": 0,
+    "text": "Nine ninety-nine is not ten. It is nine.",
+    "screen": [
+      "9.99 IS NOT TEN.",
+      "IT IS *NINE*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 0,
+    "end": 0,
+    "text": "Ten zero zero is ten. A different number.",
+    "screen": [
+      "10.00 IS A",
+      "DIFFERENT *NUMBER*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 0,
+    "end": 0,
+    "text": "The gap between nine and ten feels bigger than one cent.",
+    "screen": [
+      "NINE TO TEN FEELS",
+      "BIGGER THAN A *CENT*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 0,
+    "end": 0,
+    "text": "It has a name: the left-digit effect.",
+    "screen": [
+      "THE *LEFT-DIGIT*",
+      "EFFECT"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 0,
+    "end": 0,
+    "text": "In two thousand and three, two researchers tested it in a real shop.",
+    "screen": [
+      "THEY TESTED IT",
+      "IN A REAL *SHOP*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 0,
+    "end": 0,
+    "text": "One product at thirty-nine dollars.",
+    "screen": [
+      "ONE PRODUCT AT",
+      "*39* DOLLARS"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 0,
+    "end": 0,
+    "text": "The same product at thirty-four.",
+    "screen": [
+      "THE SAME AT",
+      "*34*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 0,
+    "end": 0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 0,
+    "end": 0,
+    "text": "The thirty-nine dollar one sold more.",
+    "screen": [
+      "THE *39* SOLD",
+      "MORE"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 0,
+    "end": 0,
+    "text": "More expensive, and more wanted.",
+    "screen": [
+      "MORE EXPENSIVE,",
+      "MORE *WANTED*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 0,
+    "end": 0,
+    "text": "The nine did not make it cheaper. It made it look cheaper.",
+    "screen": [
+      "IT MADE IT",
+      "*LOOK* CHEAPER"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 0,
+    "end": 0,
+    "text": "And then there is the ninety-nine itself.",
+    "screen": [
+      "AND THEN THERE",
+      "IS THE *99*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 0,
+    "end": 0,
+    "text": "Nine ninety-nine looks like a sale sign from childhood.",
+    "screen": [
+      "IT LOOKS LIKE",
+      "A *SALE* SIGN"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 0,
+    "end": 0,
+    "text": "So shops put it on things that never go on sale.",
+    "screen": [
+      "ON THINGS THAT",
+      "NEVER GO ON *SALE*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 0,
+    "end": 0,
+    "text": "Luxury does the opposite. It drops the nine.",
+    "screen": [
+      "LUXURY DROPS",
+      "THE *NINE*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 0,
+    "end": 0,
+    "text": "A coat at twelve hundred, not eleven ninety-nine.",
+    "screen": [
+      "1,200 —",
+      "NOT 1,*199*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 0,
+    "end": 0,
+    "text": "Because the last digit is not a price. It is a signal.",
+    "screen": [
+      "NOT A PRICE.",
+      "A *SIGNAL*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 0,
+    "end": 0,
+    "text": "So where else did you only read the first digit?",
+    "screen": [
+      "WHERE ELSE DID YOU",
+      "READ ONLY THE *FIRST*"
+    ]
+  }
+]

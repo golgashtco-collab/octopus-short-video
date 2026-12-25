@@ -21,6 +21,8 @@ import { CashLong } from "./cash/CashLong";
 import { CASH_FRAMES } from "./cash/timeline";
 import { DecoyShort } from "./decoy/DecoyShort";
 import { DECOY_FRAMES } from "./decoy/timeline";
+import { NineShort } from "./nine/NineShort";
+import { NINE_FRAMES } from "./nine/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -133,6 +135,14 @@ export const RemotionRoot: React.FC = () => {
         id="DecoyShort"
         component={DecoyShort}
         durationInFrames={DECOY_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="NineShort"
+        component={NineShort}
+        durationInFrames={NINE_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

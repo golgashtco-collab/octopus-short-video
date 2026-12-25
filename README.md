@@ -29,6 +29,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۰ | پرطرفدارترین آیتم منو / the bestseller that closes the shop (long film, 16:9, unit economics) | [`video/margin-long.mp4`](video/margin-long.mp4) | `MarginLong` | `stills/margin-*.png` |
 | ۲۱ | سود، پول نقد نیست / a profitable shop that cannot pay a wage (long film, 16:9, cash flow) | [`video/cash-long.mp4`](video/cash-long.mp4) | `CashLong` | `stills/cash-*.png` |
 | ۲۲ | تله‌ی گزینه‌ی سوم / the price that is never bought (short, decoy effect) | [`video/decoy-short.mp4`](video/decoy-short.mp4) | `DecoyShort` | `stills/decoy-*.png` |
+| ۲۳ | چرا قیمت‌ها به ۹ ختم می‌شوند / the nine is not a discount (short, left-digit effect) | [`video/nine-short.mp4`](video/nine-short.mp4) | `NineShort` | `stills/nine-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1738,6 +1739,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۲۲: سه کارت اشتراک روی هم — «WEB ONLY $59»، «PRINT ONLY $125» و «PRINT + WEB $125» که یکی‌یکی از ضربه‌ی ۰۴ تا ۰۶ می‌آیند؛ در ۰۷ کارت «PRINT ONLY» کم‌رنگ و خط‌خورده می‌شود (دکو)، در ۰۹ دور کارت سوم کادر نارنجی می‌آید (هدف)؛ از ۱۱ درصدها به‌صورت نوار داخل کارت‌ها و عدد در گوشه می‌آیند (۱۶٪ و ۸۴٪)؛ در ۱۳ خط وسط پاک می‌شود، کارت‌ها بالا می‌آیند و درصدها به ۶۸٪ و ۳۲٪ تغییر می‌کنند؛ از ۱۷ صحنه‌ی سینما می‌آید: سه جعبه‌ی پاپ‌کورن (۳، ۶٫۵۰، ۷) که جعبه‌ی متوسط با کادر خط‌چین نارنجی و جعبه‌ی بزرگ کادر نارنجی می‌گیرد و زیرشان «THE MEDIUM IS THE DECOY» می‌آید.
 
+## قسمت ۲۳: چرا قیمت‌ها به ۹ ختم می‌شوند / Episode 23: the nine is not a discount (short, left-digit effect)
+
+شورت عمودی ۱۰۸۰×۱۹۲۰، ۲۰ ضربه، حدود ۳۵ ثانیه. منبع: Thomas & Morwitz (2005) درباره‌ی اثر رقم چپ و آزمایش میدانی Anderson & Simester (2003، MIT) — در آن آزمایش کالایی با قیمت ۳۹ دلار بیشتر از همان کالا با قیمت ۳۴ دلار فروش رفت. برندهای لوکس عمداً از ۹ پایانی استفاده نمی‌کنند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | This nine is not a discount. It is a trick on your brain. | THIS 9 IS NOT / A **DISCOUNT** |
+| 02 | You see, your brain reads a price from the left, and it stops early. | YOUR BRAIN READS / FROM THE **LEFT** |
+| 03 | Nine ninety-nine is not ten. It is nine. | 9.99 IS NOT TEN. / IT IS **NINE** |
+| 04 | Ten zero zero is ten. A different number. | 10.00 IS A / DIFFERENT **NUMBER** |
+| 05 | The gap between nine and ten feels bigger than one cent. | NINE TO TEN FEELS / BIGGER THAN A **CENT** |
+| 06 | It has a name: the left-digit effect. | THE **LEFT-DIGIT** / EFFECT |
+| 07 | In two thousand and three, two researchers tested it in a real shop. | THEY TESTED IT / IN A REAL **SHOP** |
+| 08 | One product at thirty-nine dollars. | ONE PRODUCT AT / **39** DOLLARS |
+| 09 | The same product at thirty-four. | THE SAME AT / **34** |
+| 10 | Here's the twist. | HERE'S / THE **TWIST** |
+| 11 | The thirty-nine dollar one sold more. | THE **39** SOLD / MORE |
+| 12 | More expensive, and more wanted. | MORE EXPENSIVE, / MORE **WANTED** |
+| 13 | The nine did not make it cheaper. It made it look cheaper. | IT MADE IT / **LOOK** CHEAPER |
+| 14 | And then there is the ninety-nine itself. | AND THEN THERE / IS THE **99** |
+| 15 | Nine ninety-nine looks like a sale sign from childhood. | IT LOOKS LIKE / A **SALE** SIGN |
+| 16 | So shops put it on things that never go on sale. | ON THINGS THAT / NEVER GO ON **SALE** |
+| 17 | Luxury does the opposite. It drops the nine. | LUXURY DROPS / THE **NINE** |
+| 18 | A coat at twelve hundred, not eleven ninety-nine. | 1,200 — / NOT 1,**199** |
+| 19 | Because the last digit is not a price. It is a signal. | NOT A PRICE. / A **SIGNAL** |
+| 20 | So where else did you only read the first digit? | WHERE ELSE DID YOU / READ ONLY THE **FIRST** |
+
+در تصویر قسمت ۲۳: تگ قیمت درشت وسط صحنه با رقم چپ نارنجی — «$9.99» که در ۰۴ به «$10.00» تبدیل می‌شود، و در ۰۶ برچسب «THE LEFT-DIGIT EFFECT»؛ در ۰۷ تا ۱۲ صحنه‌ی آزمایش فروشگاه: دو قیمت «$39» و «$34» و دو ستون که ستون ۳۹ در ۱۱ بلندتر می‌شود و «SOLD MORE / LESS» زیرشان می‌آید؛ در ۱۳ تا ۱۶ دوباره «$9.99» با «LOOKS LIKE A SALE / IT IS NOT ONE»؛ و در ۱۷ تا پایان «$1,200» با «NO NINE» و «$1,199» که خط نارنجی رویش کشیده می‌شود.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1897,6 +1927,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/decoy/timeline.ts` — مدت و ضربه‌های قسمت ۲۲
 - `src/decoy/DecoyShort.tsx` — کامپوزیشن قسمت ۲۲
 - `src/decoy/components/Decoy.tsx` — قسمت ۲۲: سه کارت اشتراک اکونومیست (دکو و هدف)، نوار درصدها، حذف خط دکو و صحنه‌ی سایزهای پاپ‌کورن سینما
+- `src/nine/narration.json` — روایت قسمت ۲۳ (۲۰ ضربه، شورت عمودی)
+- `src/nine/timeline.ts` — مدت و ضربه‌های قسمت ۲۳
+- `src/nine/NineShort.tsx` — کامپوزیشن قسمت ۲۳
+- `src/nine/components/Nine.tsx` — قسمت ۲۳: تگ قیمت با رقم چپ نارنجی (۹٫۹۹ و ۱۰٫۰۰)، آزمایش ۳۹ در برابر ۳۴ و صحنه‌ی برند لوکس
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1906,7 +1940,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1929,8 +1963,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/margin/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۰
 - `public/voice/cash/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۱
 - `public/voice/decoy/` — روایت یکسره (۲۰ خط) قسمت ۲۲
+- `public/voice/nine/` — روایت یکسره (۲۰ خط) قسمت ۲۳
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing.
