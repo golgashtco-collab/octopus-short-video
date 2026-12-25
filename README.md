@@ -27,6 +27,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۱۸ | سریع‌ترین راه برای از دست دادن یک رفیق / the fastest way to lose a friend (long film, 16:9, food truck) | [`video/truck-long.mp4`](video/truck-long.mp4) | `TruckLong` | `stills/truck-*.png` |
 | ۱۹ | ده درصدی که فروختی / the ten percent you sold (long film, 16:9, term sheet) | [`video/raise-long.mp4`](video/raise-long.mp4) | `RaiseLong` | `stills/raise-*.png` |
 | ۲۰ | پرطرفدارترین آیتم منو / the bestseller that closes the shop (long film, 16:9, unit economics) | [`video/margin-long.mp4`](video/margin-long.mp4) | `MarginLong` | `stills/margin-*.png` |
+| ۲۱ | سود، پول نقد نیست / a profitable shop that cannot pay a wage (long film, 16:9, cash flow) | [`video/cash-long.mp4`](video/cash-long.mp4) | `CashLong` | `stills/cash-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1530,6 +1531,183 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر این فیلم: پنل راست برچسب «ONE CUP, ONE PRICE» دارد و دو ستون قیمت را نشان می‌دهد — JUICE (قیمت ۵ دلار در ۰۹، و در ۸۷ تا ۹۲ به ۶ دلار می‌رود) و BOX (۱۲ دلار) — که پشته‌ی هزینه‌ها از خط پایه بالا می‌رود (مواد با مرکبی پررنگ، کمیسیون اپ با مرکبی کم‌رنگ که از ۷۲ تا ۷۶ اضافه می‌شود، بسته‌بندی با مرکبی کم‌رنگ‌تر)؛ خط افقی مرکبی قیمت است و فاصله‌ی خط قیمت تا بالای پشته، اگر مثبت باشد فیروزه‌ای (سود) و اگر منفی باشد نارنجی (ضرر) پر می‌شود — در ۷۶ تا ۸۴ ستون JUICE نارنجی می‌شود و زیرش «−0.10» می‌آید؛ سمت راست شمارنده‌ی «CUPS A DAY / TO BREAK EVEN» با عدد درشت ۷۰ که در ۹۵ به ۴۶ نارنجی تغییر می‌کند و زیرش «4,000 ÷ MARGIN ÷ 30»؛ پایین پنل «INGREDIENTS · COMMISSION · BAG»؛ و زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (REVENUE، GROSS MARGIN، FIXED COSTS، BREAK-EVEN، COMMISSION، ELASTICITY، CAC، LIFETIME VALUE).
 
+## قسمت ۲۱: سود، پول نقد نیست / Episode 21: a profitable shop that cannot pay a wage (long film, cash flow)
+
+فیلم افقی ۱۶:۹ (1920×1080) و بلند، با همان کاغذ، دوربین آرام و موزیک فیلم‌های افقی؛ ۱۲ فصل و ۱۶۸ ضربه. ایده: نانوایی عمده‌فروشی که هر ماه سود می‌دهد و باز هم جمعه‌ها دستمزدش برنمی‌گردد. عددهای فیلم با هم می‌خوانند: ۵۰۰ جعبه در ماه × ۲۰ دلار = ۱۰٬۰۰۰ فروش؛ مواد ۴٬۰۰۰؛ اجاره و دستمزد و ون ۴٬۵۰۰؛ **سود ۱٬۵۰۰ در ماه (۱۵٪)**؛ کافه‌ها ۶۰ روزه پرداخت می‌کنند → ۲۰٬۰۰۰ دلار حساب دریافتنی؛ آسیاب ۷ روزه پول می‌گیرد → حساب پرداختنی؛ چرخه‌ی تبدیل نقد = ۷ + ۶۰ − ۷ = **۶۰ روز** و سرمایه‌ی در گردش ≈ ۱۶٬۰۰۰ دلار؛ با ۱۴٬۰۰۰ دلار موجودی، خط نقد در هفته‌ی هشتم/نهم زیر صفر می‌رود (۱۴ − ۲٫۱۲۵×۸ = −۳)؛ اگر زنجیره ۹۰ روزه کند، ۵٬۰۰۰ دلار بیشتر گیر می‌کند و همان هفته دستمزد ۲٬۸۰۰ در برابر موجودی ۲٬۱۰۰؛ تخفیف ۲٪ در ۱۰ روز به‌جای ۶۰ روز ≈ **۱۵٪ در سال**؛ فاکتورینگ ۸۵–۹۰٪ امروز با کارمزد ۲–۴٪ در هر ۳۰ روز ≈ ۳۰–۵۰٪ در سال؛ و اصلاح: دریافتنی ۶۰ → ۴۰ روز، یعنی ۴٬۰۰۰ دلار نقد کمتر لازم است. اصطلاح‌ها: profit، accounts receivable، accounts payable، working capital، cash conversion cycle، ۱۳-week cash forecast، early-payment discount و factoring.
+
+| # | فصل | روایت (صدا) | متن روی صفحه |
+|---|------|--------------|----------------|
+| 01 | THE PROFIT | A profitable business can still die of thirst. | A PROFITABLE BUSINESS / CAN DIE OF **THIRST** |
+| 02 | THE PROFIT | The bakery on the corner sells five hundred boxes a month. | FIVE HUNDRED BOXES / A **MONTH** |
+| 03 | THE PROFIT | You see, its books show a profit every single month. | THE BOOKS SHOW / A **PROFIT** |
+| 04 | THE PROFIT | Ten thousand dollars in sales. | TEN THOUSAND / IN **SALES** |
+| 05 | THE PROFIT | Four thousand for flour, butter and fruit. | FOUR THOUSAND / FOR **INGREDIENTS** |
+| 06 | THE PROFIT | Six thousand left before the bills. | SIX THOUSAND / BEFORE THE **BILLS** |
+| 07 | THE PROFIT | Rent, wages and the van: four and a half. | RENT, WAGES, VAN: / **4,500** |
+| 08 | THE PROFIT | So the month ends fifteen hundred in profit. | THE MONTH ENDS / **1,500** UP |
+| 09 | THE PROFIT | That is a good business. Fifteen percent margin. | A FIFTEEN PERCENT / **MARGIN** |
+| 10 | THE PROFIT | For three months, the owner is happy. | FOR THREE MONTHS, / HE IS **HAPPY** |
+| 11 | THE PROFIT | Then the wages bounce on a Friday. | THE WAGES **BOUNCE** / ON A FRIDAY |
+| 12 | THE PROFIT | The flour is paid. The sales are real. The profit is real. | THE SALES ARE **REAL** |
+| 13 | THE PROFIT | And there is no money in the account to pay the staff. | NO MONEY IN THE / **ACCOUNT** |
+| 14 | THE PROFIT | How does a profitable shop run out of cash? | HOW DOES IT RUN / OUT OF **CASH** |
+| 15 | THE LEDGER | Because profit and cash are two different things. | PROFIT AND CASH / ARE **TWO THINGS** |
+| 16 | THE LEDGER | Profit is a score for a period. | PROFIT IS A **SCORE** / FOR A PERIOD |
+| 17 | THE LEDGER | Cash is what is in the account on a Friday. | CASH IS WHAT IS / IN THE **ACCOUNT** |
+| 18 | THE LEDGER | The gap between them is only one thing: time. | THE GAP IS ONLY / ONE THING: **TIME** |
+| 19 | THE LEDGER | The moment you sell and the moment you are paid | SELLING AND BEING / **PAID** |
+| 20 | THE LEDGER | are not the same day. | ARE NOT THE / SAME **DAY** |
+| 21 | THE LEDGER | Your ledger says: this box was sold on Monday. | SOLD ON / **MONDAY** |
+| 22 | THE LEDGER | Your bank says: nothing arrived. | THE BANK SAYS: / **NOTHING** ARRIVED |
+| 23 | THE LEDGER | Both are true. | BOTH ARE **TRUE** |
+| 24 | THE LEDGER | Sales are recorded when the box leaves the door. | SOLD WHEN IT / LEAVES THE **DOOR** |
+| 25 | THE LEDGER | Cash arrives when the customer pays the invoice. | CASH ARRIVES WHEN / THEY **PAY** THE INVOICE |
+| 26 | THE LEDGER | And for a wholesale bakery, that is not soon. | FOR A WHOLESALE / BAKERY, NOT **SOON** |
+| 27 | THE LEDGER | That is the first number: when you get paid. | FIRST NUMBER: / WHEN YOU GET **PAID** |
+| 28 | THE LEDGER | Here is when the cafés pay. | HERE IS WHEN / THE CAFES **PAY** |
+| 29 | THE SIXTY | Sixty days. | **SIXTY** DAYS |
+| 30 | THE SIXTY | That is the agreement: delivery today, payment in sixty days. | DELIVERY TODAY, / PAYMENT IN **60** |
+| 31 | THE SIXTY | One box leaves with twenty dollars on the invoice. | TWENTY DOLLARS / ON THE **INVOICE** |
+| 32 | THE SIXTY | The invoice is real, and it is worth twenty. | THE INVOICE IS / **REAL** |
+| 33 | THE SIXTY | But it is not money. It is a promise with a date. | A PROMISE WITH / A **DATE** |
+| 34 | THE SIXTY | It has a name: an account receivable. | IT IS CALLED AN / **ACCOUNT RECEIVABLE** |
+| 35 | THE SIXTY | Receivables are money people owe you. | MONEY PEOPLE / OWE **YOU** |
+| 36 | THE SIXTY | Sixty days of sales means two months of unpaid invoices. | TWO MONTHS OF / **UNPAID** INVOICES |
+| 37 | THE SIXTY | At ten thousand a month, that is twenty thousand dollars. | THAT IS / **20,000** DOLLARS |
+| 38 | THE SIXTY | Twenty thousand dollars of your product | **20,000** OF YOUR / PRODUCT |
+| 39 | THE SIXTY | sitting in someone else's café, already eaten. | SITTING IN SOMEONE / ELSE'S **CAFE** |
+| 40 | THE SIXTY | You have delivered it, they have sold it, | DELIVERED, AND / ALREADY **SOLD** |
+| 41 | THE SIXTY | and you have lent them the money to do it. | YOU **LENT** THEM / THE MONEY |
+| 42 | THE SIXTY | At zero interest, with no end date. | AT **ZERO** / INTEREST |
+| 43 | THE SEVEN | Now the other side. | NOW THE **OTHER** / SIDE |
+| 44 | THE SEVEN | The flour mill gives you seven days. | THE MILL GIVES / YOU **SEVEN** DAYS |
+| 45 | THE SEVEN | The butter is paid on delivery. The wages are paid every Friday. | BUTTER ON DELIVERY, / WAGES EVERY **FRIDAY** |
+| 46 | THE SEVEN | So the ingredients leave your account in a week, | INGREDIENTS LEAVE / IN A **WEEK** |
+| 47 | THE SEVEN | the wages leave every Friday, | WAGES LEAVE EVERY / **FRIDAY** |
+| 48 | THE SEVEN | the rent leaves on the first, | RENT LEAVES ON / THE **FIRST** |
+| 49 | THE SEVEN | and the café pays in sixty days. | AND THE CAFE PAYS / IN **SIXTY** |
+| 50 | THE SEVEN | The money goes out in seven days and comes back in sixty. | OUT IN 7 DAYS, / BACK IN **60** |
+| 51 | THE SEVEN | That is called accounts payable: what you owe. | THAT IS CALLED / **ACCOUNTS PAYABLE** |
+| 52 | THE SEVEN | Payables are the bills you have not paid yet. | THE BILLS YOU / HAVE NOT **PAID** YET |
+| 53 | THE SEVEN | And the time you get to pay them is your credit. | THE TIME YOU GET / IS YOUR **CREDIT** |
+| 54 | THE SEVEN | Every day of that credit is a day you keep the cash. | EVERY DAY IS A DAY / YOU **KEEP** THE CASH |
+| 55 | THE SEVEN | Right now the mill gives you seven days. Almost nothing. | SEVEN DAYS IS / **ALMOST NOTHING** |
+| 56 | THE SEVEN | That is the second number: when you have to pay. | SECOND NUMBER: / WHEN YOU **PAY** |
+| 57 | THE TWIST | Here's the twist. | HERE'S THE / **TWIST** |
+| 58 | THE TWIST | Sales are not the problem. Profit is not the problem. | NEITHER SALES NOR / PROFIT IS THE **PROBLEM** |
+| 59 | THE TWIST | Growth is what makes it worse. | GROWTH MAKES IT / **WORSE** |
+| 60 | THE TWIST | Every extra box costs eight dollars today, | EVERY EXTRA BOX / COSTS **8** TODAY |
+| 61 | THE TWIST | and returns twenty dollars in two months. | AND RETURNS **20** / IN TWO MONTHS |
+| 62 | THE TWIST | So growth does not fund itself. It borrows. | GROWTH DOES NOT / **FUND** ITSELF |
+| 63 | THE TWIST | Each new order takes cash out before it puts cash in. | CASH OUT **BEFORE** / CASH IN |
+| 64 | THE TWIST | You are not growing out of the problem. | NOT GROWING / **OUT** OF IT |
+| 65 | THE TWIST | You are paying to grow into it. | PAYING TO GROW / **INTO** IT |
+| 66 | THE TWIST | And the faster you sell, the deeper the hole goes. | THE FASTER YOU SELL, / THE **DEEPER** THE HOLE |
+| 67 | THE TWIST | A profitable shop with no cash is a car with no fuel. | A CAR WITH / NO **FUEL** |
+| 68 | THE TWIST | The engine is fine. It still does not move. | THE ENGINE IS FINE. / IT DOES NOT **MOVE** |
+| 69 | THE TWIST | So how much cash does a month of doing nothing cost? | WHAT DOES A MONTH / OF NOTHING **COST** |
+| 70 | THE TWIST | It is called working capital. | IT IS CALLED / **WORKING CAPITAL** |
+| 71 | THE CYCLE | Now count the days your money is gone. | COUNT THE DAYS / YOUR MONEY IS **GONE** |
+| 72 | THE CYCLE | Days in stock before it is sold: seven. | IN STOCK: / **7** DAYS |
+| 73 | THE CYCLE | Days until the invoice is paid: sixty. | UNTIL PAID: / **60** DAYS |
+| 74 | THE CYCLE | Days until you pay your own bills: seven. | UNTIL YOU PAY: / **7** DAYS |
+| 75 | THE CYCLE | Seven plus sixty minus seven. Sixty days remain. | 7 + 60 − 7 = / **60** DAYS |
+| 76 | THE CYCLE | Sixty days of costs are out of your account. | SIXTY DAYS OF / COSTS **OUT** |
+| 77 | THE CYCLE | Sixty days of sales are sitting in invoices. | SIXTY DAYS OF SALES / IN **INVOICES** |
+| 78 | THE CYCLE | This gap has a name: the cash conversion cycle. | IT IS CALLED THE / **CASH CONVERSION CYCLE** |
+| 79 | THE CYCLE | It is how long your money takes to come back. | HOW LONG YOUR MONEY / TAKES TO COME **BACK** |
+| 80 | THE CYCLE | Shorter cycle, less cash needed. Longer, more. | SHORTER CYCLE, / **LESS** CASH |
+| 81 | THE CYCLE | And the money you need to survive the gap | THE MONEY TO / **SURVIVE** THE GAP |
+| 82 | THE CYCLE | is about sixteen thousand dollars here. | ABOUT **16,000** / DOLLARS |
+| 83 | THE CYCLE | That is two months of bills, sitting in the middle of the business. | TWO MONTHS OF / BILLS, IN THE **MIDDLE** |
+| 84 | THE CYCLE | You can see profit without that money. You cannot see Friday. | PROFIT WITHOUT IT, / NO **FRIDAY** |
+| 85 | THE WALL | Then the biggest café chain calls. | THEN THE BIGGEST / CAFE **CHAIN** CALLS |
+| 86 | THE WALL | Half your sales go to them. | HALF YOUR SALES / GO TO **THEM** |
+| 87 | THE WALL | They have a new accountant. | THEY HAVE A NEW / **ACCOUNTANT** |
+| 88 | THE WALL | The new accountant has changed their terms. | THE TERMS HAVE / **CHANGED** |
+| 89 | THE WALL | Sixty days becomes ninety. | SIXTY BECOMES / **NINETY** |
+| 90 | THE WALL | Thirty extra days on half your sales. | THIRTY EXTRA DAYS / ON **HALF** |
+| 91 | THE WALL | That is five thousand dollars that never arrives. | **5,000** THAT NEVER / ARRIVES |
+| 92 | THE WALL | Not lost. Just later. And later is the problem. | NOT LOST. **LATER** |
+| 93 | THE WALL | The same week, payroll is two thousand eight hundred. | PAYROLL: **2,800** / THAT WEEK |
+| 94 | THE WALL | The account has two thousand one hundred. | THE ACCOUNT HAS / **2,100** |
+| 95 | THE WALL | The bank calls it a temporary shortage. | A **TEMPORARY** / SHORTAGE |
+| 96 | THE WALL | Your staff call it Friday. | YOUR STAFF CALL / IT **FRIDAY** |
+| 97 | THE WALL | And the invoices in the drawer are worth twenty-five thousand. | THE DRAWER HOLDS / **25,000** IN INVOICES |
+| 98 | THE WALL | Money that exists, and cannot pay a wage. | MONEY THAT CANNOT / PAY A **WAGE** |
+| 99 | THE FORECAST | So write it down, week by week. | WRITE IT DOWN, / **WEEK** BY WEEK |
+| 100 | THE FORECAST | Not a profit plan. A cash plan. | NOT A PROFIT PLAN. / A **CASH** PLAN |
+| 101 | THE FORECAST | Thirteen weeks, on one page. | **13** WEEKS, / ON ONE PAGE |
+| 102 | THE FORECAST | Every week: what comes in, and what must go out. | WHAT COMES IN, / WHAT MUST GO **OUT** |
+| 103 | THE FORECAST | Wages, flour, rent, the van, the tax. | WAGES, FLOUR, RENT, / THE **TAX** |
+| 104 | THE FORECAST | Then the closing balance, in red or black. | THE CLOSING / **BALANCE** |
+| 105 | THE FORECAST | The first time you do it, the red appears in week nine. | THE RED APPEARS / IN WEEK **NINE** |
+| 106 | THE FORECAST | You see it before the bank sees it. | YOU SEE IT / **BEFORE** THE BANK |
+| 107 | THE FORECAST | That is the whole point of the page. | THAT IS THE **POINT** / OF THE PAGE |
+| 108 | THE FORECAST | A forecast does not create money. | IT DOES NOT / **CREATE** MONEY |
+| 109 | THE FORECAST | It buys you time to choose. | IT BUYS YOU **TIME** / TO CHOOSE |
+| 110 | THE FORECAST | Because there are only three ways to fill a hole. | ONLY **THREE** WAYS / TO FILL A HOLE |
+| 111 | THE FORECAST | Get paid sooner. Pay later. Or bring money in. | SOONER. LATER. / OR **IN** |
+| 112 | THE FORECAST | Every fix in this film is one of those three. | EVERY FIX IS / ONE OF THE **THREE** |
+| 113 | THE DISCOUNT | Start with getting paid sooner. | START WITH PAID / **SOONER** |
+| 114 | THE DISCOUNT | Offer the cafés two percent to pay in ten days. | TWO PERCENT, / PAID IN **TEN** DAYS |
+| 115 | THE DISCOUNT | Instead of sixty. Fifty days earlier. | **FIFTY** DAYS / EARLIER |
+| 116 | THE DISCOUNT | Is two percent cheap or expensive? | CHEAP OR / **EXPENSIVE** |
+| 117 | THE DISCOUNT | Count it over a year: two percent for fifty days | 2% FOR **50** DAYS |
+| 118 | THE DISCOUNT | is about fifteen percent a year. | ABOUT **15%** / A YEAR |
+| 119 | THE DISCOUNT | That is the number to compare with your bank. | COMPARE IT WITH / YOUR **BANK** |
+| 120 | THE DISCOUNT | If the overdraft costs eighteen percent, take the discount. | OVERDRAFT AT 18%? / TAKE THE **DISCOUNT** |
+| 121 | THE DISCOUNT | If it costs nine, take the overdraft. | AT **9%**? TAKE / THE OVERDRAFT |
+| 122 | THE DISCOUNT | But do the arithmetic first, on one page. | DO THE **ARITHMETIC** / FIRST |
+| 123 | THE DISCOUNT | Two percent sounds small. Fifteen percent a year is not small. | 2% IS SMALL. / **15%** IS NOT |
+| 124 | THE DISCOUNT | And the customers who take it are usually the ones who pay anyway. | THEY ALREADY / **PAID** ON TIME |
+| 125 | THE DISCOUNT | So you are not fixing the slow ones. | NOT FIXING THE / **SLOW** ONES |
+| 126 | THE DISCOUNT | You are discounting the good ones. | DISCOUNTING THE / **GOOD** ONES |
+| 127 | THE FACTOR | Then there is the fastest and most expensive option. | THE FASTEST AND / MOST **EXPENSIVE** |
+| 128 | THE FACTOR | A factor buys your invoices. | A **FACTOR** BUYS / YOUR INVOICES |
+| 129 | THE FACTOR | They pay you eighty-five or ninety percent today. | **85–90%** TODAY |
+| 130 | THE FACTOR | And they charge a fee of two to four percent. | FOR A FEE OF / **2–4%** |
+| 131 | THE FACTOR | It sounds like two percent. It is not. | IT SOUNDS LIKE / **2%** |
+| 132 | THE FACTOR | The fee is per invoice, per thirty days. | PER INVOICE, / **PER** THIRTY DAYS |
+| 133 | THE FACTOR | Over a year, that is thirty, forty, fifty percent. | **30–50%** A YEAR |
+| 134 | THE FACTOR | You are selling tomorrow's cash to survive today. | SELLING TOMORROW'S / CASH FOR **TODAY** |
+| 135 | THE FACTOR | It is not a loan, and it is not a partner. | NOT A LOAN, / NOT A **PARTNER** |
+| 136 | THE FACTOR | It is the price of speed, and it is the highest price on the page. | THE **PRICE** / OF SPEED |
+| 137 | THE FACTOR | Take it for one month, not for a year. | ONE MONTH, / NOT A **YEAR** |
+| 138 | THE FACTOR | And only for the invoices you can collect yourself. | ONLY THE ONES YOU / CAN **COLLECT** YOURSELF |
+| 139 | THE FACTOR | Because a factor also calls your customer to collect. | THEY CALL YOUR / **CUSTOMER** |
+| 140 | THE FACTOR | Some customers do not like that. Ask them first. | ASK THEM / **FIRST** |
+| 141 | THE FIX | So here is the same bakery, after the page. | THE SAME BAKERY, / AFTER THE **PAGE** |
+| 142 | THE FIX | It asks the chain for a deposit on the next order. | A **DEPOSIT** ON / THE NEXT ORDER |
+| 143 | THE FIX | And for thirty days on the rest, not seventy. | **30** DAYS, / NOT SEVENTY |
+| 144 | THE FIX | It asks the mill for fourteen days instead of seven. | MILL: **14** DAYS, / NOT 7 |
+| 145 | THE FIX | It offers the two percent discount to the slowest payer. | THE **DISCOUNT** GOES / TO THE SLOWEST |
+| 146 | THE FIX | It holds one week of extra flour, not three. | ONE WEEK OF STOCK, / NOT **THREE** |
+| 147 | THE FIX | It stops one promotion that would have doubled sales in the worst month. | IT DROPPED ONE / **PROMOTION** |
+| 148 | THE FIX | Nothing was invented, and no one was hired. | NOTHING WAS / **INVENTED** |
+| 149 | THE FIX | The same five hundred boxes, the same fifteen hundred profit. | SAME BOXES, / SAME **PROFIT** |
+| 150 | THE FIX | But the gap went from sixty days to forty. | THE GAP FELL FROM / 60 TO **40** |
+| 151 | THE FIX | Which is four thousand dollars less cash needed. | **4,000** LESS / CASH NEEDED |
+| 152 | THE FIX | The business did not get bigger. | IT DID NOT GET / **BIGGER** |
+| 153 | THE FIX | It got thinner in the right place. | THINNER IN THE / RIGHT **PLACE** |
+| 154 | THE FIX | And Friday stopped being a question. | **FRIDAY** STOPPED / BEING A QUESTION |
+| 155 | THE ANSWER | So how much cash does your best month actually need? | HOW MUCH CASH / DOES IT **NEED** |
+| 156 | THE ANSWER | Not the profit. The cash to carry it. | NOT THE PROFIT. / THE **CASH** |
+| 157 | THE ANSWER | Count the days until you get paid. | COUNT UNTIL / YOU GET **PAID** |
+| 158 | THE ANSWER | Subtract the days you get to pay. | SUBTRACT THE DAYS / YOU **PAY** |
+| 159 | THE ANSWER | Add the days your stock sits. | ADD THE DAYS YOUR / STOCK **SITS** |
+| 160 | THE ANSWER | That number times your daily cost is the hole you must stand in. | THAT IS THE **HOLE** / YOU STAND IN |
+| 161 | THE ANSWER | Profit tells you if the idea works. | PROFIT TELLS YOU / IF IT **WORKS** |
+| 162 | THE ANSWER | Cash tells you if you get to keep it. | CASH TELLS YOU IF / YOU GET TO **KEEP** IT |
+| 163 | THE ANSWER | Most businesses do not die of a bad idea. | NOT A **BAD** / IDEA |
+| 164 | THE ANSWER | They die of a good idea, paid too late. | A GOOD IDEA, / PAID TOO **LATE** |
+| 165 | THE ANSWER | So look at your best-selling month. | LOOK AT YOUR / **BEST** MONTH |
+| 166 | THE ANSWER | Now ask what it costs you to survive it. | WHAT DOES IT COST / TO **SURVIVE** IT |
+| 167 | THE ANSWER | The invoices are real. The dates are real too. | THE **DATES** / ARE REAL TOO |
+| 168 | THE ANSWER | So what is your cash cycle: how many days does your money stay away? | HOW MANY DAYS / IS YOUR MONEY **AWAY** |
+
+در تصویر این فیلم: پنل راست برچسب «PROFIT AND CASH, WEEK BY WEEK» دارد و یک نمودار شانزده‌هفته‌ای است — خط چین‌دار مرکبی صفر، شبکه‌ی هفته‌ها (۰، ۴، ۸، ۱۲، ۱۶) و برچسب‌های «0» و «16K» و «WEEKS»؛ خط فیروزه‌ایِ چین‌دار سود که هفته‌ای ۰٫۳۷۵ هزار بالا می‌رود تا ۶٬۰۰۰ در هفته‌ی ۱۶، و خط نارنجیِ ضخیم نقد که از ۱۴٬۰۰۰ شروع می‌کند، هفته‌ای ۲٫۱۲۵ هزار پایین می‌آید، در هفته‌ی نهم به حدود منفی ۳٬۰۰۰ می‌رسد و بعد با رسیدن پول فاکتورها (۲٫۵ هزار در هفته) آرام بالا می‌آید؛ هر دو خط با پیشرفت فیلم (از ضربه‌ی ۱۵ تا ۹۸) کشیده می‌شوند، برچسب «PROFIT» و «CASH» در انتهای نمودار و «THE FRIDAY IT BOUNCES» زیر نقطه‌ی زیر صفر در فصل «THE WALL»؛ و زیر پنل کارت «THE TERM» با واژه‌ی درشت نارنجی و برچسبش (PROFIT، RECEIVABLE، PAYABLE، WORKING CAPITAL، CASH CYCLE، 13-WEEK FORECAST، 2/10 NET 60، FACTORING).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1680,6 +1858,11 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/margin/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم حاشیه‌ی سود
 - `src/margin/components/Scoreboard.tsx` — نقشه‌ی «ONE CUP, ONE PRICE»: دو ستون قیمت با پشته‌ی هزینه‌ها، خط قیمت، سود یا ضرر هر فروش، شمارنده‌ی سربه‌سر (۷۰ → ۴۶) و کارت واژه‌ها
 - `src/margin/MarginLong.tsx` — کامپوزیشن فیلم بلند قسمت ۲۰ (1920×1080)
+- `src/cash/narration.json` — روایت فیلم بلند قسمت ۲۱ (۱۶۸ ضربه، ۱۲ فصل)
+- `src/cash/timeline.ts` — فصل‌های فیلم بلند، مدت و اندازه‌ی افقی
+- `src/cash/frames.tsx` — کاغذ و دوربین افقی و تایپوگرافی فیلم جریان نقد
+- `src/cash/components/Flow.tsx` — نمودار «PROFIT AND CASH, WEEK BY WEEK»: خط سود و خط نقد روی شانزده هفته، خط صفر، برچسب‌ها و کارت واژه‌ها
+- `src/cash/CashLong.tsx` — کامپوزیشن فیلم بلند قسمت ۲۱ (1920×1080)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1689,7 +1872,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/components/Octopus.tsx` — اختاپوس قسمت ۱، بازوها و مکنده‌ها
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -1710,8 +1893,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/truck/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۸
 - `public/voice/raise/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۱۹
 - `public/voice/margin/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۰
+- `public/voice/cash/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۱
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit.

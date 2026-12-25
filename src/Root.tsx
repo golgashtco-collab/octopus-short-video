@@ -17,6 +17,8 @@ import { RaiseLong } from "./raise/RaiseLong";
 import { RAISE_FRAMES } from "./raise/timeline";
 import { MarginLong } from "./margin/MarginLong";
 import { MARGIN_FRAMES } from "./margin/timeline";
+import { CashLong } from "./cash/CashLong";
+import { CASH_FRAMES } from "./cash/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -193,6 +195,14 @@ export const RemotionRoot: React.FC = () => {
         id="MarginLong"
         component={MarginLong}
         durationInFrames={MARGIN_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CashLong"
+        component={CashLong}
+        durationInFrames={CASH_FRAMES}
         fps={FPS}
         width={1920}
         height={1080}
