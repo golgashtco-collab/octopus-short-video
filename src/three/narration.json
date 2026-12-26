@@ -1,0 +1,201 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 0,
+    "text": "It is three in the morning. You wake up. And now you are awake.",
+    "screen": [
+      "3 AM. YOU WAKE",
+      "UP — AND *STAY* AWAKE"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 0,
+    "end": 0,
+    "text": "You think something is wrong with you. Nothing is.",
+    "screen": [
+      "NOTHING IS",
+      "*WRONG* WITH YOU"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 0,
+    "end": 0,
+    "text": "You see, sleep is not one long block. It runs in cycles.",
+    "screen": [
+      "SLEEP RUNS",
+      "IN *CYCLES*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 0,
+    "end": 0,
+    "text": "Each cycle is about ninety minutes.",
+    "screen": [
+      "EACH CYCLE IS ABOUT",
+      "*90* MINUTES"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 0,
+    "end": 0,
+    "text": "Three in the morning is the end of a cycle. A natural gap.",
+    "screen": [
+      "3 AM IS THE END",
+      "OF A *CYCLE*"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 0,
+    "end": 0,
+    "text": "Your temperature is at its lowest. Your body is ready to wake.",
+    "screen": [
+      "TEMPERATURE AT",
+      "ITS *LOWEST*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 0,
+    "end": 0,
+    "text": "And cortisol, the waking hormone, has already begun to climb.",
+    "screen": [
+      "CORTISOL HAS",
+      "ALREADY *RISEN*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 0,
+    "end": 0,
+    "text": "So the body wakes by itself. Normal. Every night.",
+    "screen": [
+      "THE BODY WAKES",
+      "BY *ITSELF*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 0,
+    "end": 0,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S",
+      "THE *TWIST*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 0,
+    "end": 0,
+    "text": "The problem is not that you woke up.",
+    "screen": [
+      "THE PROBLEM IS NOT",
+      "THE *WAKING*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 0,
+    "end": 0,
+    "text": "The problem is the clock.",
+    "screen": [
+      "THE PROBLEM IS",
+      "THE *CLOCK*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 0,
+    "end": 0,
+    "text": "Checking the time tells your brain: this matters. Stay alert.",
+    "screen": [
+      "THIS MATTERS.",
+      "STAY *ALERT*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 0,
+    "end": 0,
+    "text": "Now you are awake, and the rest of the night is cut in two.",
+    "screen": [
+      "THE NIGHT IS",
+      "CUT IN *TWO*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 0,
+    "end": 0,
+    "text": "Sleep doctors see it every week, and it has a name.",
+    "screen": [
+      "IT HAS A *NAME*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 0,
+    "end": 0,
+    "text": "Sleep maintenance insomnia.",
+    "screen": [
+      "*SLEEP MAINTENANCE*",
+      "INSOMNIA"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 0,
+    "end": 0,
+    "text": "Waking is not the disorder. Watching the clock is the habit.",
+    "screen": [
+      "THE CLOCK IS",
+      "THE *HABIT*"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 0,
+    "end": 0,
+    "text": "So the fix is the opposite of what you do.",
+    "screen": [
+      "THE FIX IS THE",
+      "*OPPOSITE*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 0,
+    "end": 0,
+    "text": "Do not look at the time. Turn the screen over.",
+    "screen": [
+      "DO NOT LOOK",
+      "AT THE *TIME*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 0,
+    "end": 0,
+    "text": "Awake longer than twenty minutes? Get up, dim light, no phone.",
+    "screen": [
+      "*20* MINUTES?",
+      "GET UP, DIM, NO PHONE"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 0,
+    "end": 0,
+    "text": "So what wakes you at three: the cycle, or the clock?",
+    "screen": [
+      "THE *CYCLE*,",
+      "OR THE CLOCK?"
+    ]
+  }
+]

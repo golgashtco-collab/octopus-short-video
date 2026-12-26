@@ -31,6 +31,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۲ | تله‌ی گزینه‌ی سوم / the price that is never bought (short, decoy effect) | [`video/decoy-short.mp4`](video/decoy-short.mp4) | `DecoyShort` | `stills/decoy-*.png` |
 | ۲۳ | چرا قیمت‌ها به ۹ ختم می‌شوند / the nine is not a discount (short, left-digit effect) | [`video/nine-short.mp4`](video/nine-short.mp4) | `NineShort` | `stills/nine-*.png` |
 | ۲۴ | هیچ‌کس موهای بدت را ندید / nobody noticed your bad haircut (short, spotlight effect) | [`video/spot-short.mp4`](video/spot-short.mp4) | `SpotShort` | `stills/spot-*.png` |
+| ۲۵ | چرا ۳ صبح بیدار می‌شوی / why you wake up at 3am (short, sleep cycles) | [`video/three-short.mp4`](video/three-short.mp4) | `ThreeShort` | `stills/three-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1798,6 +1799,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۲۴: یک آدمک مرکبی زیر یک مخروط نور نارنجی وسط صحنه و هشت ناظر روی یک بیضی دور او که در ۰۱ تا ۰۴ خط‌چین نارنجی‌شان به سمت آدمک است؛ در ۰۵ تا ۱۲ صحنه‌ی آزمایش: نوار «HE PREDICTED 46%» و بعد نوار کوتاه‌تر «THEY REMEMBERED 23%» با ارجاع «GILOVICH, MEDVEC & SAVITSKY, 2000»؛ در ۱۳ تا ۱۶ همان هشت نفر که هر کدام مخروط نور کوچک خودشان را دارند؛ و در ۱۷ تا پایان آدمک تنها که نورش کم‌رنگ می‌شود.
 
+## قسمت ۲۵: چرا ۳ صبح بیدار می‌شوی / Episode 25: why you wake up at 3am (short, sleep cycles)
+
+شورت عمودی ۱۰۸۰×۱۹۲۰، ۲۰ ضربه، حدود ۳۵ ثانیه. منبع: چرخه‌های خواب با دوره‌ی حدود ۹۰ دقیقه (NREM/REM)، پایین‌ترین دمای بدن در ساعات پایانی شب، بالا رفتن کورتیزول در نیمه‌ی دوم شب، و «بی‌خوابیِ نگه‌داشت خواب» (sleep maintenance insomnia) که در آن نگاه کردن به ساعت شب را دو تکه می‌کند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | It is three in the morning. You wake up. And now you are awake. | 3 AM. YOU WAKE / UP — AND **STAY** AWAKE |
+| 02 | You think something is wrong with you. Nothing is. | NOTHING IS / **WRONG** WITH YOU |
+| 03 | You see, sleep is not one long block. It runs in cycles. | SLEEP RUNS / IN **CYCLES** |
+| 04 | Each cycle is about ninety minutes. | EACH CYCLE IS ABOUT / **90** MINUTES |
+| 05 | Three in the morning is the end of a cycle. A natural gap. | 3 AM IS THE END / OF A **CYCLE** |
+| 06 | Your temperature is at its lowest. Your body is ready to wake. | TEMPERATURE AT / ITS **LOWEST** |
+| 07 | And cortisol, the waking hormone, has already begun to climb. | CORTISOL HAS / ALREADY **RISEN** |
+| 08 | So the body wakes by itself. Normal. Every night. | THE BODY WAKES / BY **ITSELF** |
+| 09 | Here's the twist. | HERE'S / THE **TWIST** |
+| 10 | The problem is not that you woke up. | THE PROBLEM IS NOT / THE **WAKING** |
+| 11 | The problem is the clock. | THE PROBLEM IS / THE **CLOCK** |
+| 12 | Checking the time tells your brain: this matters. Stay alert. | THIS MATTERS. / STAY **ALERT** |
+| 13 | Now you are awake, and the rest of the night is cut in two. | THE NIGHT IS / CUT IN **TWO** |
+| 14 | Sleep doctors see it every week, and it has a name. | IT HAS A **NAME** |
+| 15 | Sleep maintenance insomnia. | **SLEEP MAINTENANCE** / INSOMNIA |
+| 16 | Waking is not the disorder. Watching the clock is the habit. | THE CLOCK IS / THE **HABIT** |
+| 17 | So the fix is the opposite of what you do. | THE FIX IS THE / **OPPOSITE** |
+| 18 | Do not look at the time. Turn the screen over. | DO NOT LOOK / AT THE **TIME** |
+| 19 | Awake longer than twenty minutes? Get up, dim light, no phone. | **20** MINUTES? / GET UP, DIM, NO PHONE |
+| 20 | So what wakes you at three: the cycle, or the clock? | THE **CYCLE**, / OR THE CLOCK? |
+
+در تصویر قسمت ۲۵: در ۰۳ تا ۰۸ نمودار چهار چرخه‌ی خواب (خط مرکبی که هر ۹۰ دقیقه یک بار به عمق می‌رود و برمی‌گردد) با برچسب «ABOUT 90 MINUTES» و حلقه‌ی نارنجی نبض‌دار روی شکافِ «3:00»؛ در ۰۹ تا پایان یک ساعت بزرگ با عقربه‌ی ساعت روی ۳ و «3:00» نارنجی، برچسب «SLEEP MAINTENANCE INSOMNIA» در ۱۵، و در ۱۷ تا پایان ساعت کم‌رنگ می‌شود و «TURN IT OVER» می‌آید.
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1965,6 +1995,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/spot/timeline.ts` — مدت و ضربه‌های قسمت ۲۴
 - `src/spot/SpotShort.tsx` — کامپوزیشن قسمت ۲۴
 - `src/spot/components/Spot.tsx` — قسمت ۲۴: آدمک زیر مخروط نور، هشت ناظر، نوارهای ۴۶٪ و ۲۳٪ و مخروط‌های نور خودشان
+- `src/three/narration.json` — روایت قسمت ۲۵ (۲۰ ضربه، شورت عمودی)
+- `src/three/timeline.ts` — مدت و ضربه‌های قسمت ۲۵
+- `src/three/ThreeShort.tsx` — کامپوزیشن قسمت ۲۵
+- `src/three/components/Three.tsx` — قسمت ۲۵: نمودار چهار چرخه‌ی خواب با شکاف ۳ بامداد و ساعت بزرگ ۳:۰۰
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -1975,7 +2009,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/generate-voice.mjs` — ساخت روایت یکسره با Deepgram برای هر قسمت، کش در `manifest.json` و بازنویسی زمان‌بندی ضربه‌ها
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2000,8 +2034,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/decoy/` — روایت یکسره (۲۰ خط) قسمت ۲۲
 - `public/voice/nine/` — روایت یکسره (۲۰ خط) قسمت ۲۳
 - `public/voice/spot/` — روایت یکسره (۲۰ خط) قسمت ۲۴
+- `public/voice/three/` — روایت یکسره (۲۰ خط) قسمت ۲۵
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol.

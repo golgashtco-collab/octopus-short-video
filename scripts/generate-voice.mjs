@@ -163,6 +163,11 @@ const videos = {
     voice: "public/voice/spot",
     pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
   },
+  three: {
+    narration: "src/three/narration.json",
+    voice: "public/voice/three",
+    pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];
