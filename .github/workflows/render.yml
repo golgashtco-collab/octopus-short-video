@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-node@v4
         with:
@@ -76,14 +78,18 @@ jobs:
 
       - name: Render
         run: |
+          mkdir -p out
           before="${{ github.event.before }}"
-          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then before="HEAD~1"; fi
-          if git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
-            force=1
-          else
-            force=0
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${before}^{commit}" 2>/dev/null; then
+            if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then before="HEAD~1"; else before=""; fi
           fi
-          need() { git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
+          force=0
+          if [ -z "$before" ]; then
+            force=1
+          elif git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
+            force=1
+          fi
+          need() { if [ -z "$before" ]; then return 0; fi; git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
           render() {
             comp="$1"
             name="$2"
@@ -123,14 +129,18 @@ jobs:
       - name: Render review stills at the beats
         run: |
           mkdir -p stills
+          mkdir -p out
           before="${{ github.event.before }}"
-          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then before="HEAD~1"; fi
-          if git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
-            force=1
-          else
-            force=0
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${before}^{commit}" 2>/dev/null; then
+            if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then before="HEAD~1"; else before=""; fi
           fi
-          need() { git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
+          force=0
+          if [ -z "$before" ]; then
+            force=1
+          elif git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
+            force=1
+          fi
+          need() { if [ -z "$before" ]; then return 0; fi; git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
           stills() {
             comp="$1"
             prefix="$2"
