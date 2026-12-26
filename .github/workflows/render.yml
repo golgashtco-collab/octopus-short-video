@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: render-main
+  cancel-in-progress: false
+
 jobs:
   render:
     runs-on: ubuntu-22.04
@@ -74,6 +78,17 @@ jobs:
         run: |
           if [ ! -d public/stock/spot ]; then
             node scripts/fetch-stock.mjs spot image "spotlight shadow person" 3 || true
+          fi
+
+      - name: Generate an image for the new episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          FREE_IMAGE_API_URL: ${{ secrets.FREE_IMAGE_API_URL }}
+          FREE_IMAGE_API_KEY: ${{ secrets.FREE_IMAGE_API_KEY }}
+        run: |
+          if [ ! -f public/stock/three/ai.png ]; then
+            node scripts/generate-image.mjs public/stock/three/ai.png "A minimal editorial illustration for a film about waking at three in the morning: a dark bedroom, a glowing clock reading 3:00, cream paper texture, ink black and burnt orange, no text, no faces" || true
           fi
 
       - name: Render
