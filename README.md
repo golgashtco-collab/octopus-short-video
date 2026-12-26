@@ -32,6 +32,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۳ | چرا قیمت‌ها به ۹ ختم می‌شوند / the nine is not a discount (short, left-digit effect) | [`video/nine-short.mp4`](video/nine-short.mp4) | `NineShort` | `stills/nine-*.png` |
 | ۲۴ | هیچ‌کس موهای بدت را ندید / nobody noticed your bad haircut (short, spotlight effect) | [`video/spot-short.mp4`](video/spot-short.mp4) | `SpotShort` | `stills/spot-*.png` |
 | ۲۵ | چرا ۳ صبح بیدار می‌شوی / why you wake up at 3am (short, sleep cycles) | [`video/three-short.mp4`](video/three-short.mp4) | `ThreeShort` | `stills/three-*.png` |
+| ۲۶ | چرا حس می‌کنی سرِ کاری / why you feel like a fraud (short, impostor phenomenon) | [`video/impostor-short.mp4`](video/impostor-short.mp4) | `ImpostorShort` | `stills/impostor-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1828,6 +1829,35 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 
 در تصویر قسمت ۲۵: در ۰۳ تا ۰۸ نمودار چهار چرخه‌ی خواب (خط مرکبی که هر ۹۰ دقیقه یک بار به عمق می‌رود و برمی‌گردد) با برچسب «ABOUT 90 MINUTES» و حلقه‌ی نارنجی نبض‌دار روی شکافِ «3:00»؛ در ۰۹ تا پایان یک ساعت بزرگ با عقربه‌ی ساعت روی ۳ و «3:00» نارنجی، برچسب «SLEEP MAINTENANCE INSOMNIA» در ۱۵، و در ۱۷ تا پایان ساعت کم‌رنگ می‌شود و «TURN IT OVER» می‌آید.
 
+## قسمت ۲۶: چرا حس می‌کنی سرِ کاری / Episode 26: why you feel like a fraud (short, impostor phenomenon)
+
+شورت عمودی ۱۰۸۰×۱۹۲۰، ۲۰ ضربه، حدود ۳۵ ثانیه، با **عکس‌های واقعی** (چهار عکس استوک Pixabay و Pexels از `public/stock/spot/`) که پشت متن کراس‌فید می‌شوند. منبع: Clance & Imes (1978) که اصطلاح «impostor phenomenon» را ساختند (مطالعه روی زنان موفق) و این که حدود ۷۰٪ افراد در مقطعی از زندگی این حس را تجربه می‌کنند.
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|--------------|----------------|
+| 01 | You got the job, and you are sure they made a mistake. | THEY MADE / A **MISTAKE** |
+| 02 | Everybody else seems to know what they are doing. | EVERYBODY ELSE / SEEMS TO **KNOW** |
+| 03 | You see, that feeling has a name, and a study behind it. | IT HAS A **NAME** |
+| 04 | In 1978, two psychologists interviewed high-achieving women. | THEY STUDIED / **HIGH** ACHIEVERS |
+| 05 | Almost none of them could believe their own success. | THEY COULD NOT / **BELIEVE** IT |
+| 06 | They called it the impostor phenomenon. | THE **IMPOSTOR** / PHENOMENON |
+| 07 | Around seventy percent of people feel it at some point. | ABOUT **70%** / FEEL IT |
+| 08 | And it does not track ability. It tracks attention. | NOT ABILITY. / **ATTENTION** |
+| 09 | Here's the twist. | HERE'S / THE **TWIST** |
+| 10 | It is not a sign that you are bad at it. | NOT A SIGN YOU / ARE **BAD** AT IT |
+| 11 | It is a sign that you can see your work from the inside. | YOU SEE IT FROM / THE **INSIDE** |
+| 12 | You see every draft, every mistake, every night you did not know. | EVERY **DRAFT**, / EVERY MISTAKE |
+| 13 | Everybody else sees the result, and only the result. | THEY SEE ONLY / THE **RESULT** |
+| 14 | You are comparing your rough cut to their final cut. | YOUR **ROUGH** CUT / TO THEIR FINAL |
+| 15 | That is the whole trick, and it is a bad one. | THAT IS THE / WHOLE **TRICK** |
+| 16 | The confident ones are not the ones without doubts. | NOT THE ONES / WITHOUT **DOUBTS** |
+| 17 | They are the ones who do not mistake a doubt for a fact. | A DOUBT IS NOT / A **FACT** |
+| 18 | So stop asking: can I do it? | STOP ASKING: / CAN I **DO** IT |
+| 19 | Ask what the room sees, not what your head sees. | WHAT DOES THE / **ROOM** SEE |
+| 20 | So who made the mistake: them, or your mirror? | THEM, OR YOUR / **MIRROR** |
+
+در تصویر قسمت ۲۶: چهار عکس واقعی (آدمی زیر نور، سایه‌ها و پنجره‌ی نور) که هر شش ثانیه با هم کراس‌فید می‌شوند، سیاه‌وسفید و با پرده‌ی کرم رنگی رویشان تا متن خوانا بماند؛ در ۱۲ تا ۱۵ دو نوار «YOUR ROUGH CUT» و «THEIR FINAL CUT» کنار هم می‌آید (نوار کرم‌رنگ کوتاه‌تر و نوار نارنجی بلندتر).
+
 ## طراحی حرکت / Motion design
 
 - یک دوربین، بدون کات: دوربین در تمام ویدیو فقط آرام جلو می‌رود (1.00 → 1.055) و نفس می‌کشد.
@@ -1999,6 +2029,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/three/timeline.ts` — مدت و ضربه‌های قسمت ۲۵
 - `src/three/ThreeShort.tsx` — کامپوزیشن قسمت ۲۵
 - `src/three/components/Three.tsx` — قسمت ۲۵: نمودار چهار چرخه‌ی خواب با شکاف ۳ بامداد و ساعت بزرگ ۳:۰۰
+- `src/impostor/narration.json` — روایت قسمت ۲۶ (۲۰ ضربه، شورت عمودی با عکس واقعی)
+- `src/impostor/timeline.ts` — مدت و ضربه‌های قسمت ۲۶
+- `src/impostor/ImpostorShort.tsx` — کامپوزیشن قسمت ۲۶: عکس‌های استوک پشت متن و دو نوار «rough cut / final cut»
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -2010,7 +2043,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `scripts/generate-image.mjs` — ساخت تصویر از متن با Worker کلادفلر (`FREE_IMAGE_API_URL` و `FREE_IMAGE_API_KEY`)، یا Gemini، یا OpenAI
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2036,8 +2069,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/nine/` — روایت یکسره (۲۰ خط) قسمت ۲۳
 - `public/voice/spot/` — روایت یکسره (۲۰ خط) قسمت ۲۴
 - `public/voice/three/` — روایت یکسره (۲۰ خط) قسمت ۲۵
+- `public/voice/impostor/` — روایت یکسره (۲۰ خط) قسمت ۲۶
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority.

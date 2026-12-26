@@ -27,6 +27,8 @@ import { SpotShort } from "./spot/SpotShort";
 import { SPOT_FRAMES } from "./spot/timeline";
 import { ThreeShort } from "./three/ThreeShort";
 import { THREE_FRAMES } from "./three/timeline";
+import { ImpostorShort } from "./impostor/ImpostorShort";
+import { IMPOSTOR_FRAMES } from "./impostor/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -163,6 +165,14 @@ export const RemotionRoot: React.FC = () => {
         id="ThreeShort"
         component={ThreeShort}
         durationInFrames={THREE_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="ImpostorShort"
+        component={ImpostorShort}
+        durationInFrames={IMPOSTOR_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
