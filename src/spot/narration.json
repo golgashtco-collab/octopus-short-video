@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 0,
+    "end": 3.46,
     "text": "Nobody noticed your bad haircut. Not one person.",
     "screen": [
       "NOBODY NOTICED",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 0,
-    "end": 0,
+    "start": 3.58,
+    "end": 6.17,
     "text": "You think everybody is looking. They are not.",
     "screen": [
       "YOU THINK THEY",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 0,
-    "end": 0,
+    "start": 6.29,
+    "end": 9.65,
     "text": "You see, your attention is on you, so you assume theirs is too.",
     "screen": [
       "YOUR ATTENTION IS",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 0,
-    "end": 0,
+    "start": 9.77,
+    "end": 11.31,
     "text": "It has a name: the spotlight effect.",
     "screen": [
       "THE *SPOTLIGHT*",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 0,
-    "end": 0,
+    "start": 11.43,
+    "end": 14.45,
     "text": "In the year two thousand, three psychologists tested it.",
     "screen": [
       "THEY *TESTED* IT",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 0,
-    "end": 0,
+    "start": 14.95,
+    "end": 17.93,
     "text": "A student walks into a room wearing an embarrassing shirt.",
     "screen": [
       "AN *EMBARRASSING*",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 0,
-    "end": 0,
+    "start": 18.05,
+    "end": 20.91,
     "text": "Before he walks in, he guesses how many will remember him.",
     "screen": [
       "HE *GUESSES*",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 0,
-    "end": 0,
+    "start": 21.03,
+    "end": 23.09,
     "text": "He is sure almost half the room will.",
     "screen": [
       "ALMOST *HALF*",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 0,
-    "end": 0,
+    "start": 23.21,
+    "end": 23.98,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 0,
-    "end": 0,
+    "start": 24.98,
+    "end": 26.49,
     "text": "Only twenty-three percent did.",
     "screen": [
       "ONLY *23%* DID"
@@ -100,8 +100,8 @@
   },
   {
     "id": "11",
-    "start": 0,
-    "end": 0,
+    "start": 26.61,
+    "end": 28,
     "text": "About half of what he feared.",
     "screen": [
       "HALF OF WHAT",
@@ -110,8 +110,8 @@
   },
   {
     "id": "12",
-    "start": 0,
-    "end": 0,
+    "start": 28.12,
+    "end": 29.22,
     "text": "The room was not looking at him.",
     "screen": [
       "THE ROOM WAS",
@@ -120,8 +120,8 @@
   },
   {
     "id": "13",
-    "start": 0,
-    "end": 0,
+    "start": 29.34,
+    "end": 30.73,
     "text": "The room was looking at itself.",
     "screen": [
       "IT WAS LOOKING",
@@ -130,8 +130,8 @@
   },
   {
     "id": "14",
-    "start": 0,
-    "end": 0,
+    "start": 30.85,
+    "end": 34.57,
     "text": "The same goes for your voice, your hair, your shirt.",
     "screen": [
       "YOUR VOICE, YOUR",
@@ -140,8 +140,8 @@
   },
   {
     "id": "15",
-    "start": 0,
-    "end": 0,
+    "start": 34.69,
+    "end": 36.78,
     "text": "Everybody is busy being watched in their own mind.",
     "screen": [
       "EVERYONE IS BEING",
@@ -150,8 +150,8 @@
   },
   {
     "id": "16",
-    "start": 0,
-    "end": 0,
+    "start": 36.9,
+    "end": 40.86,
     "text": "So the fear is real, and the audience is imaginary.",
     "screen": [
       "A REAL FEAR,",
@@ -160,8 +160,8 @@
   },
   {
     "id": "17",
-    "start": 0,
-    "end": 0,
+    "start": 40.98,
+    "end": 43.64,
     "text": "That is why the moment passes and nothing happens.",
     "screen": [
       "NOTHING *HAPPENS*"
@@ -169,8 +169,8 @@
   },
   {
     "id": "18",
-    "start": 0,
-    "end": 0,
+    "start": 43.76,
+    "end": 46.54,
     "text": "You remember it for years. They forgot it by lunch.",
     "screen": [
       "THEY FORGOT IT",
@@ -179,8 +179,8 @@
   },
   {
     "id": "19",
-    "start": 0,
-    "end": 0,
+    "start": 46.66,
+    "end": 49.85,
     "text": "The spotlight is on, and it is only in your head.",
     "screen": [
       "IT IS ONLY IN",
@@ -189,8 +189,8 @@
   },
   {
     "id": "20",
-    "start": 0,
-    "end": 0,
+    "start": 50.65,
+    "end": 52.67,
     "text": "So who exactly is watching you right now?",
     "screen": [
       "WHO IS WATCHING",

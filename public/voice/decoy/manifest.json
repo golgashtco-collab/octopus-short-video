@@ -1,0 +1,84 @@
+{
+  "lines": {
+    "10": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "With all three on the page, eighty-four percent chose print and web.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "Web only, sixteen percent. Print only, zero.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "Now remove that one line from the page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "Sixty-eight percent choose web only, and thirty-two choose both.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "The same product, the same prices, a different page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "It has a name: the decoy effect.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "At the cinema: small three, medium six fifty, large seven.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "The medium is the decoy. The large is the target.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "A decoy is never meant to be bought.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "So which option on your menu is there to move you?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "This price is here to sell a different one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "You see, a choice changes when a third option appears.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "The Economist once listed three subscriptions.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "Web only, fifty-nine dollars.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Print only, one hundred and twenty-five.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "Print and web, also one hundred and twenty-five.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "Print only looks like a mistake. Same price, less.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "Nobody picks it. It is not there to be picked.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "It is there to make the third option obvious.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}

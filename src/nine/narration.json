@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 0,
+    "end": 2.42,
     "text": "This nine is not a discount. It is a trick on your brain.",
     "screen": [
       "THIS 9 IS NOT",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 0,
-    "end": 0,
+    "start": 2.54,
+    "end": 5.92,
     "text": "You see, your brain reads a price from the left, and it stops early.",
     "screen": [
       "YOUR BRAIN READS",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 0,
-    "end": 0,
+    "start": 6.04,
+    "end": 9.06,
     "text": "Nine ninety-nine is not ten. It is nine.",
     "screen": [
       "9.99 IS NOT TEN.",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 0,
-    "end": 0,
+    "start": 9.18,
+    "end": 11.15,
     "text": "Ten zero zero is ten. A different number.",
     "screen": [
       "10.00 IS A",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 0,
-    "end": 0,
+    "start": 11.27,
+    "end": 14.46,
     "text": "The gap between nine and ten feels bigger than one cent.",
     "screen": [
       "NINE TO TEN FEELS",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 0,
-    "end": 0,
+    "start": 14.96,
+    "end": 17.14,
     "text": "It has a name: the left-digit effect.",
     "screen": [
       "THE *LEFT-DIGIT*",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 0,
-    "end": 0,
+    "start": 17.26,
+    "end": 20.76,
     "text": "In two thousand and three, two researchers tested it in a real shop.",
     "screen": [
       "THEY TESTED IT",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 0,
-    "end": 0,
+    "start": 20.88,
+    "end": 22.49,
     "text": "One product at thirty-nine dollars.",
     "screen": [
       "ONE PRODUCT AT",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 0,
-    "end": 0,
+    "start": 22.61,
+    "end": 24.12,
     "text": "The same product at thirty-four.",
     "screen": [
       "THE SAME AT",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 0,
-    "end": 0,
+    "start": 25.12,
+    "end": 25.82,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 0,
-    "end": 0,
+    "start": 25.94,
+    "end": 28.1,
     "text": "The thirty-nine dollar one sold more.",
     "screen": [
       "THE *39* SOLD",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 0,
-    "end": 0,
+    "start": 28.22,
+    "end": 29.88,
     "text": "More expensive, and more wanted.",
     "screen": [
       "MORE EXPENSIVE,",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 0,
-    "end": 0,
+    "start": 30,
+    "end": 32.69,
     "text": "The nine did not make it cheaper. It made it look cheaper.",
     "screen": [
       "IT MADE IT",
@@ -131,8 +131,8 @@
   },
   {
     "id": "14",
-    "start": 0,
-    "end": 0,
+    "start": 32.81,
+    "end": 34.73,
     "text": "And then there is the ninety-nine itself.",
     "screen": [
       "AND THEN THERE",
@@ -141,8 +141,8 @@
   },
   {
     "id": "15",
-    "start": 0,
-    "end": 0,
+    "start": 34.85,
+    "end": 37.92,
     "text": "Nine ninety-nine looks like a sale sign from childhood.",
     "screen": [
       "IT LOOKS LIKE",
@@ -151,8 +151,8 @@
   },
   {
     "id": "16",
-    "start": 0,
-    "end": 0,
+    "start": 38.04,
+    "end": 40.2,
     "text": "So shops put it on things that never go on sale.",
     "screen": [
       "ON THINGS THAT",
@@ -161,8 +161,8 @@
   },
   {
     "id": "17",
-    "start": 0,
-    "end": 0,
+    "start": 40.32,
+    "end": 43.27,
     "text": "Luxury does the opposite. It drops the nine.",
     "screen": [
       "LUXURY DROPS",
@@ -171,8 +171,8 @@
   },
   {
     "id": "18",
-    "start": 0,
-    "end": 0,
+    "start": 43.39,
+    "end": 45.48,
     "text": "A coat at twelve hundred, not eleven ninety-nine.",
     "screen": [
       "1,200 —",
@@ -181,8 +181,8 @@
   },
   {
     "id": "19",
-    "start": 0,
-    "end": 0,
+    "start": 45.6,
+    "end": 48.19,
     "text": "Because the last digit is not a price. It is a signal.",
     "screen": [
       "NOT A PRICE.",
@@ -191,8 +191,8 @@
   },
   {
     "id": "20",
-    "start": 0,
-    "end": 0,
+    "start": 48.99,
+    "end": 50.77,
     "text": "So where else did you only read the first digit?",
     "screen": [
       "WHERE ELSE DID YOU",

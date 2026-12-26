@@ -1,0 +1,84 @@
+{
+  "lines": {
+    "10": {
+      "text": "The problem is not that you woke up.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "The problem is the clock.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "Checking the time tells your brain: this matters. Stay alert.",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "Now you are awake, and the rest of the night is cut in two.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "Sleep doctors see it every week, and it has a name.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "Sleep maintenance insomnia.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "Waking is not the disorder. Watching the clock is the habit.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "So the fix is the opposite of what you do.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "Do not look at the time. Turn the screen over.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "Awake longer than twenty minutes? Get up, dim light, no phone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "So what wakes you at three: the cycle, or the clock?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "It is three in the morning. You wake up. And now you are awake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "You think something is wrong with you. Nothing is.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "You see, sleep is not one long block. It runs in cycles.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "Each cycle is about ninety minutes.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Three in the morning is the end of a cycle. A natural gap.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "Your temperature is at its lowest. Your body is ready to wake.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "And cortisol, the waking hormone, has already begun to climb.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "So the body wakes by itself. Normal. Every night.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}

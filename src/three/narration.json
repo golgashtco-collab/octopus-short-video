@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 0,
+    "end": 4.34,
     "text": "It is three in the morning. You wake up. And now you are awake.",
     "screen": [
       "3 AM. YOU WAKE",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 0,
-    "end": 0,
+    "start": 4.46,
+    "end": 7.17,
     "text": "You think something is wrong with you. Nothing is.",
     "screen": [
       "NOTHING IS",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 0,
-    "end": 0,
+    "start": 7.29,
+    "end": 10.27,
     "text": "You see, sleep is not one long block. It runs in cycles.",
     "screen": [
       "SLEEP RUNS",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 0,
-    "end": 0,
+    "start": 10.39,
+    "end": 12.38,
     "text": "Each cycle is about ninety minutes.",
     "screen": [
       "EACH CYCLE IS ABOUT",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 0,
-    "end": 0,
+    "start": 12.5,
+    "end": 16.15,
     "text": "Three in the morning is the end of a cycle. A natural gap.",
     "screen": [
       "3 AM IS THE END",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 0,
-    "end": 0,
+    "start": 16.65,
+    "end": 19.48,
     "text": "Your temperature is at its lowest. Your body is ready to wake.",
     "screen": [
       "TEMPERATURE AT",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 0,
-    "end": 0,
+    "start": 19.6,
+    "end": 22.65,
     "text": "And cortisol, the waking hormone, has already begun to climb.",
     "screen": [
       "CORTISOL HAS",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 0,
-    "end": 0,
+    "start": 22.77,
+    "end": 26.37,
     "text": "So the body wakes by itself. Normal. Every night.",
     "screen": [
       "THE BODY WAKES",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 0,
-    "end": 0,
+    "start": 26.49,
+    "end": 27.26,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 0,
-    "end": 0,
+    "start": 28.26,
+    "end": 29.72,
     "text": "The problem is not that you woke up.",
     "screen": [
       "THE PROBLEM IS NOT",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 0,
-    "end": 0,
+    "start": 29.84,
+    "end": 31.26,
     "text": "The problem is the clock.",
     "screen": [
       "THE PROBLEM IS",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 0,
-    "end": 0,
+    "start": 31.38,
+    "end": 34.52,
     "text": "Checking the time tells your brain: this matters. Stay alert.",
     "screen": [
       "THIS MATTERS.",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 0,
-    "end": 0,
+    "start": 34.64,
+    "end": 37.33,
     "text": "Now you are awake, and the rest of the night is cut in two.",
     "screen": [
       "THE NIGHT IS",
@@ -131,8 +131,8 @@
   },
   {
     "id": "14",
-    "start": 0,
-    "end": 0,
+    "start": 37.45,
+    "end": 41.94,
     "text": "Sleep doctors see it every week, and it has a name.",
     "screen": [
       "IT HAS A *NAME*"
@@ -140,8 +140,8 @@
   },
   {
     "id": "15",
-    "start": 0,
-    "end": 0,
+    "start": 42.06,
+    "end": 44.44,
     "text": "Sleep maintenance insomnia.",
     "screen": [
       "*SLEEP MAINTENANCE*",
@@ -150,8 +150,8 @@
   },
   {
     "id": "16",
-    "start": 0,
-    "end": 0,
+    "start": 44.56,
+    "end": 48.04,
     "text": "Waking is not the disorder. Watching the clock is the habit.",
     "screen": [
       "THE CLOCK IS",
@@ -160,8 +160,8 @@
   },
   {
     "id": "17",
-    "start": 0,
-    "end": 0,
+    "start": 48.16,
+    "end": 50.27,
     "text": "So the fix is the opposite of what you do.",
     "screen": [
       "THE FIX IS THE",
@@ -170,8 +170,8 @@
   },
   {
     "id": "18",
-    "start": 0,
-    "end": 0,
+    "start": 50.39,
+    "end": 53.46,
     "text": "Do not look at the time. Turn the screen over.",
     "screen": [
       "DO NOT LOOK",
@@ -180,8 +180,8 @@
   },
   {
     "id": "19",
-    "start": 0,
-    "end": 0,
+    "start": 53.58,
+    "end": 57.42,
     "text": "Awake longer than twenty minutes? Get up, dim light, no phone.",
     "screen": [
       "*20* MINUTES?",
@@ -190,8 +190,8 @@
   },
   {
     "id": "20",
-    "start": 0,
-    "end": 0,
+    "start": 58.22,
+    "end": 60.6,
     "text": "So what wakes you at three: the cycle, or the clock?",
     "screen": [
       "THE *CYCLE*,",
