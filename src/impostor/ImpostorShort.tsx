@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Camera, Kinetic, Paper } from "../frames";
+import { Camera, Kinetic } from "../frames";
 import { C, easeOut, prog } from "../lib";
 import { Music, Narration } from "../sound";
 import { IMPOSTOR, beat } from "./timeline";
@@ -15,23 +15,19 @@ const PHOTOS = [
   "stock/spot/pixabay-image-4337143.jpg",
 ];
 
-/** The photo behind the words, crossfaded and washed in paper. */
+/** The photo behind the words, crossfaded and pushed in slowly. */
 const Photos: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const per = 6;
-  const index = Math.min(
-    PHOTOS.length - 1,
-    Math.floor(t / per),
-  );
+  const index = Math.min(PHOTOS.length - 1, Math.floor(t / per));
   const within = (t % per) / per;
-  const mix = prog(within, 0.82, 1, easeOut);
-
+  const mix = prog(within, 0.8, 1, easeOut);
   const show = (i: number) => (i === index ? 1 : i === index - 1 ? mix : 0);
 
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ background: C.ink }}>
       {PHOTOS.map((path, i) => {
         const opacity = show(i);
         return opacity > 0.01 ? (
@@ -44,15 +40,29 @@ const Photos: React.FC = () => {
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              opacity: opacity * 0.42,
-              filter: "grayscale(0.65) contrast(1.05)",
+              opacity,
+              transform: `scale(${1.04 + 0.05 * within})`,
+              filter: "grayscale(0.35) contrast(1.08) brightness(0.94)",
             }}
           />
         ) : null;
       })}
+      {/* the paper band the words sit on, fading into the photograph */}
       <AbsoluteFill
         style={{
-          background: `linear-gradient(180deg, ${C.paper} 0%, rgba(241,235,221,0.72) 45%, rgba(241,235,221,0.92) 100%)`,
+          background:
+            "linear-gradient(180deg, rgba(241,235,221,0.97) 0%, rgba(241,235,221,0.93) 34%, rgba(241,235,221,0.35) 52%, rgba(241,235,221,0.05) 66%, rgba(21,19,15,0.35) 100%)",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          top: 690,
+          height: 6,
+          background: C.accent,
+          opacity: 0.85,
         }}
       />
     </AbsoluteFill>
@@ -117,7 +127,6 @@ export const ImpostorShort: React.FC = () => {
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
       <Photos />
       <Camera>
-        <Paper />
         <Cuts t={t} />
       </Camera>
       <Kinetic lines={IMPOSTOR} />
