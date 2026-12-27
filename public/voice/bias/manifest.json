@@ -1,0 +1,676 @@
+{
+  "lines": {
+    "10": {
+      "text": "It does not change what you read. It changes what you notice.",
+      "model": "aura-2-orpheus-en"
+    },
+    "11": {
+      "text": "The same page has two headlines, and you see one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "12": {
+      "text": "Ask yourself: what would change my mind?",
+      "model": "aura-2-orpheus-en"
+    },
+    "13": {
+      "text": "If there is no answer, you are not thinking.",
+      "model": "aura-2-orpheus-en"
+    },
+    "14": {
+      "text": "You are defending.",
+      "model": "aura-2-orpheus-en"
+    },
+    "15": {
+      "text": "Now watch what a number does when you see it first.",
+      "model": "aura-2-orpheus-en"
+    },
+    "16": {
+      "text": "In nineteen seventy-four, a wheel of fortune was spun in a room.",
+      "model": "aura-2-orpheus-en"
+    },
+    "17": {
+      "text": "It stopped on ten, or on sixty-five, for different groups.",
+      "model": "aura-2-orpheus-en"
+    },
+    "18": {
+      "text": "Then everyone answered an unrelated question.",
+      "model": "aura-2-orpheus-en"
+    },
+    "19": {
+      "text": "What share of the countries in the United Nations are in Africa?",
+      "model": "aura-2-orpheus-en"
+    },
+    "20": {
+      "text": "The group that saw ten guessed about twenty-five percent.",
+      "model": "aura-2-orpheus-en"
+    },
+    "21": {
+      "text": "The group that saw sixty-five guessed about forty-five.",
+      "model": "aura-2-orpheus-en"
+    },
+    "22": {
+      "text": "The wheel had nothing to do with Africa.",
+      "model": "aura-2-orpheus-en"
+    },
+    "23": {
+      "text": "The first number became the truth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "24": {
+      "text": "It has a name: anchoring.",
+      "model": "aura-2-orpheus-en"
+    },
+    "25": {
+      "text": "It works with prices, salaries, sentences and dates.",
+      "model": "aura-2-orpheus-en"
+    },
+    "26": {
+      "text": "The first number is not a fact. It is a starting point.",
+      "model": "aura-2-orpheus-en"
+    },
+    "27": {
+      "text": "So when someone says a number, ask where it came from.",
+      "model": "aura-2-orpheus-en"
+    },
+    "28": {
+      "text": "Before you agree to it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "29": {
+      "text": "Now the second shortcut: what comes to mind easily.",
+      "model": "aura-2-orpheus-en"
+    },
+    "30": {
+      "text": "Which kills more people: a plane or a car?",
+      "model": "aura-2-orpheus-en"
+    },
+    "31": {
+      "text": "Most people say the plane.",
+      "model": "aura-2-orpheus-en"
+    },
+    "32": {
+      "text": "They are wrong by a wide margin.",
+      "model": "aura-2-orpheus-en"
+    },
+    "33": {
+      "text": "A car kills far more, every single year.",
+      "model": "aura-2-orpheus-en"
+    },
+    "34": {
+      "text": "But a plane crash is one event, with one picture.",
+      "model": "aura-2-orpheus-en"
+    },
+    "35": {
+      "text": "And the picture is easy to remember.",
+      "model": "aura-2-orpheus-en"
+    },
+    "36": {
+      "text": "This is the availability heuristic.",
+      "model": "aura-2-orpheus-en"
+    },
+    "37": {
+      "text": "You judge the chance of something by how easily you recall it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "38": {
+      "text": "News makes rare things feel common.",
+      "model": "aura-2-orpheus-en"
+    },
+    "39": {
+      "text": "Memory makes common things feel rare.",
+      "model": "aura-2-orpheus-en"
+    },
+    "40": {
+      "text": "So ask: am I remembering, or am I counting?",
+      "model": "aura-2-orpheus-en"
+    },
+    "41": {
+      "text": "The news is a sample, and a small one.",
+      "model": "aura-2-orpheus-en"
+    },
+    "42": {
+      "text": "Do not mistake it for the world.",
+      "model": "aura-2-orpheus-en"
+    },
+    "43": {
+      "text": "And the past is always obvious, after it happens.",
+      "model": "aura-2-orpheus-en"
+    },
+    "44": {
+      "text": "You know how the election ended.",
+      "model": "aura-2-orpheus-en"
+    },
+    "45": {
+      "text": "Now it feels like you knew it would.",
+      "model": "aura-2-orpheus-en"
+    },
+    "46": {
+      "text": "That is hindsight bias.",
+      "model": "aura-2-orpheus-en"
+    },
+    "47": {
+      "text": "You cannot remember what you thought before the answer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "48": {
+      "text": "You cannot forget what you know now.",
+      "model": "aura-2-orpheus-en"
+    },
+    "49": {
+      "text": "So you rewrite the old version of yourself.",
+      "model": "aura-2-orpheus-en"
+    },
+    "50": {
+      "text": "Nobody said that before. Now everybody says it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "51": {
+      "text": "It costs you: it hides what you could have known.",
+      "model": "aura-2-orpheus-en"
+    },
+    "52": {
+      "text": "And it tells you something useful.",
+      "model": "aura-2-orpheus-en"
+    },
+    "53": {
+      "text": "If it is obvious now, it is time to look elsewhere.",
+      "model": "aura-2-orpheus-en"
+    },
+    "54": {
+      "text": "Because it did not look obvious then.",
+      "model": "aura-2-orpheus-en"
+    },
+    "55": {
+      "text": "The obvious thing is rememberable and false.",
+      "model": "aura-2-orpheus-en"
+    },
+    "56": {
+      "text": "Keep a record of what you predicted, before.",
+      "model": "aura-2-orpheus-en"
+    },
+    "57": {
+      "text": "Here's the twist.",
+      "model": "aura-2-orpheus-en"
+    },
+    "58": {
+      "text": "None of these is a mistake in the hardware.",
+      "model": "aura-2-orpheus-en"
+    },
+    "59": {
+      "text": "A brain that checked every fact would be eaten.",
+      "model": "aura-2-orpheus-en"
+    },
+    "60": {
+      "text": "The shortcut is the point. Speed has a price.",
+      "model": "aura-2-orpheus-en"
+    },
+    "61": {
+      "text": "The errors are not random either.",
+      "model": "aura-2-orpheus-en"
+    },
+    "62": {
+      "text": "They are the same errors, in the same direction, every time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "63": {
+      "text": "System one is fast, and never says no.",
+      "model": "aura-2-orpheus-en"
+    },
+    "64": {
+      "text": "System two is slow, and lazy.",
+      "model": "aura-2-orpheus-en"
+    },
+    "65": {
+      "text": "So the fast answer arrives first, and the slow one agrees.",
+      "model": "aura-2-orpheus-en"
+    },
+    "66": {
+      "text": "That is what this film has been showing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "67": {
+      "text": "You are not stupid. You are human, and fast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "68": {
+      "text": "And the same trap catches everyone who sees it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "69": {
+      "text": "So what is the accounting, if they are not going away?",
+      "model": "aura-2-orpheus-en"
+    },
+    "70": {
+      "text": "You do not fix it. You check the answer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "71": {
+      "text": "One trap has a bill attached to it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "72": {
+      "text": "You have watched three seasons of a show.",
+      "model": "aura-2-orpheus-en"
+    },
+    "73": {
+      "text": "The fourth season is terrible.",
+      "model": "aura-2-orpheus-en"
+    },
+    "74": {
+      "text": "You keep watching, because you have come so far.",
+      "model": "aura-2-orpheus-en"
+    },
+    "75": {
+      "text": "That is sunk cost.",
+      "model": "aura-2-orpheus-en"
+    },
+    "76": {
+      "text": "The money or the years are already gone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "77": {
+      "text": "Only the next hour matters, and the past is not an argument.",
+      "model": "aura-2-orpheus-en"
+    },
+    "78": {
+      "text": "The famous example is a theatre ticket.",
+      "model": "aura-2-orpheus-en"
+    },
+    "79": {
+      "text": "The same loss, spent once: easy.",
+      "model": "aura-2-orpheus-en"
+    },
+    "80": {
+      "text": "The same loss, spent last month: you feel it twice.",
+      "model": "aura-2-orpheus-en"
+    },
+    "81": {
+      "text": "The same bias runs in tickets, clients, investments and jobs.",
+      "model": "aura-2-orpheus-en"
+    },
+    "82": {
+      "text": "Ask the question: if I started today, would I start?",
+      "model": "aura-2-orpheus-en"
+    },
+    "83": {
+      "text": "If the answer is no, the past is only a receipt.",
+      "model": "aura-2-orpheus-en"
+    },
+    "84": {
+      "text": "Not a reason.",
+      "model": "aura-2-orpheus-en"
+    },
+    "85": {
+      "text": "Then there is the part of a person you can see.",
+      "model": "aura-2-orpheus-en"
+    },
+    "86": {
+      "text": "A tall man is taken for a leader.",
+      "model": "aura-2-orpheus-en"
+    },
+    "87": {
+      "text": "A well-dressed salesman is guessed to be honest.",
+      "model": "aura-2-orpheus-en"
+    },
+    "88": {
+      "text": "One visible trait has a deal in our heads.",
+      "model": "aura-2-orpheus-en"
+    },
+    "89": {
+      "text": "The good-looking student is scored higher on effort.",
+      "model": "aura-2-orpheus-en"
+    },
+    "90": {
+      "text": "That is the halo effect: one trait spreads like ink.",
+      "model": "aura-2-orpheus-en"
+    },
+    "91": {
+      "text": "It spreads from a face to a skill, from a skill to trust.",
+      "model": "aura-2-orpheus-en"
+    },
+    "92": {
+      "text": "Attractive people are judged more competent, by everyone.",
+      "model": "aura-2-orpheus-en"
+    },
+    "93": {
+      "text": "And it works the other way: one flaw colours the room.",
+      "model": "aura-2-orpheus-en"
+    },
+    "94": {
+      "text": "They call that the horn effect. Same trick.",
+      "model": "aura-2-orpheus-en"
+    },
+    "95": {
+      "text": "So separate the thing that annoys you from the thing you are judging.",
+      "model": "aura-2-orpheus-en"
+    },
+    "96": {
+      "text": "Your feeling is not the evidence.",
+      "model": "aura-2-orpheus-en"
+    },
+    "97": {
+      "text": "So ask less the feeling and more the fact.",
+      "model": "aura-2-orpheus-en"
+    },
+    "98": {
+      "text": "What did this person actually do?",
+      "model": "aura-2-orpheus-en"
+    },
+    "99": {
+      "text": "The most comfortable bias is the one you feel least.",
+      "model": "aura-2-orpheus-en"
+    },
+    "100": {
+      "text": "Ask a room: who is above average at driving?",
+      "model": "aura-2-orpheus-en"
+    },
+    "101": {
+      "text": "Most of the room raises a hand.",
+      "model": "aura-2-orpheus-en"
+    },
+    "102": {
+      "text": "Most of the room is wrong.",
+      "model": "aura-2-orpheus-en"
+    },
+    "103": {
+      "text": "That is overconfidence.",
+      "model": "aura-2-orpheus-en"
+    },
+    "104": {
+      "text": "Not that you are wrong. That you are certain.",
+      "model": "aura-2-orpheus-en"
+    },
+    "105": {
+      "text": "You are certain and wrong. That is the pattern.",
+      "model": "aura-2-orpheus-en"
+    },
+    "106": {
+      "text": "It is stronger when you know a little.",
+      "model": "aura-2-orpheus-en"
+    },
+    "107": {
+      "text": "And it comes with a warm feeling: the feeling of knowing.",
+      "model": "aura-2-orpheus-en"
+    },
+    "108": {
+      "text": "Which is why it is deadly: it feels like the truth.",
+      "model": "aura-2-orpheus-en"
+    },
+    "109": {
+      "text": "It is the difference between knowledge and the confidence of knowledge.",
+      "model": "aura-2-orpheus-en"
+    },
+    "110": {
+      "text": "In a test, people ask for more, not for the check.",
+      "model": "aura-2-orpheus-en"
+    },
+    "111": {
+      "text": "So track your predictions, and score them later.",
+      "model": "aura-2-orpheus-en"
+    },
+    "112": {
+      "text": "The score is the only mirror you can trust.",
+      "model": "aura-2-orpheus-en"
+    },
+    "113": {
+      "text": "And then there is the pressure of the room.",
+      "model": "aura-2-orpheus-en"
+    },
+    "114": {
+      "text": "In nineteen fifty-one, a man stood on a corner",
+      "model": "aura-2-orpheus-en"
+    },
+    "115": {
+      "text": "and looked up at the sky for fifteen seconds.",
+      "model": "aura-2-orpheus-en"
+    },
+    "116": {
+      "text": "People stopped, and looked up, because he did.",
+      "model": "aura-2-orpheus-en"
+    },
+    "117": {
+      "text": "That is social proof.",
+      "model": "aura-2-orpheus-en"
+    },
+    "118": {
+      "text": "We read a crowd as information.",
+      "model": "aura-2-orpheus-en"
+    },
+    "119": {
+      "text": "It is the same instinct that makes a queue look like quality.",
+      "model": "aura-2-orpheus-en"
+    },
+    "120": {
+      "text": "And it makes the loudest voice in a meeting, the group's idea.",
+      "model": "aura-2-orpheus-en"
+    },
+    "121": {
+      "text": "It is why the popular answer feels true before it sounds true.",
+      "model": "aura-2-orpheus-en"
+    },
+    "122": {
+      "text": "It is why a review count feels like a review.",
+      "model": "aura-2-orpheus-en"
+    },
+    "123": {
+      "text": "Ask: who else saw that, aside from the crowd.",
+      "model": "aura-2-orpheus-en"
+    },
+    "124": {
+      "text": "Does their testimony come from each other, or from the fact?",
+      "model": "aura-2-orpheus-en"
+    },
+    "125": {
+      "text": "Is it information in a number, or an echo?",
+      "model": "aura-2-orpheus-en"
+    },
+    "126": {
+      "text": "Write the answer down, before you look it up.",
+      "model": "aura-2-orpheus-en"
+    },
+    "127": {
+      "text": "So why does the brain keep doing this?",
+      "model": "aura-2-orpheus-en"
+    },
+    "128": {
+      "text": "Because the safe answer used to be the fast answer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "129": {
+      "text": "The berry is ripe: one look is enough.",
+      "model": "aura-2-orpheus-en"
+    },
+    "130": {
+      "text": "The sound is a snake: you do not need to check.",
+      "model": "aura-2-orpheus-en"
+    },
+    "131": {
+      "text": "A shortcut that is right most of the time",
+      "model": "aura-2-orpheus-en"
+    },
+    "132": {
+      "text": "is worth its error rate.",
+      "model": "aura-2-orpheus-en"
+    },
+    "133": {
+      "text": "The biases are what the shortcut sounds like when it is wrong.",
+      "model": "aura-2-orpheus-en"
+    },
+    "134": {
+      "text": "And you do not notice the wrong ones.",
+      "model": "aura-2-orpheus-en"
+    },
+    "135": {
+      "text": "You only remember the times it worked.",
+      "model": "aura-2-orpheus-en"
+    },
+    "136": {
+      "text": "So count the wrong ones, honestly.",
+      "model": "aura-2-orpheus-en"
+    },
+    "137": {
+      "text": "It is not a bug. It is a fast brain in a slow room.",
+      "model": "aura-2-orpheus-en"
+    },
+    "138": {
+      "text": "The world now has numbers, and the brain has not changed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "139": {
+      "text": "The fast answer is not wrong because it is fast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "140": {
+      "text": "It is just fast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "141": {
+      "text": "So what actually helps?",
+      "model": "aura-2-orpheus-en"
+    },
+    "142": {
+      "text": "Not trying harder. That is not a plan.",
+      "model": "aura-2-orpheus-en"
+    },
+    "143": {
+      "text": "First: ask what would change your mind.",
+      "model": "aura-2-orpheus-en"
+    },
+    "144": {
+      "text": "Second: write the question down before the answer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "145": {
+      "text": "Third: ask what would have to be true.",
+      "model": "aura-2-orpheus-en"
+    },
+    "146": {
+      "text": "Fourth: get the price before you hear the first number.",
+      "model": "aura-2-orpheus-en"
+    },
+    "147": {
+      "text": "Fifth: before you decide, assume it failed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "148": {
+      "text": "Explain the failure, then fix the plan.",
+      "model": "aura-2-orpheus-en"
+    },
+    "149": {
+      "text": "Sixth: checklists beat willpower every time.",
+      "model": "aura-2-orpheus-en"
+    },
+    "150": {
+      "text": "And seventh: keep a log, and count your predictions.",
+      "model": "aura-2-orpheus-en"
+    },
+    "151": {
+      "text": "You cannot beat a bias you cannot see.",
+      "model": "aura-2-orpheus-en"
+    },
+    "152": {
+      "text": "You can beat it with a page.",
+      "model": "aura-2-orpheus-en"
+    },
+    "153": {
+      "text": "None of this is about being smarter.",
+      "model": "aura-2-orpheus-en"
+    },
+    "154": {
+      "text": "It is about not trusting your certainty.",
+      "model": "aura-2-orpheus-en"
+    },
+    "155": {
+      "text": "So what is the question behind all seven?",
+      "model": "aura-2-orpheus-en"
+    },
+    "156": {
+      "text": "If your brain is a shortcut machine,",
+      "model": "aura-2-orpheus-en"
+    },
+    "157": {
+      "text": "then what is the real work of thinking?",
+      "model": "aura-2-orpheus-en"
+    },
+    "158": {
+      "text": "It is not having the answer. It is checking it.",
+      "model": "aura-2-orpheus-en"
+    },
+    "159": {
+      "text": "It is not conviction. It is calibration.",
+      "model": "aura-2-orpheus-en"
+    },
+    "160": {
+      "text": "A belief is not a fact.",
+      "model": "aura-2-orpheus-en"
+    },
+    "161": {
+      "text": "A strong feeling of knowing is not the truth either.",
+      "model": "aura-2-orpheus-en"
+    },
+    "162": {
+      "text": "You can hold a belief, and hold it lightly.",
+      "model": "aura-2-orpheus-en"
+    },
+    "163": {
+      "text": "The mind is a good first draft, not a final answer.",
+      "model": "aura-2-orpheus-en"
+    },
+    "164": {
+      "text": "So the next time you are sure,",
+      "model": "aura-2-orpheus-en"
+    },
+    "165": {
+      "text": "ask what else could have been true.",
+      "model": "aura-2-orpheus-en"
+    },
+    "166": {
+      "text": "Ask what you would have done if you were wrong.",
+      "model": "aura-2-orpheus-en"
+    },
+    "167": {
+      "text": "The brain writes quickly, and it does not edit.",
+      "model": "aura-2-orpheus-en"
+    },
+    "168": {
+      "text": "So who checks its work?",
+      "model": "aura-2-orpheus-en"
+    },
+    "01": {
+      "text": "You think your decisions are yours. They were made before you noticed.",
+      "model": "aura-2-orpheus-en"
+    },
+    "02": {
+      "text": "Seven shortcuts run in your head every day.",
+      "model": "aura-2-orpheus-en"
+    },
+    "03": {
+      "text": "You see, none of them is a malfunction.",
+      "model": "aura-2-orpheus-en"
+    },
+    "04": {
+      "text": "They are the price of a brain that had to be fast.",
+      "model": "aura-2-orpheus-en"
+    },
+    "05": {
+      "text": "Start with the way you look for evidence.",
+      "model": "aura-2-orpheus-en"
+    },
+    "06": {
+      "text": "You already believe something. Now you read the news.",
+      "model": "aura-2-orpheus-en"
+    },
+    "07": {
+      "text": "The page that agrees with you feels well written.",
+      "model": "aura-2-orpheus-en"
+    },
+    "08": {
+      "text": "The page that disagrees feels biased.",
+      "model": "aura-2-orpheus-en"
+    },
+    "09": {
+      "text": "That is the first one: confirmation bias.",
+      "model": "aura-2-orpheus-en"
+    }
+  }
+}
