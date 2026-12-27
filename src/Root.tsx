@@ -29,6 +29,8 @@ import { ThreeShort } from "./three/ThreeShort";
 import { THREE_FRAMES } from "./three/timeline";
 import { ImpostorShort } from "./impostor/ImpostorShort";
 import { IMPOSTOR_FRAMES } from "./impostor/timeline";
+import { BiasLong } from "./bias/BiasLong";
+import { BIAS_FRAMES } from "./bias/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -253,6 +255,14 @@ export const RemotionRoot: React.FC = () => {
         id="CashLong"
         component={CashLong}
         durationInFrames={CASH_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="BiasLong"
+        component={BiasLong}
+        durationInFrames={BIAS_FRAMES}
         fps={FPS}
         width={1920}
         height={1080}
