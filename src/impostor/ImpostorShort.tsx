@@ -1,115 +1,284 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Camera, Kinetic } from "../frames";
+import {
+  AbsoluteFill,
+  Img,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { Camera, Kinetic, Paper } from "../frames";
 import { C, easeOut, prog } from "../lib";
 import { Music, Narration } from "../sound";
 import { IMPOSTOR, beat } from "./timeline";
 
 const ANTON = "'Anton', Impact, 'Arial Narrow', 'Liberation Sans', sans-serif";
 
-/** Real photographs from Pixabay and Pexels, one per act of the film. */
+/** Real photographs from Pixabay and Pexels, treated as paper scraps. */
 const PHOTOS = [
   "stock/spot/pexels-image-31746945.jpg",
   "stock/spot/pexels-image-5175347.jpg",
   "stock/spot/pexels-image-6203497.jpg",
   "stock/spot/pixabay-image-4337143.jpg",
+  "stock/spot/pixabay-image-4805541.jpg",
+  "stock/spot/pixabay-image-8111071.jpg",
 ];
 
-/** The photo behind the words, crossfaded and pushed in slowly. */
-const Photos: React.FC = () => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const t = frame / fps;
-  const per = 6;
-  const index = Math.min(PHOTOS.length - 1, Math.floor(t / per));
-  const within = (t % per) / per;
-  const mix = prog(within, 0.8, 1, easeOut);
-  const show = (i: number) => (i === index ? 1 : i === index - 1 ? mix : 0);
+/** The print grain that turns a photograph into a newspaper cutout. */
+const HALFTONE = "radial-gradient(rgba(21,19,15,0.55) 1.2px, transparent 1.4px)";
 
-  return (
-    <AbsoluteFill style={{ background: C.ink }}>
-      {PHOTOS.map((path, i) => {
-        const opacity = show(i);
-        return opacity > 0.01 ? (
-          <Img
-            key={path}
-            src={staticFile(path)}
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-              opacity,
-              transform: `scale(${1.04 + 0.05 * within})`,
-              filter: "grayscale(0.35) contrast(1.08) brightness(0.94)",
-            }}
-          />
-        ) : null;
-      })}
-      {/* the paper band the words sit on, fading into the photograph */}
-      <AbsoluteFill
-        style={{
-          background:
-            "linear-gradient(180deg, rgba(241,235,221,0.97) 0%, rgba(241,235,221,0.93) 34%, rgba(241,235,221,0.35) 52%, rgba(241,235,221,0.05) 66%, rgba(21,19,15,0.35) 100%)",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 690,
-          height: 6,
-          background: C.accent,
-          opacity: 0.85,
-        }}
-      />
-    </AbsoluteFill>
-  );
-};
-
-/** The two cuts: the one you remember making, and the one the room saw. */
-const Cuts: React.FC<{ t: number }> = ({ t }) => {
-  const on = prog(t, beat("12").start, beat("12").start + 0.5, easeOut);
-  const out = 1 - prog(t, beat("16").start, beat("16").start + 0.5);
-  if (on * out < 0.02) {
+/** A photograph taped onto the page: white border, a shadow, a strip of tape. */
+const Snip: React.FC<{
+  src: string;
+  x: number;
+  y: number;
+  w: number;
+  r: number;
+  opacity: number;
+  jitter: number;
+}> = ({ src, x, y, w, r, opacity, jitter }) => {
+  if (opacity <= 0.01) {
     return null;
   }
   return (
     <div
       style={{
         position: "absolute",
-        left: 90,
-        top: 1120,
-        width: 900,
-        opacity: on * out,
+        left: x,
+        top: y,
+        width: w,
+        opacity,
+        rotate: `${r + jitter}deg`,
+        background: "#F7F2E6",
+        padding: 16,
+        paddingBottom: 46,
+        boxShadow: "0 18px 40px rgba(21,19,15,0.28)",
+      }}
+    >
+      <div style={{ position: "relative", width: "100%", height: w * 0.72 }}>
+        <Img
+          src={staticFile(src)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            filter: "grayscale(1) contrast(1.18)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backgroundImage: HALFTONE,
+            backgroundSize: "7px 7px",
+            mixBlendMode: "multiply",
+            opacity: 0.3,
+          }}
+        />
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: "50%",
+          top: -16,
+          width: 96,
+          height: 30,
+          translate: "-50% 0",
+          rotate: "-4deg",
+          background: "rgba(225,74,43,0.55)",
+        }}
+      />
+    </div>
+  );
+};
+
+/** The seventy percent, drawn as a ring with a single accent arc. */
+const Gauge: React.FC<{ on: number; value: number }> = ({ on, value }) => {
+  if (on <= 0.01) {
+    return null;
+  }
+  const r = 190;
+  const ring = 2 * Math.PI * r;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 540 - 230,
+        top: 1000,
+        width: 460,
+        height: 460,
+        opacity: on,
+      }}
+    >
+      <svg viewBox="0 0 460 460" width={460} height={460}>
+        <circle
+          cx={230}
+          cy={230}
+          r={r}
+          fill="none"
+          stroke={C.ink}
+          strokeOpacity={0.12}
+          strokeWidth={34}
+        />
+        <circle
+          cx={230}
+          cy={230}
+          r={r}
+          fill="none"
+          stroke={C.accent}
+          strokeWidth={34}
+          strokeLinecap="round"
+          strokeDasharray={`${(ring * value) / 100} ${ring}`}
+          transform="rotate(-90 230 230)"
+        />
+      </svg>
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          fontFamily: ANTON,
+          fontSize: 150,
+          letterSpacing: -2,
+          color: C.ink,
+        }}
+      >
+        {Math.round(value)}%
+      </div>
+    </div>
+  );
+};
+
+/** Outside against inside: a photo on the left, the drafts on the right. */
+const Split: React.FC<{ on: number; src: string }> = ({ on, src }) => {
+  if (on <= 0.01) {
+    return null;
+  }
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 70,
+        top: 980,
+        width: 940,
+        opacity: on,
+      }}
+    >
+      <div style={{ display: "flex", gap: 30 }}>
+        <div style={{ width: 450 }}>
+          <div
+            style={{
+              fontFamily: ANTON,
+              fontSize: 40,
+              letterSpacing: 2,
+              color: C.ink,
+              opacity: 0.65,
+              marginBottom: 14,
+            }}
+          >
+            WHAT THEY SEE
+          </div>
+          <div style={{ position: "relative", height: 300 }}>
+            <Img
+              src={staticFile(src)}
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                filter: "grayscale(1) contrast(1.15)",
+              }}
+            />
+            <div
+              style={{
+                position: "absolute",
+                inset: 0,
+                backgroundImage: HALFTONE,
+                backgroundSize: "7px 7px",
+                mixBlendMode: "multiply",
+                opacity: 0.3,
+              }}
+            />
+          </div>
+        </div>
+        <div style={{ width: 440 }}>
+          <div
+            style={{
+              fontFamily: ANTON,
+              fontSize: 40,
+              letterSpacing: 2,
+              color: C.accent,
+              marginBottom: 14,
+            }}
+          >
+            WHAT YOU SEE
+          </div>
+          <div
+            style={{
+              height: 300,
+              border: `5px dashed ${C.ink}`,
+              opacity: 0.75,
+              padding: 20,
+            }}
+          >
+            {[0, 1, 2, 3, 4, 5].map((i) => (
+              <div
+                key={i}
+                style={{
+                  height: 14,
+                  marginBottom: 22,
+                  width: `${65 + ((i * 37) % 35)}%`,
+                  background: C.ink,
+                  opacity: 0.25 + 0.08 * i,
+                }}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/** The two cuts the film keeps coming back to. */
+const Cuts: React.FC<{ on: number }> = ({ on }) => {
+  if (on <= 0.01) {
+    return null;
+  }
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 80,
+        top: 1380,
+        width: 920,
+        opacity: on,
         fontFamily: ANTON,
       }}
     >
       {[
-        { label: "YOUR ROUGH CUT", width: 900, colour: C.ink, alpha: 0.25 },
-        { label: "THEIR FINAL CUT", width: 620, colour: C.accent, alpha: 0.9 },
-      ].map((row, i) => (
-        <div key={row.label} style={{ marginBottom: 44 }}>
+        { label: "YOUR ROUGH CUT", width: 920, colour: C.ink, alpha: 0.22 },
+        { label: "THEIR FINAL CUT", width: 610, colour: C.accent, alpha: 0.95 },
+      ].map((row) => (
+        <div key={row.label} style={{ marginBottom: 34 }}>
           <div
             style={{
               fontSize: 40,
               letterSpacing: 2,
               color: C.ink,
-              opacity: 0.6,
+              opacity: 0.62,
             }}
           >
             {row.label}
           </div>
           <div
             style={{
-              marginTop: 14,
-              height: 54,
+              marginTop: 12,
+              height: 52,
               width: row.width,
               background: row.colour,
               opacity: row.alpha,
-              borderRadius: 14,
+              borderRadius: 12,
             }}
           />
         </div>
@@ -118,17 +287,75 @@ const Cuts: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
+const inWindow = (t: number, from: string, to: string) =>
+  prog(t, beat(from).start, beat(from).start + 0.5, easeOut) *
+  (1 - prog(t, beat(to).start, beat(to).start + 0.5));
+
 export const ImpostorShort: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
 
+  // handmade motion: transforms step at eight frames a second
+  const q = Math.floor(t * 8) / 8;
+  const jitter = ((q * 37) % 3) * 0.4 - 0.6;
+
+  const gaugeOn = inWindow(t, "07", "10");
+  const splitOn = inWindow(t, "11", "13");
+  const cutsOn = inWindow(t, "13", "16");
+
   return (
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
-      <Photos />
+      <Paper />
+
+      {/* photographs, taped on diagonally, stepping like stop motion */}
+      <Snip
+        src={PHOTOS[0]}
+        x={70}
+        y={930}
+        w={430}
+        r={-4}
+        opacity={inWindow(t, "01", "05")}
+        jitter={jitter}
+      />
+      <Snip
+        src={PHOTOS[1]}
+        x={540}
+        y={1010}
+        w={410}
+        r={3.5}
+        opacity={inWindow(t, "04", "07")}
+        jitter={-jitter}
+      />
+      <Snip
+        src={PHOTOS[4]}
+        x={520}
+        y={1040}
+        w={420}
+        r={-2}
+        opacity={inWindow(t, "16", "20")}
+        jitter={jitter}
+      />
+
+      <Gauge
+        on={gaugeOn}
+        value={70 * prog(t, beat("07").start, beat("07").start + 1.1, easeOut)}
+      />
+      <Split on={splitOn} src={PHOTOS[2]} />
+      <Cuts on={cutsOn} />
+
       <Camera>
-        <Cuts t={t} />
+        <Snip
+          src={PHOTOS[5]}
+          x={110}
+          y={1010}
+          w={380}
+          r={5}
+          opacity={inWindow(t, "13", "17") * 0.95}
+          jitter={-jitter}
+        />
       </Camera>
+
       <Kinetic lines={IMPOSTOR} />
       <Music />
       <Narration src="voice/impostor/narration.mp3" />
