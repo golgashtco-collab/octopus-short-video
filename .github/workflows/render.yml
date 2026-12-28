@@ -201,6 +201,39 @@ jobs:
           stills MarginLong margin src/margin/narration.json 14,29,39,48,57,78,84,95,110,128,145,168 src/margin
           stills CashLong cash src/cash/narration.json 08,34,50,62,75,94,110,120,133,150,160,168 src/cash
 
+      - name: Render a thumbnail for each new episode
+        run: |
+          mkdir -p thumbnails
+          before="${{ github.event.before }}"
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${before}^{commit}" 2>/dev/null; then
+            if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then before="HEAD~1"; else before=""; fi
+          fi
+          force=0
+          if [ -z "$before" ]; then
+            force=1
+          elif git diff --name-only "$before" HEAD -- src/lib.ts src/frames.tsx src/long src/sound.tsx src/timeline.ts | grep -q .; then
+            force=1
+          fi
+          need() { if [ -z "$before" ]; then return 0; fi; git diff --name-only "$before" HEAD -- "$1" | grep -q .; }
+          thumb() {
+            comp="$1"
+            name="$2"
+            narr="$3"
+            beats="$4"
+            dir="$5"
+            if [ "$force" = "1" ] || need "$dir" || [ ! -f "thumbnails/$name.jpg" ]; then
+              f=$(node scripts/still-frames.mjs "$narr" "$beats" | head -1)
+              npx remotion still "$comp" "thumbnails/$name.jpg" --frame="$f" --image-format=jpeg --quality=92
+            fi
+          }
+          thumb BiasLong bias-long src/bias/narration.json 57 src/bias
+          thumb ImpostorShort impostor-short src/impostor/narration.json 09 src/impostor
+          thumb ThreeShort three-short src/three/narration.json 10 src/three
+          thumb SpotShort spot-short src/spot/narration.json 09 src/spot
+          thumb NineShort nine-short src/nine/narration.json 10 src/nine
+          thumb DecoyShort decoy-short src/decoy/narration.json 10 src/decoy
+          thumb CashLong cash-long src/cash/narration.json 57 src/cash
+
       - name: Render the channel logo and banner
         run: |
           mkdir -p brand
@@ -265,6 +298,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json src/three/narration.json src/impostor/narration.json src/bias/narration.json stills brand public/stock
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json src/three/narration.json src/impostor/narration.json src/bias/narration.json stills brand public/stock thumbnails
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push
