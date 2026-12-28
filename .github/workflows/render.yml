@@ -79,8 +79,11 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          if [ ! -d public/stock/card ]; then
+          if [ ! -f public/stock/card/image-4.jpg ]; then
             node scripts/fetch-stock.mjs card image "credit card payment|wallet cash money|shopping bag sale|cash register receipt" 1 || true
+          fi
+          if [ ! -f public/stock/bias/image-4.jpg ]; then
+            node scripts/fetch-stock.mjs bias image "brain thinking silhouette|decision crossroads sign|newspaper stack|anchor boat|receipt paper|people crowd street" 1 || true
           fi
 
       - name: Generate an image for the new episode

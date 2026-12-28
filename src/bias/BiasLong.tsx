@@ -18,8 +18,6 @@ const PHOTOS = [
   "stock/bias/image-2.jpg",
   "stock/bias/image-3.jpg",
   "stock/bias/image-4.jpg",
-  "stock/bias/image-5.jpg",
-  "stock/bias/image-6.jpg",
 ];
 
 const HALFTONE = "radial-gradient(rgba(21,19,15,0.55) 1.2px, transparent 1.4px)";
