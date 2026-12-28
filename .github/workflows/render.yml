@@ -226,7 +226,7 @@ jobs:
             dir="$5"
             if [ "$force" = "1" ] || need "$dir" || [ ! -f "thumbnails/$name.jpg" ]; then
               f=$(node scripts/still-frames.mjs "$narr" "$beats" | head -1)
-              npx remotion still "$comp" "thumbnails/$name.jpg" --frame="$f" --image-format=jpeg --quality=92
+              npx remotion still "$comp" "thumbnails/$name.jpg" --frame="$f" --image-format=jpeg --jpeg-quality=92
             fi
           }
           thumb BiasLong bias-long src/bias/narration.json 57 src/bias
