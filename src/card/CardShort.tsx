@@ -166,13 +166,13 @@ export const CardShort: React.FC = () => {
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
       <Paper />
 
-      <Snip src={PHOTOS[0]} x={110} y={960} w={420} r={-3} opacity={win(t, "01", "05")} />
-      <Snip src={PHOTOS[1]} x={540} y={1040} w={400} r={4} opacity={win(t, "05", "10")} />
-      <Snip src={PHOTOS[2]} x={120} y={1020} w={400} r={3} opacity={win(t, "11", "16")} />
-      <Snip src={PHOTOS[3]} x={540} y={980} w={420} r={-4} opacity={win(t, "16", "20")} />
+      <Snip src={PHOTOS[0]} x={110} y={960} w={420} r={-3} opacity={win(t, "01", "06")} />
+      <Snip src={PHOTOS[1]} x={540} y={1040} w={400} r={4} opacity={win(t, "05", "11")} />
+      <Snip src={PHOTOS[2]} x={120} y={1020} w={400} r={3} opacity={win(t, "10", "16")} />
+      <Snip src={PHOTOS[3]} x={540} y={980} w={420} r={-4} opacity={win(t, "15", "20")} />
 
-      <Bars on={win(t, "03", "07")} />
-      <TwoX on={win(t, "07", "10")} />
+      <Bars on={win(t, "03", "08")} />
+      <TwoX on={win(t, "07", "11")} />
       <List on={win(t, "12", "16")} />
 
       <Camera>

@@ -233,7 +233,7 @@ jobs:
             fi
           }
           thumb BiasLong bias-long src/bias/narration.json 57 src/bias
-          thumb CardShort card-short src/card/narration.json 10 src/card
+          thumb CardShort card-short src/card/narration.json 08 src/card
           thumb ImpostorShort impostor-short src/impostor/narration.json 09 src/impostor
           thumb ThreeShort three-short src/three/narration.json 10 src/three
           thumb SpotShort spot-short src/spot/narration.json 09 src/spot
