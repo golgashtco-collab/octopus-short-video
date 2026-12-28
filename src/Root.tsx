@@ -33,6 +33,8 @@ import { BiasLong } from "./bias/BiasLong";
 import { BIAS_FRAMES } from "./bias/timeline";
 import { CardShort } from "./card/CardShort";
 import { CARD_FRAMES } from "./card/timeline";
+import { PhoneShort } from "./phone/PhoneShort";
+import { PHONE_FRAMES } from "./phone/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -185,6 +187,14 @@ export const RemotionRoot: React.FC = () => {
         id="CardShort"
         component={CardShort}
         durationInFrames={CARD_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="PhoneShort"
+        component={PhoneShort}
+        durationInFrames={PHONE_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

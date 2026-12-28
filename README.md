@@ -35,6 +35,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۶ | چرا حس می‌کنی سرِ کاری / why you feel like a fraud (short, impostor phenomenon) | [`video/impostor-short.mp4`](video/impostor-short.mp4) | `ImpostorShort` | `stills/impostor-*.png` |
 | ۲۷ | مغزت هر روز به تو دروغ می‌گوید / seven shortcuts your brain takes (long film, 16:9, cognitive biases) | [`video/bias-long.mp4`](video/bias-long.mp4) | `BiasLong` | `stills/bias-*.png` |
 | ۲۸ | با کارت بیشتر خرج می‌کنی تا با پول نقد / why a card spends more than cash (short, pain of paying) | [`video/card-short.mp4`](video/card-short.mp4) | `CardShort` | `stills/card-*.png` |
+| ۲۹ | چرا بی‌دلیل گوشی‌ات را چک می‌کنی / why you check your phone for no reason (short, variable reward) | [`video/phone-short.mp4`](video/phone-short.mp4) | `PhoneShort` | `stills/phone-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -2046,6 +2047,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/card/narration.json` — روایت قسمت ۲۸ (۲۰ ضربه، شورت عمودی)
 - `src/card/timeline.ts` — مدت و ضربه‌های قسمت ۲۸
 - `src/card/CardShort.tsx` — کامپوزیشن قسمت ۲۸: چهار عکس هم‌موضوع + نوارهای درد پرداخت، «۲×» و کارت «−۱ PAIN»
+- `src/phone/narration.json` — روایت قسمت ۲۹ (۲۰ ضربه، شورت عمودی)
+- `src/phone/timeline.ts` — مدت و ضربه‌های قسمت ۲۹
+- `src/phone/PhoneShort.tsx` — کامپوزیشن قسمت ۲۹: عکس تازه در هر ضربه، ده‌خانه‌ی «سه می‌دهد هفت نمی‌دهد»، نمودار دوپامین، «۹۶×» و کارت «NO BADGE · NO BUZZ» با پانچ‌این روی ضربه‌ی چرخش
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -2057,7 +2061,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `scripts/generate-image.mjs` — ساخت تصویر از متن با Worker کلادفلر (`FREE_IMAGE_API_URL` و `FREE_IMAGE_API_KEY`)، یا Gemini، یا OpenAI
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2086,8 +2090,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/impostor/` — روایت یکسره (۲۰ خط) قسمت ۲۶
 - `public/voice/bias/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۷
 - `public/voice/card/` — روایت یکسره (۲۰ خط) قسمت ۲۸
+- `public/voice/phone/` — روایت یکسره (۲۰ خط) قسمت ۲۹
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine.
