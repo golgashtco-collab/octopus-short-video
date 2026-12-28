@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const [episode, kind, query, countArg] = process.argv.slice(2);
-const count = Math.min(Number(countArg) || 3, 8);
+const count = Math.min(Math.max(Number(countArg) || 3, 3), 8);
 const PIXABAY = process.env.PIXABAY_API_KEY;
 const PEXELS = process.env.PEXELS_API_KEY;
 
