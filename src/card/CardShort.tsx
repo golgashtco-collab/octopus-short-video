@@ -161,6 +161,7 @@ export const CardShort: React.FC = () => {
 
   const q = Math.floor(t * 8) / 8;
   const jitter = ((q * 41) % 3) * 0.35 - 0.5;
+  void jitter;
 
   return (
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
