@@ -78,8 +78,8 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          if [ ! -d public/stock/spot ]; then
-            node scripts/fetch-stock.mjs spot image "spotlight shadow person" 3 || true
+          if [ ! -d public/stock/bias ]; then
+            node scripts/fetch-stock.mjs bias image "brain thinking silhouette|decision crossroads sign|newspaper stack|anchor boat|receipt paper|people crowd street" 1 || true
           fi
 
       - name: Generate an image for the new episode

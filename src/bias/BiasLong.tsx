@@ -14,12 +14,12 @@ import { BIAS_LONG, BIAS_SECONDS, CHAPTER_BIAS_TITLES, chapterBiasOf } from "./t
 const ANTON = "'Anton', Impact, 'Arial Narrow', 'Liberation Sans', sans-serif";
 
 const PHOTOS = [
-  "stock/spot/pexels-image-31746945.jpg",
-  "stock/spot/pexels-image-5175347.jpg",
-  "stock/spot/pexels-image-6203497.jpg",
-  "stock/spot/pixabay-image-4337143.jpg",
-  "stock/spot/pixabay-image-4805541.jpg",
-  "stock/spot/pixabay-image-8111071.jpg",
+  "stock/bias/image-1.jpg",
+  "stock/bias/image-2.jpg",
+  "stock/bias/image-3.jpg",
+  "stock/bias/image-4.jpg",
+  "stock/bias/image-5.jpg",
+  "stock/bias/image-6.jpg",
 ];
 
 const HALFTONE = "radial-gradient(rgba(21,19,15,0.55) 1.2px, transparent 1.4px)";

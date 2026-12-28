@@ -34,30 +34,38 @@ const save = async (url, name) => {
   return path.relative(process.cwd(), file);
 };
 
+const queries = query.split("|").map((q) => q.trim()).filter(Boolean);
+let fileIndex = fs.existsSync(outDir)
+  ? fs.readdirSync(outDir).length
+  : 0;
+
 const pixabay = async () => {
   if (!PIXABAY) {
     console.warn("PIXABAY_API_KEY is not set, skipping Pixabay.");
     return;
   }
-  const base =
-    kind === "video"
-      ? "https://pixabay.com/api/videos/"
-      : "https://pixabay.com/api/";
-  const url = `${base}?key=${PIXABAY}&q=${encodeURIComponent(query)}&per_page=${count}`;
-  const data = await (await fetch(url)).json();
-  for (const hit of (data.hits ?? []).slice(0, count)) {
-    const source =
+  for (const q of queries) {
+    const base =
       kind === "video"
-        ? hit.videos?.medium?.url || hit.videos?.small?.url
-        : hit.largeImageURL || hit.webformatURL;
-    if (!source) {
-      continue;
+        ? "https://pixabay.com/api/videos/"
+        : "https://pixabay.com/api/";
+    const url = `${base}?key=${PIXABAY}&q=${encodeURIComponent(q)}&per_page=${count}`;
+    const data = await (await fetch(url)).json();
+    for (const hit of (data.hits ?? []).slice(0, count)) {
+      const source =
+        kind === "video"
+          ? hit.videos?.medium?.url || hit.videos?.small?.url
+          : hit.largeImageURL || hit.webformatURL;
+      if (!source) {
+        continue;
+      }
+      const ext = kind === "video" ? "mp4" : "jpg";
+      fileIndex += 1;
+      const name = `${kind}-${fileIndex}.${ext}`;
+      const file = await save(source, name);
+      credits[name] = { source: "Pixabay", page: hit.pageURL, query: q };
+      console.log(file);
     }
-    const ext = kind === "video" ? "mp4" : "jpg";
-    const name = `pixabay-${kind}-${hit.id}.${ext}`;
-    const file = await save(source, name);
-    credits[name] = { source: "Pixabay", page: hit.pageURL, query };
-    console.log(file);
   }
 };
 
@@ -66,28 +74,29 @@ const pexels = async () => {
     console.warn("PEXELS_API_KEY is not set, skipping Pexels.");
     return;
   }
-  const url =
-    kind === "video"
-      ? `https://api.pexels.com/videos/search?query=${encodeURIComponent(query)}&per_page=${count}`
-      : `https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&per_page=${count}`;
-  const response = await fetch(url, {
-    headers: { Authorization: PEXELS },
-  });
-  const data = await response.json();
-  for (const hit of (data.photos ?? data.videos ?? []).slice(0, count)) {
-    const source =
-      hit.src?.large2x ||
-      hit.src?.large ||
-      hit.video_files?.find((f) => f.quality === "hd")?.link ||
-      hit.video_files?.[0]?.link;
-    if (!source) {
-      continue;
+  for (const q of queries) {
+    const url =
+      kind === "video"
+        ? `https://api.pexels.com/videos/search?query=${encodeURIComponent(q)}&per_page=${count}`
+        : `https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&per_page=${count}`;
+    const response = await fetch(url, { headers: { Authorization: PEXELS } });
+    const data = await response.json();
+    for (const hit of (data.photos ?? data.videos ?? []).slice(0, count)) {
+      const source =
+        hit.src?.large2x ||
+        hit.src?.large ||
+        hit.video_files?.find((f) => f.quality === "hd")?.link ||
+        hit.video_files?.[0]?.link;
+      if (!source) {
+        continue;
+      }
+      const ext = kind === "video" ? "mp4" : "jpg";
+      fileIndex += 1;
+      const name = `${kind}-${fileIndex}.${ext}`;
+      const file = await save(source, name);
+      credits[name] = { source: "Pexels", page: hit.url, query: q };
+      console.log(file);
     }
-    const ext = kind === "video" ? "mp4" : "jpg";
-    const name = `pexels-${kind}-${hit.id}.${ext}`;
-    const file = await save(source, name);
-    credits[name] = { source: "Pexels", page: hit.url, query };
-    console.log(file);
   }
 };
 
