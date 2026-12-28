@@ -31,6 +31,8 @@ import { ImpostorShort } from "./impostor/ImpostorShort";
 import { IMPOSTOR_FRAMES } from "./impostor/timeline";
 import { BiasLong } from "./bias/BiasLong";
 import { BIAS_FRAMES } from "./bias/timeline";
+import { CardShort } from "./card/CardShort";
+import { CARD_FRAMES } from "./card/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -175,6 +177,14 @@ export const RemotionRoot: React.FC = () => {
         id="ImpostorShort"
         component={ImpostorShort}
         durationInFrames={IMPOSTOR_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="CardShort"
+        component={CardShort}
+        durationInFrames={CARD_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
