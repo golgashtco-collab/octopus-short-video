@@ -1,0 +1,122 @@
+{
+  "image-1.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/credit-cards-denim-jeans-blue-jeans-1583534/",
+    "query": "credit card payment"
+  },
+  "image-2.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/wallet-cash-pocket-credit-card-1013789/",
+    "query": "credit card payment"
+  },
+  "image-3.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/credit-card-withdrawal-calculate-1369111/",
+    "query": "credit card payment"
+  },
+  "image-4.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/wallet-cash-pocket-credit-card-1013789/",
+    "query": "wallet cash money"
+  },
+  "image-5.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/money-card-pocket-concept-idea-256281/",
+    "query": "wallet cash money"
+  },
+  "image-6.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/rupees-banknotes-india-pay-587271/",
+    "query": "wallet cash money"
+  },
+  "image-7.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/happy-holidays-woman-shopping-3040029/",
+    "query": "shopping bag sale"
+  },
+  "image-8.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+    "query": "shopping bag sale"
+  },
+  "image-9.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/shopping-bags-man-satisfied-8042865/",
+    "query": "shopping bag sale"
+  },
+  "image-10.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/register-cash-register-modern-23666/",
+    "query": "cash register receipt"
+  },
+  "image-11.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/cash-register-printer-receipt-store-5610295/",
+    "query": "cash register receipt"
+  },
+  "image-12.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/cash-in-white-male-3d-model-1874748/",
+    "query": "cash register receipt"
+  },
+  "image-13.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-pressings-on-the-payment-terminal-keypad-5239804/",
+    "query": "credit card payment"
+  },
+  "image-14.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-handing-bank-card-to-another-person-5242822/",
+    "query": "credit card payment"
+  },
+  "image-15.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
+    "query": "credit card payment"
+  },
+  "image-16.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-photograph-of-a-wallet-on-top-of-dollar-bills-4430243/",
+    "query": "wallet cash money"
+  },
+  "image-17.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/crop-man-getting-dollars-from-wallet-4386433/",
+    "query": "wallet cash money"
+  },
+  "image-18.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/leather-wallet-with-euro-banknotes-and-plant-30423876/",
+    "query": "wallet cash money"
+  },
+  "image-19.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/shopping-bags-on-the-floor-5926458/",
+    "query": "shopping bag sale"
+  },
+  "image-20.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/shopping-bags-on-the-floor-5926443/",
+    "query": "shopping bag sale"
+  },
+  "image-21.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/red-tags-with-colorful-paper-bags-7987752/",
+    "query": "shopping bag sale"
+  },
+  "image-22.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-of-a-till-printing-the-receipt-19224085/",
+    "query": "cash register receipt"
+  },
+  "image-23.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-of-a-receipt-14647295/",
+    "query": "cash register receipt"
+  },
+  "image-24.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/paper-money-and-bills-on-white-surface-7680337/",
+    "query": "cash register receipt"
+  }
+}

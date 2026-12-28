@@ -1,22 +1,201 @@
 [
-  {"id":"01","start":0,"end":0,"text":"You spend more with a card than with cash. Same money, same you.","screen":["A CARD SPENDS","MORE THAN *CASH*"]},
-  {"id":"02","start":0,"end":0,"text":"And you do not feel it happen.","screen":["YOU DO NOT","*FEEL* IT"]},
-  {"id":"03","start":0,"end":0,"text":"You see, paying hurts. Even a small payment.","screen":["PAYING *HURTS*"]},
-  {"id":"04","start":0,"end":0,"text":"Cash is a real loss, right now, in your hand.","screen":["RIGHT NOW,","IN YOUR *HAND*"]},
-  {"id":"05","start":0,"end":0,"text":"A card is a promise to lose it later.","screen":["A *PROMISE*","TO LOSE IT LATER"]},
-  {"id":"06","start":0,"end":0,"text":"The pain is delayed, and delayed pain is quieter.","screen":["DELAYED PAIN","IS *QUIETER*"]},
-  {"id":"07","start":0,"end":0,"text":"In one experiment, people were willing to pay twice as much with a card.","screen":["THEY PAID TWICE","AS *MUCH*"]},
-  {"id":"08","start":0,"end":0,"text":"Twice, for the same item.","screen":["*TWICE*","SAME ITEM"]},
-  {"id":"09","start":0,"end":0,"text":"It has a name: the pain of paying.","screen":["THE *PAIN*","OF PAYING"]},
-  {"id":"10","start":0,"end":0,"text":"Here's the twist.","screen":["HERE'S THE","*TWIST*"]},
-  {"id":"11","start":0,"end":0,"text":"It is not the money. It is the moment of payment.","screen":["NOT THE MONEY.","THE *MOMENT*"]},
-  {"id":"12","start":0,"end":0,"text":"Make the payment invisible, and the spending grows.","screen":["INVISIBLE PAYMENT,","*MORE* SPENDING"]},
-  {"id":"13","start":0,"end":0,"text":"One-click checkout. A saved card. A prepaid card. A watch.","screen":["ONE CLICK, SAVED","CARD, *WATCH*"]},
-  {"id":"14","start":0,"end":0,"text":"Each one removes one moment of pain.","screen":["EACH REMOVES","ONE *MOMENT*"]},
-  {"id":"15","start":0,"end":0,"text":"And the bill arrives after the thing is gone.","screen":["THE BILL ARRIVES","*AFTER*"]},
-  {"id":"16","start":0,"end":0,"text":"So you are not weak. You are built for a payment you can feel.","screen":["YOU ARE BUILT","FOR A *PAIN* YOU FEEL"]},
-  {"id":"17","start":0,"end":0,"text":"Try cash for one week, only for the things you buy on impulse.","screen":["ONE WEEK IN","*CASH*"]},
-  {"id":"18","start":0,"end":0,"text":"Or make the bill visible: a note, an alarm, a number on the screen.","screen":["MAKE THE BILL","*VISIBLE*"]},
-  {"id":"19","start":0,"end":0,"text":"The pain is a feature. Do not let them hide it.","screen":["THE PAIN IS","A *FEATURE*"]},
-  {"id":"20","start":0,"end":0,"text":"So where else did the price get hidden from you?","screen":["WHERE WAS THE","PRICE *HIDDEN*"]}
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.07,
+    "text": "You spend more with a card than with cash. Same money, same you.",
+    "screen": [
+      "A CARD SPENDS",
+      "MORE THAN *CASH*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.19,
+    "end": 4.37,
+    "text": "And you do not feel it happen.",
+    "screen": [
+      "YOU DO NOT",
+      "*FEEL* IT"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 4.49,
+    "end": 6.99,
+    "text": "You see, paying hurts. Even a small payment.",
+    "screen": [
+      "PAYING *HURTS*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 7.11,
+    "end": 9.27,
+    "text": "Cash is a real loss, right now, in your hand.",
+    "screen": [
+      "RIGHT NOW,",
+      "IN YOUR *HAND*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 9.39,
+    "end": 11.19,
+    "text": "A card is a promise to lose it later.",
+    "screen": [
+      "A *PROMISE*",
+      "TO LOSE IT LATER"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 11.69,
+    "end": 13.99,
+    "text": "The pain is delayed, and delayed pain is quieter.",
+    "screen": [
+      "DELAYED PAIN",
+      "IS *QUIETER*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 14.11,
+    "end": 17.09,
+    "text": "In one experiment, people were willing to pay twice as much with a card.",
+    "screen": [
+      "THEY PAID TWICE",
+      "AS *MUCH*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 17.21,
+    "end": 18.19,
+    "text": "Twice, for the same item.",
+    "screen": [
+      "*TWICE*",
+      "SAME ITEM"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 18.31,
+    "end": 20.45,
+    "text": "It has a name: the pain of paying.",
+    "screen": [
+      "THE *PAIN*",
+      "OF PAYING"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 21.45,
+    "end": 22.15,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 22.27,
+    "end": 24.79,
+    "text": "It is not the money. It is the moment of payment.",
+    "screen": [
+      "NOT THE MONEY.",
+      "THE *MOMENT*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 24.91,
+    "end": 28.49,
+    "text": "Make the payment invisible, and the spending grows.",
+    "screen": [
+      "INVISIBLE PAYMENT,",
+      "*MORE* SPENDING"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 28.61,
+    "end": 33.46,
+    "text": "One-click checkout. A saved card. A prepaid card. A watch.",
+    "screen": [
+      "ONE CLICK, SAVED",
+      "CARD, *WATCH*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 33.58,
+    "end": 35.81,
+    "text": "Each one removes one moment of pain.",
+    "screen": [
+      "EACH REMOVES",
+      "ONE *MOMENT*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 35.93,
+    "end": 37.87,
+    "text": "And the bill arrives after the thing is gone.",
+    "screen": [
+      "THE BILL ARRIVES",
+      "*AFTER*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 37.99,
+    "end": 40.39,
+    "text": "So you are not weak. You are built for a payment you can feel.",
+    "screen": [
+      "YOU ARE BUILT",
+      "FOR A *PAIN* YOU FEEL"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 40.51,
+    "end": 43.65,
+    "text": "Try cash for one week, only for the things you buy on impulse.",
+    "screen": [
+      "ONE WEEK IN",
+      "*CASH*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 43.77,
+    "end": 49.15,
+    "text": "Or make the bill visible: a note, an alarm, a number on the screen.",
+    "screen": [
+      "MAKE THE BILL",
+      "*VISIBLE*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 49.27,
+    "end": 51.84,
+    "text": "The pain is a feature. Do not let them hide it.",
+    "screen": [
+      "THE PAIN IS",
+      "A *FEATURE*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 52.64,
+    "end": 54.37,
+    "text": "So where else did the price get hidden from you?",
+    "screen": [
+      "WHERE WAS THE",
+      "PRICE *HIDDEN*"
+    ]
+  }
 ]
