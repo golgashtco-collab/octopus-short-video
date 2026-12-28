@@ -1,22 +1,201 @@
 [
-  {"id":"01","start":0,"end":0,"text":"Your phone is not the problem. The reward is.","screen":["NOT THE PHONE.","THE *REWARD*"]},
-  {"id":"02","start":0,"end":0,"text":"Your brain is not hooked on the screen. It is hooked on when the screen pays.","screen":["Hooked on WHEN","IT *PAYS*"]},
-  {"id":"03","start":0,"end":0,"text":"You see, rewards that come at random are the strongest ones.","screen":["RANDOM REWARDS","ARE THE *STRONGEST*"]},
-  {"id":"04","start":0,"end":0,"text":"Skinner found it with pigeons: peck, sometimes food, sometimes nothing.","screen":["PECK. SOMETIMES","*FOOD*"]},
-  {"id":"05","start":0,"end":0,"text":"They pecked faster when the food was random.","screen":["*FASTER* WHEN","IT WAS RANDOM"]},
-  {"id":"06","start":0,"end":0,"text":"That is a variable ratio schedule.","screen":["A *VARIABLE*","RATIO SCHEDULE"]},
-  {"id":"07","start":0,"end":0,"text":"It is the same schedule as a slot machine.","screen":["THE SAME AS A","*SLOT* MACHINE"]},
-  {"id":"08","start":0,"end":0,"text":"Here's the twist.","screen":["HERE'S THE","*TWIST*"]},
-  {"id":"09","start":0,"end":0,"text":"Your phone never pays every time. It pays sometimes.","screen":["IT PAYS","*SOMETIMES*"]},
-  {"id":"10","start":0,"end":0,"text":"A message. Nothing. A like. Nothing. A message.","screen":["MESSAGE. NOTHING.","A *LIKE*. NOTHING"]},
-  {"id":"11","start":0,"end":0,"text":"The random ones keep you checking.","screen":["THE *RANDOM* ONES","KEEP YOU CHECKING"]},
-  {"id":"12","start":0,"end":0,"text":"Dopamine is not pleasure. It is anticipation.","screen":["NOT PLEASURE.","*ANTICIPATION*"]},
-  {"id":"13","start":0,"end":0,"text":"It fires before the reward, not after.","screen":["IT FIRES *BEFORE*"]},
-  {"id":"14","start":0,"end":0,"text":"So the checking is the reward.","screen":["THE *CHECKING*","IS THE REWARD"]},
-  {"id":"15","start":0,"end":0,"text":"In one survey, people checked their phones ninety-six times a day.","screen":["96 TIMES","A *DAY*"]},
-  {"id":"16","start":0,"end":0,"text":"That is once every ten waking minutes.","screen":["EVERY *10*","WAKING MINUTES"]},
-  {"id":"17","start":0,"end":0,"text":"Not because something happened. Because something might.","screen":["BECAUSE IT","*MIGHT*"]},
-  {"id":"18","start":0,"end":0,"text":"So turn the random off: no badge, no buzz, batch the checks.","screen":["NO *BADGE*","NO BUZZ"]},
-  {"id":"19","start":0,"end":0,"text":"You cannot beat a slot machine with willpower.","screen":["NOT WITH","*WILLPOWER*"]},
-  {"id":"20","start":0,"end":0,"text":"You change the machine.","screen":["CHANGE THE","*MACHINE*"]}
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.9,
+    "text": "Your phone is not the problem. The reward is.",
+    "screen": [
+      "NOT THE PHONE.",
+      "THE *REWARD*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.02,
+    "end": 7.48,
+    "text": "Your brain is not hooked on the screen. It is hooked on when the screen pays.",
+    "screen": [
+      "Hooked on WHEN",
+      "IT *PAYS*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 7.6,
+    "end": 10.17,
+    "text": "You see, rewards that come at random are the strongest ones.",
+    "screen": [
+      "RANDOM REWARDS",
+      "ARE THE *STRONGEST*"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 10.29,
+    "end": 14.87,
+    "text": "Skinner found it with pigeons: peck, sometimes food, sometimes nothing.",
+    "screen": [
+      "PECK. SOMETIMES",
+      "*FOOD*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 14.99,
+    "end": 16.96,
+    "text": "They pecked faster when the food was random.",
+    "screen": [
+      "*FASTER* WHEN",
+      "IT WAS RANDOM"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 17.46,
+    "end": 19.24,
+    "text": "That is a variable ratio schedule.",
+    "screen": [
+      "A *VARIABLE*",
+      "RATIO SCHEDULE"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 19.36,
+    "end": 21.64,
+    "text": "It is the same schedule as a slot machine.",
+    "screen": [
+      "THE SAME AS A",
+      "*SLOT* MACHINE"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 21.76,
+    "end": 22.53,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 22.65,
+    "end": 25.77,
+    "text": "Your phone never pays every time. It pays sometimes.",
+    "screen": [
+      "IT PAYS",
+      "*SOMETIMES*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 26.77,
+    "end": 30.78,
+    "text": "A message. Nothing. A like. Nothing. A message.",
+    "screen": [
+      "MESSAGE. NOTHING.",
+      "A *LIKE*. NOTHING"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 30.9,
+    "end": 32.41,
+    "text": "The random ones keep you checking.",
+    "screen": [
+      "THE *RANDOM* ONES",
+      "KEEP YOU CHECKING"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.53,
+    "end": 35.24,
+    "text": "Dopamine is not pleasure. It is anticipation.",
+    "screen": [
+      "NOT PLEASURE.",
+      "*ANTICIPATION*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 35.36,
+    "end": 37.71,
+    "text": "It fires before the reward, not after.",
+    "screen": [
+      "IT FIRES *BEFORE*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 37.83,
+    "end": 39.49,
+    "text": "So the checking is the reward.",
+    "screen": [
+      "THE *CHECKING*",
+      "IS THE REWARD"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 39.61,
+    "end": 43.14,
+    "text": "In one survey, people checked their phones ninety-six times a day.",
+    "screen": [
+      "96 TIMES",
+      "A *DAY*"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 43.26,
+    "end": 45.68,
+    "text": "That is once every ten waking minutes.",
+    "screen": [
+      "EVERY *10*",
+      "WAKING MINUTES"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 45.8,
+    "end": 48.75,
+    "text": "Not because something happened. Because something might.",
+    "screen": [
+      "BECAUSE IT",
+      "*MIGHT*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 48.87,
+    "end": 53.93,
+    "text": "So turn the random off: no badge, no buzz, batch the checks.",
+    "screen": [
+      "NO *BADGE*",
+      "NO BUZZ"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 54.05,
+    "end": 56.23,
+    "text": "You cannot beat a slot machine with willpower.",
+    "screen": [
+      "NOT WITH",
+      "*WILLPOWER*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 57.03,
+    "end": 57.99,
+    "text": "You change the machine.",
+    "screen": [
+      "CHANGE THE",
+      "*MACHINE*"
+    ]
+  }
 ]
