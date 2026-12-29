@@ -6,7 +6,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { activeLine, C, easeIn, easeOut, parseRow, prog } from "../lib";
+import { heldLine } from "../held";
+import { C, easeIn, easeOut, parseRow, prog } from "../lib";
 import { Music, Narration } from "../sound";
 import { CameraLong, PaperLong } from "../long/frames";
 import { BIAS_LONG, BIAS_SECONDS, CHAPTER_BIAS_TITLES, chapterBiasOf } from "./timeline";
@@ -309,8 +310,8 @@ export const BiasLong: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
-  const line = activeLine(BIAS_LONG, t);
-  const chapter = line ? chapterBiasOf(line.id) : 1;
+  const line = heldLine(BIAS_LONG, t);
+  const chapter = chapterBiasOf(line.id);
   const progress = Math.min(1, t / BIAS_SECONDS);
 
   return (
@@ -345,7 +346,7 @@ export const BiasLong: React.FC = () => {
             background: C.accent,
           }}
         />
-        {line ? <BiasLines line={line} t={t} /> : null}
+        <BiasLines line={line} t={t} />
       </CameraLong>
       <Music />
       <Narration src="voice/bias/narration.mp3" />

@@ -7,9 +7,10 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Kinetic, Paper } from "../frames";
-import { activeLine, C, easeOut, prog } from "../lib";
+import { heldBeat } from "../held";
+import { C } from "../lib";
 import { Music, Narration } from "../sound";
-import { SHIVER } from "./timeline";
+import { SHIVER, SHIVER_SECONDS } from "./timeline";
 
 const HALFTONE = "radial-gradient(rgba(21,19,15,0.55) 1.2px, transparent 1.4px)";
 
@@ -21,10 +22,11 @@ export const ShiverShort: React.FC = () => {
   const { fps } = useVideoConfig();
   const t = frame / fps;
 
-  const line = activeLine(SHIVER, t);
-  const n = line ? Number(line.id) : 1;
-  const pop = line ? prog(t, line.start, line.start + 0.3, easeOut) : 1;
-  const push = 1.03 + 0.04 * (((t % 3) / 3));
+  // Exactly one photograph on screen at all times. It changes on the first
+  // frame of the beat it belongs to and holds until the next beat starts —
+  // no fade, no gap, no jump back to beat one.
+  const n = heldBeat(SHIVER, t);
+  const push = 1.03 + 0.05 * (t / SHIVER_SECONDS);
 
   return (
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
@@ -36,7 +38,6 @@ export const ShiverShort: React.FC = () => {
           left: 90,
           top: 900,
           width: 900,
-          opacity: pop,
           rotate: n % 2 === 0 ? "-1.6deg" : "1.6deg",
           background: "#F7F2E6",
           padding: 18,

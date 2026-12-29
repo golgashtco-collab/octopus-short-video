@@ -6,7 +6,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { Camera, Kinetic, Paper } from "../frames";
+import { Kinetic, Paper } from "../frames";
+import { heldBeat } from "../held";
 import { C, easeOut, prog } from "../lib";
 import { Music, Narration } from "../sound";
 import { IMPOSTOR, beat } from "./timeline";
@@ -287,9 +288,18 @@ const Cuts: React.FC<{ on: number }> = ({ on }) => {
   );
 };
 
-const inWindow = (t: number, from: string, to: string) =>
-  prog(t, beat(from).start, beat(from).start + 0.5, easeOut) *
-  (1 - prog(t, beat(to).start, beat(to).start + 0.5));
+/**
+ * Each beat shows exactly one plate: a photograph or a motion graphic. The
+ * plate is picked from the beat in force, so it switches on the exact frame
+ * the beat starts and the two never share the screen.
+ */
+const PHOTO_A = new Set([1, 2, 3, 4]);
+const PHOTO_B = new Set([5, 6]);
+const GAUGE_BEATS = new Set([7, 8, 9, 10]);
+const SPLIT_BEATS = new Set([11, 12]);
+const CUTS_BEATS = new Set([13, 14, 15]);
+const PHOTO_D = new Set([16, 17]);
+const PHOTO_E = new Set([18, 19, 20]);
 
 export const ImpostorShort: React.FC = () => {
   const frame = useCurrentFrame();
@@ -300,61 +310,29 @@ export const ImpostorShort: React.FC = () => {
   const q = Math.floor(t * 8) / 8;
   const jitter = ((q * 37) % 3) * 0.4 - 0.6;
 
-  const gaugeOn = inWindow(t, "07", "10");
-  const splitOn = inWindow(t, "11", "13");
-  const cutsOn = inWindow(t, "13", "16");
+  const n = heldBeat(IMPOSTOR, t);
 
   return (
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
       <Paper />
 
-      {/* photographs, taped on diagonally, stepping like stop motion */}
-      <Snip
-        src={PHOTOS[0]}
-        x={70}
-        y={930}
-        w={430}
-        r={-4}
-        opacity={inWindow(t, "01", "05")}
-        jitter={jitter}
-      />
-      <Snip
-        src={PHOTOS[1]}
-        x={540}
-        y={1010}
-        w={410}
-        r={3.5}
-        opacity={inWindow(t, "04", "07")}
-        jitter={-jitter}
-      />
-      <Snip
-        src={PHOTOS[4]}
-        x={520}
-        y={1040}
-        w={420}
-        r={-2}
-        opacity={inWindow(t, "16", "20")}
-        jitter={jitter}
-      />
-
-      <Gauge
-        on={gaugeOn}
-        value={70 * prog(t, beat("07").start, beat("07").start + 1.1, easeOut)}
-      />
-      <Split on={splitOn} src={PHOTOS[2]} />
-      <Cuts on={cutsOn} />
-
-      <Camera>
-        <Snip
-          src={PHOTOS[5]}
-          x={110}
-          y={1010}
-          w={380}
-          r={5}
-          opacity={inWindow(t, "13", "17") * 0.95}
-          jitter={-jitter}
-        />
-      </Camera>
+      {PHOTO_A.has(n) ? (
+        <Snip src={PHOTOS[0]} x={70} y={930} w={430} r={-4} opacity={1} jitter={jitter} />
+      ) : null}
+      {PHOTO_B.has(n) ? (
+        <Snip src={PHOTOS[1]} x={540} y={1010} w={410} r={3.5} opacity={1} jitter={-jitter} />
+      ) : null}
+      {GAUGE_BEATS.has(n) ? (
+        <Gauge on={1} value={70 * prog(t, beat("07").start, beat("07").start + 1.1, easeOut)} />
+      ) : null}
+      {SPLIT_BEATS.has(n) ? <Split on={1} src={PHOTOS[2]} /> : null}
+      {CUTS_BEATS.has(n) ? <Cuts on={1} /> : null}
+      {PHOTO_D.has(n) ? (
+        <Snip src={PHOTOS[4]} x={520} y={1040} w={420} r={-2} opacity={1} jitter={jitter} />
+      ) : null}
+      {PHOTO_E.has(n) ? (
+        <Snip src={PHOTOS[5]} x={110} y={1010} w={380} r={5} opacity={1} jitter={-jitter} />
+      ) : null}
 
       <Kinetic lines={IMPOSTOR} />
       <Music />

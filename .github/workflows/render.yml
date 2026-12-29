@@ -89,8 +89,9 @@ jobs:
             rm -rf public/stock/phone
             node scripts/fetch-stock.mjs phone image "smartphone notification in hand|phone screen glow in the dark|slot machine lever|pigeon portrait|pigeon feeding from a hand|slot machine reels|casino slot machine|hand holding phone at night|phone message on screen|notification icons on a phone screen|hand checking a phone|brain synapse illustration|brain neurons|thumb scrolling a phone|person checking a phone on a street|clock ten minutes|phone in a pocket|phone notification settings|hand pulling a slot machine lever|finger turning a phone off" 1 || true
           fi
-          if [ ! -f public/stock/card/image-4.jpg ]; then
-            node scripts/fetch-stock.mjs card image "credit card payment|wallet cash money|shopping bag sale|cash register receipt" 1 || true
+          if [ ! -f public/stock/card/image-58.jpg ]; then
+            rm -rf public/stock/card
+            node scripts/fetch-stock.mjs card image "hand paying with credit card in a shop|contactless card payment at a terminal|wallet full of banknotes|person paying with cash money|credit card held in hand|bank statement and bills on a desk|long shopping receipt paper|price tag on a product|card payment terminal receipt|credit card on a wooden table|hand tapping a bank card on a reader|online shopping on a laptop|person buying online with a laptop|online checkout on a smartphone|paper bill in an envelope|worried man looking at a receipt|cash budget envelopes on a table|sticky note reminder on a fridge|person holding an open wallet|shopping bags with a credit card" 1 || true
           fi
           if [ ! -f public/stock/bias/image-4.jpg ]; then
             node scripts/fetch-stock.mjs bias image "brain thinking silhouette|decision crossroads sign|newspaper stack|anchor boat|receipt paper|people crowd street" 1 || true
