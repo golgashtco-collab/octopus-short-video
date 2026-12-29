@@ -36,6 +36,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۷ | مغزت هر روز به تو دروغ می‌گوید / seven shortcuts your brain takes (long film, 16:9, cognitive biases) | [`video/bias-long.mp4`](video/bias-long.mp4) | `BiasLong` | `stills/bias-*.png` |
 | ۲۸ | با کارت بیشتر خرج می‌کنی تا با پول نقد / why a card spends more than cash (short, pain of paying) | [`video/card-short.mp4`](video/card-short.mp4) | `CardShort` | `stills/card-*.png` |
 | ۲۹ | چرا بی‌دلیل گوشی‌ات را چک می‌کنی / why you check your phone for no reason (short, variable reward) | [`video/phone-short.mp4`](video/phone-short.mp4) | `PhoneShort` | `stills/phone-*.png` |
+| ۳۰ | چرا می‌لرزیم / why you shiver (short, thermoregulation) | [`video/shiver-short.mp4`](video/shiver-short.mp4) | `ShiverShort` | `stills/shiver-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1923,6 +1924,33 @@ import { Music, Narration } from "./sound";
 
 **اگر برای ویدیوی بعدی ترک موزیک دیگری گذاشتی:** اول RMS آن را در برابر RMS صدا بسنج (مثلاً با `AudioContext.decodeAudioData` و میانگین مربع‌ها) و `MUSIC_LEVEL` را جوری بگذار که RMS موزیک حدود ۱۸ تا ۲۰ برابر کمتر از RMS صدای روایت شود. برای همین ترک: صدا ۰.۰۷۵ و موزیک ۰.۳۰ بود، پس `0.075 × 1.4 / 18 / 0.30 ≈ 0.02` درآمد. مجوز هر فایلی که اضافه می‌شود (مثل `LICENSE-CC0.txt`) را هم در `public/music/` بگذار.
 
+## قسمت ۳۰: چرا می‌لرزیم / Episode 30: why you shiver (short, thermoregulation)
+
+شورت عمودی ۲۰ ضربه‌ای؛ فقط عکس، یک عکس تازه برای هر ضربه که از همان جمله‌ی خوانده‌شده آمده (بیست کوئری جدا در استپ `fetch-stock`). ایده: لرزیدن عیب نیست؛ آخرین مرحله‌ی کوره‌ی بدن است. هیپوتالاموس وقتی خون سرد می‌شود اول رگ‌های پوست را می‌بندد و بعد عضله را به لرزش می‌اندازد — عضله‌ای که کار نمی‌کند و تقریباً همه‌ی سوختش گرما می‌شود؛ بدن لرزان تا ۴–۵ برابر گرمای استراحت می‌سازد. نوزادان کم می‌لرزند چون بافت چربی قهوه‌ای دارند. منبع: ویکی‌پدیا «Thermoregulation»، «Shivering»، «Hypothalamus»، «Brown adipose tissue»، «Fever».
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|---|---|
+| 01 | You are shivering. That is not a fault. | NOT A FAULT. / A **HEATER** |
+| 02 | Your muscles are burning fuel and making no movement at all. | NO **MOVEMENT** / JUST HEAT |
+| 03 | You see, your body is a furnace that runs at about thirty-seven degrees. | A FURNACE AT / **37** DEGREES |
+| 04 | When the blood cools, a switch deep in your brain notices it. | A **SWITCH** / IN THE BRAIN |
+| 05 | That switch is the hypothalamus, and it acts in order. | THE **HYPOTHALAMUS** / ACTS IN ORDER |
+| 06 | First, the vessels in your skin close. | FIRST, THE SKIN / VESSELS **CLOSE** |
+| 07 | Blood is pulled back from the surface, so less heat escapes. | LESS HEAT / **ESCAPES** |
+| 08 | Here’s the twist. | HERE’S THE / **TWIST** |
+| 09 | Shivering is the last step, not the first. | THE **LAST** STEP / NOT THE FIRST |
+| 10 | Only when the skin closes and it is still not enough, does the muscle start. | ONLY WHEN IT / IS **NOT ENOUGH** |
+| 11 | Motor nerves fire in a rhythm, and the muscle bundles twitch. | MOTOR NERVES / FIRE IN A **RHYTHM** |
+| 12 | Tiny fibres contract and relax, over and over, about ten times a second. | ABOUT **10** TIMES / A SECOND |
+| 13 | The muscle does no work. Almost all of the fuel becomes heat. | ALMOST ALL / BECOMES **HEAT** |
+| 14 | A shivering body can make four to five times its resting heat. | 4 TO **5×** / RESTING HEAT |
+| 15 | It is a car revving with the handbrake on. | A CAR REVVING / WITH THE **BRAKE** ON |
+| 16 | That is why your jaw does it too. Teeth chatter. | TEETH **CHATTER** / TOO |
+| 17 | It also burns sugar fast, which is why shivering makes you tired. | IT BURNS / **SUGAR** FAST |
+| 18 | So do not fight it with willpower: add a layer, drink something warm, get out of the wind. | A LAYER. / SOMETHING **WARM** |
+| 19 | Babies barely shiver, because they carry a fat that makes heat without moving. | BABIES USE / **BROWN FAT** |
+| 20 | You have it too. So why does a fever make you shiver? | WHY DOES A **FEVER** / MAKE YOU SHIVER? |
+
 ## اجرا / Run
 
 ```
@@ -2050,6 +2078,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/phone/narration.json` — روایت قسمت ۲۹ (۲۰ ضربه، شورت عمودی)
 - `src/phone/timeline.ts` — مدت و ضربه‌های قسمت ۲۹
 - `src/phone/PhoneShort.tsx` — کامپوزیشن قسمت ۲۹: عکس تازه در هر ضربه، ده‌خانه‌ی «سه می‌دهد هفت نمی‌دهد»، نمودار دوپامین، «۹۶×» و کارت «NO BADGE · NO BUZZ» با پانچ‌این روی ضربه‌ی چرخش
+- `src/shiver/narration.json` — روایت قسمت ۳۰ (۲۰ ضربه، شورت عمودی)
+- `src/shiver/timeline.ts` — مدت و ضربه‌های قسمت ۳۰
+- `src/shiver/ShiverShort.tsx` — کامپوزیشن قسمت ۳۰: فقط عکس، یک عکس تازه برای هر ضربه (بیست کوئری هم‌موضوع، یکی برای هر ضربه)
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -2061,7 +2092,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `scripts/generate-image.mjs` — ساخت تصویر از متن با Worker کلادفلر (`FREE_IMAGE_API_URL` و `FREE_IMAGE_API_KEY`)، یا Gemini، یا OpenAI
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `shiver-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2091,8 +2122,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/bias/` — روایت یکسره (۱۶۸ خط) فیلم بلند قسمت ۲۷
 - `public/voice/card/` — روایت یکسره (۲۰ خط) قسمت ۲۸
 - `public/voice/phone/` — روایت یکسره (۲۰ خط) قسمت ۲۹
+- `public/voice/shiver/` — روایت یکسره (۲۰ خط) قسمت ۳۰
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine, Thermoregulation, Shivering, Hypothalamus, Brown adipose tissue, Fever.
