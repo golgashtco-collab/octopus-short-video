@@ -191,6 +191,11 @@ const videos = {
     voice: "public/voice/phone",
     pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
   },
+  shiver: {
+    narration: "src/shiver/narration.json",
+    voice: "public/voice/shiver",
+    pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];
