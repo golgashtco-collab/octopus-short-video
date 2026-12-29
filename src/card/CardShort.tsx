@@ -7,7 +7,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Camera, Kinetic, Paper } from "../frames";
-import { C, easeOut, prog } from "../lib";
+import { activeLine, C, easeOut, prog } from "../lib";
 import { Music, Narration } from "../sound";
 import { CARD, beat } from "./timeline";
 
@@ -76,7 +76,7 @@ const Snip: React.FC<{ src: string; x: number; y: number; w: number; r: number; 
 
 const Bars: React.FC<{ on: number }> = ({ on }) =>
   on <= 0.01 ? null : (
-    <div style={{ position: "absolute", left: 80, top: 1080, width: 920, opacity: on }}>
+    <div style={{ position: "absolute", left: 80, top: 1430, width: 920, opacity: on }}>
       {[
         { label: "CASH — THE PAIN IS NOW", value: 92, colour: C.accent },
         { label: "CARD — THE PAIN IS LATER", value: 28, colour: C.ink },
@@ -106,7 +106,7 @@ const TwoX: React.FC<{ on: number }> = ({ on }) =>
       style={{
         position: "absolute",
         left: 80,
-        top: 1080,
+        top: 1400,
         width: 920,
         opacity: on,
         textAlign: "center",
@@ -125,7 +125,7 @@ const List: React.FC<{ on: number }> = ({ on }) =>
       style={{
         position: "absolute",
         left: 90,
-        top: 1020,
+        top: 1380,
         width: 900,
         opacity: on,
         border: `4px solid ${C.ink}`,
@@ -162,15 +162,14 @@ export const CardShort: React.FC = () => {
   const q = Math.floor(t * 8) / 8;
   const jitter = ((q * 41) % 3) * 0.35 - 0.5;
   void jitter;
+  const line = activeLine(CARD, t);
+  const n = line ? Number(line.id) : 1;
 
   return (
     <AbsoluteFill style={{ background: C.paper, overflow: "hidden" }}>
       <Paper />
 
-      <Snip src={PHOTOS[0]} x={110} y={960} w={420} r={-3} opacity={win(t, "01", "06")} />
-      <Snip src={PHOTOS[1]} x={540} y={1040} w={400} r={4} opacity={win(t, "05", "11")} />
-      <Snip src={PHOTOS[2]} x={120} y={1020} w={400} r={3} opacity={win(t, "10", "16")} />
-      <Snip src={PHOTOS[3]} x={540} y={980} w={420} r={-4} opacity={win(t, "15", "20")} />
+      <Snip src={PHOTOS[(Math.max(1, n) - 1) % PHOTOS.length]} x={110} y={940} w={420} r={n % 2 === 0 ? -3 : 3} opacity={1} />
 
       <Bars on={win(t, "03", "08")} />
       <TwoX on={win(t, "07", "11")} />
