@@ -14,7 +14,7 @@ import { SHIVER, SHIVER_SECONDS } from "./timeline";
 
 const HALFTONE = "radial-gradient(rgba(21,19,15,0.55) 1.2px, transparent 1.4px)";
 
-/** One photograph per beat, chosen by the line that is being spoken. */
+/** Episode 30. One photograph per beat, chosen by the line that is being spoken. */
 const photoOf = (n: number) => `stock/shiver/image-${(n - 1) * 3 + 1}.jpg`;
 
 export const ShiverShort: React.FC = () => {

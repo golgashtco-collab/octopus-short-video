@@ -289,9 +289,9 @@ const Cuts: React.FC<{ on: number }> = ({ on }) => {
 };
 
 /**
- * Each beat shows exactly one plate: a photograph or a motion graphic. The
- * plate is picked from the beat in force, so it switches on the exact frame
- * the beat starts and the two never share the screen.
+ * Episode 26. Each beat shows exactly one plate: a photograph or a motion
+ * graphic. The plate is picked from the beat in force, so it switches on the
+ * exact frame the beat starts and the two never share the screen.
  */
 const PHOTO_A = new Set([1, 2, 3, 4]);
 const PHOTO_B = new Set([5, 6]);

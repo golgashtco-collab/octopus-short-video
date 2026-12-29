@@ -37,6 +37,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۸ | با کارت بیشتر خرج می‌کنی تا با پول نقد / why a card spends more than cash (short, pain of paying) | [`video/card-short.mp4`](video/card-short.mp4) | `CardShort` | `stills/card-*.png` |
 | ۲۹ | چرا بی‌دلیل گوشی‌ات را چک می‌کنی / why you check your phone for no reason (short, variable reward) | [`video/phone-short.mp4`](video/phone-short.mp4) | `PhoneShort` | `stills/phone-*.png` |
 | ۳۰ | چرا می‌لرزیم / why you shiver (short, thermoregulation) | [`video/shiver-short.mp4`](video/shiver-short.mp4) | `ShiverShort` | `stills/shiver-*.png` |
+| ۳۱ | چرا خمیازه مسری است / why yawning is contagious (short, yawn reflex) | [`video/yawn-short.mp4`](video/yawn-short.mp4) | `YawnShort` | `stills/yawn-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1951,6 +1952,33 @@ import { Music, Narration } from "./sound";
 | 19 | Babies barely shiver, because they carry a fat that makes heat without moving. | BABIES USE / **BROWN FAT** |
 | 20 | You have it too. So why does a fever make you shiver? | WHY DOES A **FEVER** / MAKE YOU SHIVER? |
 
+## قسمت ۳۱: چرا خمیازه مسری است / Episode 31: why yawning is contagious (short, yawn reflex)
+
+شورت عمودی ۲۰ ضربه‌ای؛ فقط عکس، یک عکس تازه برای هر ضربه که از همان جمله‌ی خوانده‌شده آمده (بیست کوئری جدا در استپ `fetch-stock`). ایده: خمیازه رفلکسی است که تقریباً همه‌ی جانوران مهره‌دار دارند — پرنده و سگ و حتی جنین در رحم — حدود شش ثانیه طول می‌کشد و کم‌بودن اکسیژن دلیلش نیست: با اکسیژن خالص هم آدم‌ها خمیازه می‌کشند. سرنخ‌ها به خنک‌کردن مغز و بیدارباش اشاره می‌کنند؛ مسری‌بودنش از کپی‌کردن حرکت دهان در مغز می‌آید و در نزدیک‌ترها قوی‌تر است؛ کودکان از حدود چهار سالگی و سگ‌ها نسبت به صاحبشان آن را می‌گیرند. منبع: ویکی‌پدیا «Yawn»، «Contagious yawning»، «Brain cooling»، «Mirror neuron».
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|---|---|
+| 01 | Someone yawns across the room, and now you are yawning too. | YOU / *CAUGHT* IT |
+| 02 | You did not decide to. It simply happened. | IT SIMPLY / *HAPPENED* |
+| 03 | You see, a yawn is a reflex you share with almost every animal. | A *REFLEX* / SHARED BY ANIMALS |
+| 04 | Birds yawn. Dogs yawn. It even starts before birth. | *BIRDS* YAWN / DOGS YAWN |
+| 05 | Unborn babies yawn in the womb, months before they are born. | UNBORN BABIES / *YAWN* TOO |
+| 06 | A yawn lasts about six seconds. Then it is gone. | ABOUT *6* / SECONDS |
+| 07 | For years, the reason was a guess. | WE HAD THE / *REASON* WRONG |
+| 08 | Here's the twist. | HERE'S THE / *TWIST* |
+| 09 | It is not a lack of oxygen that makes you yawn. | NOT A LACK / OF *OXYGEN* |
+| 10 | People breathed pure oxygen, and yawned just the same. | PURE OXYGEN / *CHANGED* NOTHING |
+| 11 | The brain is the reason, and the brain is hot. | THE *BRAIN* / GETS HOT |
+| 12 | A deep breath of cool air, and a stretched jaw, cool it down. | COOL AIR / *COOLS* IT |
+| 13 | A yawn is a fan, built into your face. | A *FAN* / IN YOUR FACE |
+| 14 | It also wakes you up, which is why it comes when you are bored. | IT *WAKES* / YOU UP |
+| 15 | So why does seeing a yawn make you yawn? | WHY IS IT / *CONTAGIOUS*? |
+| 16 | Because the brain copies the mouths it sees. | YOUR BRAIN / *COPIES* THEM |
+| 17 | The closer you are to someone, the stronger the yawn spreads. | CLOSEST TO / THE *CLOSE* ONES |
+| 18 | Children start catching it around age four. | AROUND AGE / *4* |
+| 19 | Dogs catch their owner's yawn too. | DOGS CATCH / THE *OWNER'S* YAWN |
+| 20 | So who yawned first, you, or the one you were watching? | YOU, OR THE ONE / YOU *WATCHED*? |
+
 ## اجرا / Run
 
 ```
@@ -2081,6 +2109,10 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/shiver/narration.json` — روایت قسمت ۳۰ (۲۰ ضربه، شورت عمودی)
 - `src/shiver/timeline.ts` — مدت و ضربه‌های قسمت ۳۰
 - `src/shiver/ShiverShort.tsx` — کامپوزیشن قسمت ۳۰: فقط عکس، یک عکس تازه برای هر ضربه (بیست کوئری هم‌موضوع، یکی برای هر ضربه)
+- `src/yawn/narration.json` — روایت قسمت ۳۱ (۲۰ ضربه، شورت عمودی)
+- `src/yawn/timeline.ts` — مدت و ضربه‌های قسمت ۳۱
+- `src/yawn/YawnShort.tsx` — کامپوزیشن قسمت ۳۱: فقط عکس، یک عکس تازه برای هر ضربه (بیست کوئری هم‌موضوع، یکی برای هر ضربه)
+- `src/held.ts` — ضربه‌ی در جریان در هر لحظه (`heldBeat`، `heldLine`): تصویر هر ضربه دقیقاً از شروع ضربه تا شروع ضربه‌ی بعد، بدون فاصله و بدون برگشت
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
 - `src/lib.ts` — رنگ‌ها، منحنی‌های easing، `prog()`، `rand()`
@@ -2092,7 +2124,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `scripts/generate-image.mjs` — ساخت تصویر از متن با Worker کلادفلر (`FREE_IMAGE_API_URL` و `FREE_IMAGE_API_KEY`)، یا Gemini، یا OpenAI
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `shiver-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `shiver-short.mp4`، `yawn-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2123,8 +2155,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/card/` — روایت یکسره (۲۰ خط) قسمت ۲۸
 - `public/voice/phone/` — روایت یکسره (۲۰ خط) قسمت ۲۹
 - `public/voice/shiver/` — روایت یکسره (۲۰ خط) قسمت ۳۰
+- `public/voice/yawn/` — روایت یکسره (۲۰ خط) قسمت ۳۱
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine, Thermoregulation, Shivering, Hypothalamus, Brown adipose tissue, Fever.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine, Thermoregulation, Shivering, Hypothalamus, Brown adipose tissue, Fever, Yawn, Contagious yawning, Brain cooling, Mirror neuron.

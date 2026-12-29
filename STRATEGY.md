@@ -42,7 +42,7 @@
 ## صف موضوع‌های شورت (به ترتیب)
 
 1. ~~Why You Shiver~~ — ساخته شد (قسمت ۳۰، src/shiver)، منتظر رندر CI.
-2. Why Yawning Is Contagious — عطسه‌ی خواب‌آلود مغز.
+2. ~~Why Yawning Is Contagious~~ — ساخته شد (قسمت ۳۱، src/yawn)، منتظر رندر CI.
 3. Why Your Ears Pop on a Plane — فشار هوا و شیپور استاش.
 4. Why Ice Is Slippery — لایه‌ی نازک آب روی سطح یخ.
 5. Why You See Stars When You Rub Your Eyes — فشردن چشم و سلول‌های شبکیه.

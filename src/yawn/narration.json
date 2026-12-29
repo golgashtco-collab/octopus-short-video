@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.2,
+    "text": "Someone yawns across the room, and now you are yawning too.",
+    "screen": [
+      "YOU",
+      "*CAUGHT* IT"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.32,
+    "end": 6.0,
+    "text": "You did not decide to. It simply happened.",
+    "screen": [
+      "IT SIMPLY",
+      "*HAPPENED*"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.12,
+    "end": 9.8,
+    "text": "You see, a yawn is a reflex you share with almost every animal.",
+    "screen": [
+      "A *REFLEX*",
+      "SHARED BY ANIMALS"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 9.92,
+    "end": 13.1,
+    "text": "Birds yawn. Dogs yawn. It even starts before birth.",
+    "screen": [
+      "*BIRDS* YAWN",
+      "DOGS YAWN"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 13.22,
+    "end": 16.6,
+    "text": "Unborn babies yawn in the womb, months before they are born.",
+    "screen": [
+      "UNBORN BABIES",
+      "*YAWN* TOO"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 16.72,
+    "end": 19.5,
+    "text": "A yawn lasts about six seconds. Then it is gone.",
+    "screen": [
+      "ABOUT *6*",
+      "SECONDS"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 19.62,
+    "end": 21.6,
+    "text": "For years, the reason was a guess.",
+    "screen": [
+      "WE HAD THE",
+      "*REASON* WRONG"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 22.1,
+    "end": 22.87,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 22.99,
+    "end": 26.1,
+    "text": "It is not a lack of oxygen that makes you yawn.",
+    "screen": [
+      "NOT A LACK",
+      "OF *OXYGEN*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 26.22,
+    "end": 29.4,
+    "text": "People breathed pure oxygen, and yawned just the same.",
+    "screen": [
+      "PURE OXYGEN",
+      "*CHANGED* NOTHING"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.52,
+    "end": 32.0,
+    "text": "The brain is the reason, and the brain is hot.",
+    "screen": [
+      "THE *BRAIN*",
+      "GETS HOT"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.12,
+    "end": 36.0,
+    "text": "A deep breath of cool air, and a stretched jaw, cool it down.",
+    "screen": [
+      "COOL AIR",
+      "*COOLS* IT"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 36.12,
+    "end": 38.9,
+    "text": "A yawn is a fan, built into your face.",
+    "screen": [
+      "A *FAN*",
+      "IN YOUR FACE"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 39.02,
+    "end": 42.9,
+    "text": "It also wakes you up, which is why it comes when you are bored.",
+    "screen": [
+      "IT *WAKES*",
+      "YOU UP"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 43.02,
+    "end": 45.8,
+    "text": "So why does seeing a yawn make you yawn?",
+    "screen": [
+      "WHY IS IT",
+      "*CONTAGIOUS*?"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 45.92,
+    "end": 48.5,
+    "text": "Because the brain copies the mouths it sees.",
+    "screen": [
+      "YOUR BRAIN",
+      "*COPIES* THEM"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 48.62,
+    "end": 52.0,
+    "text": "The closer you are to someone, the stronger the yawn spreads.",
+    "screen": [
+      "CLOSEST TO",
+      "THE *CLOSE* ONES"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 52.12,
+    "end": 55.1,
+    "text": "Children start catching it around age four.",
+    "screen": [
+      "AROUND AGE",
+      "*4*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 55.22,
+    "end": 58.3,
+    "text": "Dogs catch their owner's yawn too.",
+    "screen": [
+      "DOGS CATCH",
+      "THE *OWNER'S* YAWN"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 58.8,
+    "end": 61.6,
+    "text": "So who yawned first, you, or the one you were watching?",
+    "screen": [
+      "YOU, OR THE ONE",
+      "YOU *WATCHED*?"
+    ]
+  }
+]

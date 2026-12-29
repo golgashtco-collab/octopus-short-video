@@ -172,6 +172,7 @@ const DEVICES: Record<
   12: { kind: "photos" },
 };
 
+/** Episode 27. One device per chapter — photographs or a motion graphic, never both. */
 const Device: React.FC<{ chapter: number; t: number }> = ({ chapter, t }) => {
   const device = DEVICES[chapter];
   const start = (chapter - 1) * 14 + 0.5;

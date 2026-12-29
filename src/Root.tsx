@@ -37,6 +37,8 @@ import { PhoneShort } from "./phone/PhoneShort";
 import { PHONE_FRAMES } from "./phone/timeline";
 import { ShiverShort } from "./shiver/ShiverShort";
 import { SHIVER_FRAMES } from "./shiver/timeline";
+import { YawnShort } from "./yawn/YawnShort";
+import { YAWN_FRAMES } from "./yawn/timeline";
 import { HeartsShort } from "./hearts/HeartsShort";
 import { HEARTS_FRAMES } from "./hearts/timeline";
 import { HiccupShort } from "./hiccup/HiccupShort";
@@ -205,6 +207,14 @@ export const RemotionRoot: React.FC = () => {
         id="ShiverShort"
         component={ShiverShort}
         durationInFrames={SHIVER_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="YawnShort"
+        component={YawnShort}
+        durationInFrames={YAWN_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}

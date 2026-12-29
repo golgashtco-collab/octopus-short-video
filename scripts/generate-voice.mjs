@@ -196,6 +196,11 @@ const videos = {
     voice: "public/voice/shiver",
     pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
   },
+  yawn: {
+    narration: "src/yawn/narration.json",
+    voice: "public/voice/yawn",
+    pauseBefore: { "06": 0.5, "10": 1.0, "20": 0.8 },
+  },
 };
 const video = process.argv[2] ?? "octopus";
 const config = videos[video];
