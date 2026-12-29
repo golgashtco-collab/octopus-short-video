@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 2.6,
+    "text": "You are shivering. That is not a fault.",
+    "screen": [
+      "NOT A FAULT.",
+      "A *HEATER*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 2.72,
+    "end": 6.4,
+    "text": "Your muscles are burning fuel and making no movement at all.",
+    "screen": [
+      "NO *MOVEMENT*",
+      "JUST HEAT"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.52,
+    "end": 10.1,
+    "text": "You see, your body is a furnace that runs at about thirty-seven degrees.",
+    "screen": [
+      "A FURNACE AT",
+      "*37* DEGREES"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 10.22,
+    "end": 13.34,
+    "text": "When the blood cools, a switch deep in your brain notices it.",
+    "screen": [
+      "A *SWITCH*",
+      "IN THE BRAIN"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 13.46,
+    "end": 16.02,
+    "text": "That switch is the hypothalamus, and it acts in order.",
+    "screen": [
+      "THE *HYPOTHALAMUS*",
+      "ACTS IN ORDER"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 16.14,
+    "end": 18.36,
+    "text": "First, the vessels in your skin close.",
+    "screen": [
+      "FIRST, THE SKIN",
+      "VESSELS *CLOSE*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 18.48,
+    "end": 21.86,
+    "text": "Blood is pulled back from the surface, so less heat escapes.",
+    "screen": [
+      "LESS HEAT",
+      "*ESCAPES*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 22.36,
+    "end": 23.13,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 23.25,
+    "end": 25.65,
+    "text": "Shivering is the last step, not the first.",
+    "screen": [
+      "THE *LAST* STEP",
+      "NOT THE FIRST"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 25.77,
+    "end": 29.5,
+    "text": "Only when the skin closes and it is still not enough, does the muscle start.",
+    "screen": [
+      "ONLY WHEN IT",
+      "IS *NOT ENOUGH*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.62,
+    "end": 32.74,
+    "text": "Motor nerves fire in a rhythm, and the muscle bundles twitch.",
+    "screen": [
+      "MOTOR NERVES",
+      "FIRE IN A *RHYTHM*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.86,
+    "end": 36.68,
+    "text": "Tiny fibres contract and relax, over and over, about ten times a second.",
+    "screen": [
+      "ABOUT *10* TIMES",
+      "A SECOND"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 36.8,
+    "end": 39.94,
+    "text": "The muscle does no work. Almost all of the fuel becomes heat.",
+    "screen": [
+      "ALMOST ALL",
+      "BECOMES *HEAT*"
+    ]
+  },
+  {
+    "id": "14",
+    "start": 40.06,
+    "end": 43.3,
+    "text": "A shivering body can make four to five times its resting heat.",
+    "screen": [
+      "4 TO *5×*",
+      "RESTING HEAT"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 43.42,
+    "end": 45.62,
+    "text": "It is a car revving with the handbrake on.",
+    "screen": [
+      "A CAR REVVING",
+      "WITH THE *BRAKE* ON"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 45.74,
+    "end": 48.12,
+    "text": "That is why your jaw does it too. Teeth chatter.",
+    "screen": [
+      "TEETH *CHATTER*",
+      "TOO"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 48.24,
+    "end": 51.5,
+    "text": "It also burns sugar fast, which is why shivering makes you tired.",
+    "screen": [
+      "IT BURNS",
+      "*SUGAR* FAST"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 51.62,
+    "end": 55.62,
+    "text": "So do not fight it with willpower: add a layer, drink something warm, get out of the wind.",
+    "screen": [
+      "A LAYER.",
+      "SOMETHING *WARM*"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 55.74,
+    "end": 59.28,
+    "text": "Babies barely shiver, because they carry a fat that makes heat without moving.",
+    "screen": [
+      "BABIES USE",
+      "*BROWN FAT*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 60.08,
+    "end": 62.9,
+    "text": "You have it too. So why does a fever make you shiver?",
+    "screen": [
+      "WHY DOES A *FEVER*",
+      "MAKE YOU SHIVER?"
+    ]
+  }
+]
