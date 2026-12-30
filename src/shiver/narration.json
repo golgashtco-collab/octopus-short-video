@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 2.6,
+    "end": 1.8,
     "text": "You are shivering. That is not a fault.",
     "screen": [
       "NOT A FAULT.",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 2.72,
-    "end": 6.4,
+    "start": 1.92,
+    "end": 4.68,
     "text": "Your muscles are burning fuel and making no movement at all.",
     "screen": [
       "NO *MOVEMENT*",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 6.52,
-    "end": 10.1,
+    "start": 4.8,
+    "end": 8.14,
     "text": "You see, your body is a furnace that runs at about thirty-seven degrees.",
     "screen": [
       "A FURNACE AT",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 10.22,
-    "end": 13.34,
+    "start": 8.26,
+    "end": 11.33,
     "text": "When the blood cools, a switch deep in your brain notices it.",
     "screen": [
       "A *SWITCH*",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 13.46,
-    "end": 16.02,
+    "start": 11.45,
+    "end": 14.62,
     "text": "That switch is the hypothalamus, and it acts in order.",
     "screen": [
       "THE *HYPOTHALAMUS*",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 16.14,
-    "end": 18.36,
+    "start": 15.12,
+    "end": 17.9,
     "text": "First, the vessels in your skin close.",
     "screen": [
       "FIRST, THE SKIN",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 18.48,
-    "end": 21.86,
+    "start": 18.02,
+    "end": 20.73,
     "text": "Blood is pulled back from the surface, so less heat escapes.",
     "screen": [
       "LESS HEAT",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 22.36,
-    "end": 23.13,
+    "start": 20.85,
+    "end": 21.55,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S THE",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 23.25,
-    "end": 25.65,
+    "start": 21.67,
+    "end": 23.64,
     "text": "Shivering is the last step, not the first.",
     "screen": [
       "THE *LAST* STEP",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 25.77,
-    "end": 29.5,
+    "start": 24.64,
+    "end": 29.22,
     "text": "Only when the skin closes and it is still not enough, does the muscle start.",
     "screen": [
       "ONLY WHEN IT",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 29.62,
-    "end": 32.74,
+    "start": 29.34,
+    "end": 33.08,
     "text": "Motor nerves fire in a rhythm, and the muscle bundles twitch.",
     "screen": [
       "MOTOR NERVES",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 32.86,
-    "end": 36.68,
+    "start": 33.2,
+    "end": 38.17,
     "text": "Tiny fibres contract and relax, over and over, about ten times a second.",
     "screen": [
       "ABOUT *10* TIMES",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 36.8,
-    "end": 39.94,
+    "start": 38.29,
+    "end": 41.58,
     "text": "The muscle does no work. Almost all of the fuel becomes heat.",
     "screen": [
       "ALMOST ALL",
@@ -131,8 +131,8 @@
   },
   {
     "id": "14",
-    "start": 40.06,
-    "end": 43.3,
+    "start": 41.7,
+    "end": 44.87,
     "text": "A shivering body can make four to five times its resting heat.",
     "screen": [
       "4 TO *5×*",
@@ -141,8 +141,8 @@
   },
   {
     "id": "15",
-    "start": 43.42,
-    "end": 45.62,
+    "start": 44.99,
+    "end": 47.08,
     "text": "It is a car revving with the handbrake on.",
     "screen": [
       "A CAR REVVING",
@@ -151,8 +151,8 @@
   },
   {
     "id": "16",
-    "start": 45.74,
-    "end": 48.12,
+    "start": 47.2,
+    "end": 49.91,
     "text": "That is why your jaw does it too. Teeth chatter.",
     "screen": [
       "TEETH *CHATTER*",
@@ -161,8 +161,8 @@
   },
   {
     "id": "17",
-    "start": 48.24,
-    "end": 51.5,
+    "start": 50.03,
+    "end": 53.27,
     "text": "It also burns sugar fast, which is why shivering makes you tired.",
     "screen": [
       "IT BURNS",
@@ -171,8 +171,8 @@
   },
   {
     "id": "18",
-    "start": 51.62,
-    "end": 55.62,
+    "start": 53.39,
+    "end": 58.26,
     "text": "So do not fight it with willpower: add a layer, drink something warm, get out of the wind.",
     "screen": [
       "A LAYER.",
@@ -181,8 +181,8 @@
   },
   {
     "id": "19",
-    "start": 55.74,
-    "end": 59.28,
+    "start": 58.38,
+    "end": 62.77,
     "text": "Babies barely shiver, because they carry a fat that makes heat without moving.",
     "screen": [
       "BABIES USE",
@@ -191,8 +191,8 @@
   },
   {
     "id": "20",
-    "start": 60.08,
-    "end": 62.9,
+    "start": 63.57,
+    "end": 67,
     "text": "You have it too. So why does a fever make you shiver?",
     "screen": [
       "WHY DOES A *FEVER*",

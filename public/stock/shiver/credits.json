@@ -1,0 +1,602 @@
+{
+  "image-1.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/winter-season-wilderness-outdoors-7593872/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-2.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/freeze-cold-winter-frost-icy-snow-7497341/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-3.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/trees-forest-fog-snow-wanderer-5899195/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-4.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/valentines-day-background-wedding-2595862/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-5.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/engaged-couple-love-holding-hands-6750227/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-6.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/woman-winter-outdoors-fun-cold-4707542/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-7.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/thermometer-medications-tablets-1539191/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-8.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/clinical-thermometer-fever-153666/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-9.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/thermometer-fever-number-hand-3656065/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-10.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/brain-muscles-body-science-anatomy-10437047/",
+    "query": "human brain anatomy model"
+  },
+  "image-11.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/anatomy-brain-cross-section-head-2027131/",
+    "query": "human brain anatomy model"
+  },
+  "image-12.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/woman-face-skeleton-anatomy-5479454/",
+    "query": "human brain anatomy model"
+  },
+  "image-13.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/x-ray-mri-ct-scan-6841384/",
+    "query": "brain scan medical image"
+  },
+  "image-14.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/ai-generated-doctor-9019727/",
+    "query": "brain scan medical image"
+  },
+  "image-15.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/ai-generated-x-ray-brain-head-9390031/",
+    "query": "brain scan medical image"
+  },
+  "image-16.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/couple-people-holding-hands-guy-2619226/",
+    "query": "hands in the cold winter"
+  },
+  "image-17.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/few-man-woman-walk-to-stroll-1201470/",
+    "query": "hands in the cold winter"
+  },
+  "image-18.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/kids-girls-walking-forest-fog-3963355/",
+    "query": "hands in the cold winter"
+  },
+  "image-19.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/horse-animal-animals-outdoors-3765847/",
+    "query": "cold breath in winter air"
+  },
+  "image-20.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/grey-seal-seal-beach-sand-grass-7433843/",
+    "query": "cold breath in winter air"
+  },
+  "image-21.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/dog-snow-winter-playing-nature-10622390/",
+    "query": "cold breath in winter air"
+  },
+  "image-22.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/valentines-day-background-wedding-2595862/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-23.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/engaged-couple-love-holding-hands-6750227/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-24.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/snowball-winter-fun-play-cold-9772098/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-25.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/cold-snow-fashion-woman-girl-1284028/",
+    "query": "man freezing in snow storm"
+  },
+  "image-26.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/woman-snow-blow-winter-snowing-1127201/",
+    "query": "man freezing in snow storm"
+  },
+  "image-27.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/frozen-bubble-soap-bubble-frozen-1943224/",
+    "query": "man freezing in snow storm"
+  },
+  "image-28.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/newborn-baby-feet-young-delicate-1399155/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-29.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/christmas-baby-tree-cute-cold-cap-9980861/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-30.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/baby-feet-blanket-newborn-child-1178539/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-31.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/",
+    "query": "runner leg muscles close up"
+  },
+  "image-32.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/legs-shoes-walking-walk-path-2635038/",
+    "query": "runner leg muscles close up"
+  },
+  "image-33.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/running-woman-race-athlete-sport-4782722/",
+    "query": "runner leg muscles close up"
+  },
+  "image-34.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/body-people-lifestyle-person-2703420/",
+    "query": "muscle anatomy leg"
+  },
+  "image-35.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/ai-generated-woman-anatomy-portrait-8787715/",
+    "query": "muscle anatomy leg"
+  },
+  "image-36.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/body-medicine-health-care-people-2703403/",
+    "query": "muscle anatomy leg"
+  },
+  "image-37.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/fire-flames-fire-wood-campfire-2777580/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-38.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/fire-bonfire-night-evening-burning-123784/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-39.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/fire-wood-fire-flame-burn-brand-171229/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-40.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/finnish-lapphund-dog-puppy-lapphund-8355620/",
+    "query": "man resting under blanket"
+  },
+  "image-41.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/man-young-reading-book-lying-9581593/",
+    "query": "man resting under blanket"
+  },
+  "image-42.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/boat-yacht-fun-jumping-people-3410807/",
+    "query": "man resting under blanket"
+  },
+  "image-43.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/fire-fighters-mini-cooper-automobile-1045906/",
+    "query": "car engine close up"
+  },
+  "image-44.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/car-vehicle-man-7232127/",
+    "query": "car engine close up"
+  },
+  "image-45.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/locomobile-m48-engine-race-car-4522502/",
+    "query": "car engine close up"
+  },
+  "image-46.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/freeze-frost-cold-winter-icy-7497336/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-47.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/man-mirror-teeth-blue-bathroom-2166254/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-48.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/valentines-day-background-people-2561053/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-49.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/vectors/tea-drink-cup-beverage-153336/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-50.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/coffee-milk-sugar-cup-of-coffee-563797/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-51.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/sugar-sweet-cubes-calories-5040276/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-52.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/reading-refreshments-e-reader-3723751/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-53.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/tea-honey-lemon-ginger-mint-above-599227/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-54.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/christmas-background-mug-coffee-1974841/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-55.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/newborn-baby-feet-young-delicate-1399155/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-56.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/christmas-baby-tree-cute-cold-cap-9980861/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-57.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/baby-feet-blanket-newborn-child-1178539/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-58.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/thermometer-fever-temperature-hurts-5185847/",
+    "query": "sick child with thermometer fever"
+  },
+  "image-59.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/illustrations/disease-health-virus-the-medicine-9768418/",
+    "query": "sick child with thermometer fever"
+  },
+  "image-60.jpg": {
+    "source": "Pixabay",
+    "page": "https://pixabay.com/photos/temperature-boy-baby-kids-get-sick-5185845/",
+    "query": "sick child with thermometer fever"
+  },
+  "image-61.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/woman-in-gray-knitted-beanie-standing-on-snow-covered-ground-6500176/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-62.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-beanie-hat-covered-with-cloth-10773592/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-63.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-a-winter-coat-blowing-on-hands-in-mittens-8830571/",
+    "query": "person shivering in the cold winter"
+  },
+  "image-64.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-of-a-person-s-arm-8093227/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-65.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/wet-skin-in-cold-17776767/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-66.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-s-skin-in-close-up-photography-6642983/",
+    "query": "goosebumps on arm in cold"
+  },
+  "image-67.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/white-and-yellow-thermometers-5995227/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-68.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/person-holding-white-and-blue-thermometer-at-38-4-5712673/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-69.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/person-holding-thermometer-3873175/",
+    "query": "thermometer showing body temperature"
+  },
+  "image-70.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/photo-of-head-bust-print-artwork-724994/",
+    "query": "human brain anatomy model"
+  },
+  "image-71.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/medical-plastic-torso-18272489/",
+    "query": "human brain anatomy model"
+  },
+  "image-72.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/brain-model-on-plate-15410078/",
+    "query": "human brain anatomy model"
+  },
+  "image-73.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/technology-computer-head-health-7089020/",
+    "query": "brain scan medical image"
+  },
+  "image-74.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/mri-images-of-the-brain-5723883/",
+    "query": "brain scan medical image"
+  },
+  "image-75.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/hands-holding-rtg-picture-4226139/",
+    "query": "brain scan medical image"
+  },
+  "image-76.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/hand-in-glove-on-snow-19944283/",
+    "query": "hands in the cold winter"
+  },
+  "image-77.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-blue-jacket-holding-his-hand-together-7038119/",
+    "query": "hands in the cold winter"
+  },
+  "image-78.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-touching-the-freezing-snow-10937899/",
+    "query": "hands in the cold winter"
+  },
+  "image-79.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/woman-enjoying-a-frosty-winter-day-outdoors-32158227/",
+    "query": "cold breath in winter air"
+  },
+  "image-80.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/woman-in-gray-knit-cap-withdrawing-smoke-2242447/",
+    "query": "cold breath in winter air"
+  },
+  "image-81.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/curly-haired-woman-with-eyes-closed-10453401/",
+    "query": "cold breath in winter air"
+  },
+  "image-82.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-yellow-turtleneck-sweater-and-gray-denim-jeans-6626006/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-83.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/grayscale-photo-of-man-wearing-black-coat-hugging-his-woman-3692595/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-84.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-in-white-ling-sleeve-shirt-holding-her-waist-10157918/",
+    "query": "person hugging arms in cold wind"
+  },
+  "image-85.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-man-using-an-umbrella-during-a-snowy-day-11532413/",
+    "query": "man freezing in snow storm"
+  },
+  "image-86.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/photo-of-a-man-wearing-coat-during-snow-974908/",
+    "query": "man freezing in snow storm"
+  },
+  "image-87.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-a-black-hoodie-walking-while-holding-a-coffee-cup-11280411/",
+    "query": "man freezing in snow storm"
+  },
+  "image-88.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/woman-wearing-warm-jacket-and-scarf-6660681/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-89.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/woman-lying-down-under-blanket-20155820/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-90.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/person-wrapped-in-blanket-with-red-lighting-29130004/",
+    "query": "person wrapped in blanket cold"
+  },
+  "image-91.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-massaging-his-calf-muscles-7298421/",
+    "query": "runner leg muscles close up"
+  },
+  "image-92.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/sneakers-in-close-up-18066206/",
+    "query": "runner leg muscles close up"
+  },
+  "image-93.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-wearing-rubber-shoes-7298422/",
+    "query": "runner leg muscles close up"
+  },
+  "image-94.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-shot-of-people-s-legs-9486767/",
+    "query": "muscle anatomy leg"
+  },
+  "image-95.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-person-tiptoeing-9486651/",
+    "query": "muscle anatomy leg"
+  },
+  "image-96.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-photo-of-a-person-s-leg-8462937/",
+    "query": "muscle anatomy leg"
+  },
+  "image-97.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/bonfire-among-snow-in-winter-10612113/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-98.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/cozy-campfire-burning-in-snowy-winter-landscape-30685047/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-99.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/warm-campfire-in-winter-forest-in-finland-39638701/",
+    "query": "warm campfire heat in winter"
+  },
+  "image-100.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/man-in-green-jacket-lying-on-floor-8078366/",
+    "query": "man resting under blanket"
+  },
+  "image-101.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-man-lying-in-bed-sleeping-8416429/",
+    "query": "man resting under blanket"
+  },
+  "image-102.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/a-man-sleeping-while-covering-his-body-with-purple-comforter-8416276/",
+    "query": "man resting under blanket"
+  },
+  "image-103.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-of-a-lamborghini-v12-engine-for-luxury-cars-35497785/",
+    "query": "car engine close up"
+  },
+  "image-104.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/silver-car-engine-in-close-up-photography-11455717/",
+    "query": "car engine close up"
+  },
+  "image-105.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-of-car-engine-components-in-sunlight-37177077/",
+    "query": "car engine close up"
+  },
+  "image-106.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-shot-of-a-man-doing-wacky-8727451/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-107.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-on-smiling-womans-head-9665515/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-108.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/closeup-portrait-of-smiling-elderly-man-in-hat-37314883/",
+    "query": "man with chattering teeth in cold"
+  },
+  "image-109.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/tea-spoon-an-brown-sugar-cubes-on-pink-background-6545620/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-110.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/cubes-of-sugar-on-spoon-19243767/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-111.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/sugar-cubes-and-spoon-6545621/",
+    "query": "sugar cubes on a spoon"
+  },
+  "image-112.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/close-up-shot-of-white-ceramic-cup-13538466/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-113.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/cozy-tea-setup-on-radiator-with-greenery-29548648/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-114.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/coffee-in-tray-on-radiator-20328003/",
+    "query": "hot tea mug by a radiator"
+  },
+  "image-115.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/baby-wrapped-in-white-cloth-3259626/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-116.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/adorable-sleeping-baby-wrapped-in-soft-blanket-37298569/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-117.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/adorable-newborn-baby-wrapped-in-pink-blanket-28529093/",
+    "query": "newborn baby wrapped in blanket"
+  },
+  "image-118.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/little-boy-keeping-thermometer-in-mouth-4345667/",
+    "query": "sick child with thermometer fever"
+  },
+  "image-119.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/sick-blonde-girl-in-bed-19386204/",
+    "query": "sick child with thermometer fever"
+  },
+  "image-120.jpg": {
+    "source": "Pexels",
+    "page": "https://www.pexels.com/photo/little-boy-checking-body-temperature-4345670/",
+    "query": "sick child with thermometer fever"
+  }
+}

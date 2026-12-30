@@ -2,7 +2,7 @@
   {
     "id": "01",
     "start": 0,
-    "end": 3.2,
+    "end": 3.24,
     "text": "Someone yawns across the room, and now you are yawning too.",
     "screen": [
       "YOU",
@@ -11,8 +11,8 @@
   },
   {
     "id": "02",
-    "start": 3.32,
-    "end": 6.0,
+    "start": 3.36,
+    "end": 5.81,
     "text": "You did not decide to. It simply happened.",
     "screen": [
       "IT SIMPLY",
@@ -21,8 +21,8 @@
   },
   {
     "id": "03",
-    "start": 6.12,
-    "end": 9.8,
+    "start": 5.93,
+    "end": 8.98,
     "text": "You see, a yawn is a reflex you share with almost every animal.",
     "screen": [
       "A *REFLEX*",
@@ -31,8 +31,8 @@
   },
   {
     "id": "04",
-    "start": 9.92,
-    "end": 13.1,
+    "start": 9.1,
+    "end": 13.47,
     "text": "Birds yawn. Dogs yawn. It even starts before birth.",
     "screen": [
       "*BIRDS* YAWN",
@@ -41,8 +41,8 @@
   },
   {
     "id": "05",
-    "start": 13.22,
-    "end": 16.6,
+    "start": 13.59,
+    "end": 18.13,
     "text": "Unborn babies yawn in the womb, months before they are born.",
     "screen": [
       "UNBORN BABIES",
@@ -51,8 +51,8 @@
   },
   {
     "id": "06",
-    "start": 16.72,
-    "end": 19.5,
+    "start": 18.63,
+    "end": 22.33,
     "text": "A yawn lasts about six seconds. Then it is gone.",
     "screen": [
       "ABOUT *6*",
@@ -61,8 +61,8 @@
   },
   {
     "id": "07",
-    "start": 19.62,
-    "end": 21.6,
+    "start": 22.45,
+    "end": 24.18,
     "text": "For years, the reason was a guess.",
     "screen": [
       "WE HAD THE",
@@ -71,8 +71,8 @@
   },
   {
     "id": "08",
-    "start": 22.1,
-    "end": 22.87,
+    "start": 24.3,
+    "end": 25.14,
     "text": "Here's the twist.",
     "screen": [
       "HERE'S THE",
@@ -81,8 +81,8 @@
   },
   {
     "id": "09",
-    "start": 22.99,
-    "end": 26.1,
+    "start": 25.26,
+    "end": 27.71,
     "text": "It is not a lack of oxygen that makes you yawn.",
     "screen": [
       "NOT A LACK",
@@ -91,8 +91,8 @@
   },
   {
     "id": "10",
-    "start": 26.22,
-    "end": 29.4,
+    "start": 28.71,
+    "end": 32.36,
     "text": "People breathed pure oxygen, and yawned just the same.",
     "screen": [
       "PURE OXYGEN",
@@ -101,8 +101,8 @@
   },
   {
     "id": "11",
-    "start": 29.52,
-    "end": 32.0,
+    "start": 32.48,
+    "end": 34.78,
     "text": "The brain is the reason, and the brain is hot.",
     "screen": [
       "THE *BRAIN*",
@@ -111,8 +111,8 @@
   },
   {
     "id": "12",
-    "start": 32.12,
-    "end": 36.0,
+    "start": 34.9,
+    "end": 38.5,
     "text": "A deep breath of cool air, and a stretched jaw, cool it down.",
     "screen": [
       "COOL AIR",
@@ -121,8 +121,8 @@
   },
   {
     "id": "13",
-    "start": 36.12,
-    "end": 38.9,
+    "start": 38.62,
+    "end": 40.61,
     "text": "A yawn is a fan, built into your face.",
     "screen": [
       "A *FAN*",
@@ -131,8 +131,8 @@
   },
   {
     "id": "14",
-    "start": 39.02,
-    "end": 42.9,
+    "start": 40.73,
+    "end": 44.04,
     "text": "It also wakes you up, which is why it comes when you are bored.",
     "screen": [
       "IT *WAKES*",
@@ -141,8 +141,8 @@
   },
   {
     "id": "15",
-    "start": 43.02,
-    "end": 45.8,
+    "start": 44.16,
+    "end": 46.01,
     "text": "So why does seeing a yawn make you yawn?",
     "screen": [
       "WHY IS IT",
@@ -151,8 +151,8 @@
   },
   {
     "id": "16",
-    "start": 45.92,
-    "end": 48.5,
+    "start": 46.13,
+    "end": 48.41,
     "text": "Because the brain copies the mouths it sees.",
     "screen": [
       "YOUR BRAIN",
@@ -161,8 +161,8 @@
   },
   {
     "id": "17",
-    "start": 48.62,
-    "end": 52.0,
+    "start": 48.53,
+    "end": 51.41,
     "text": "The closer you are to someone, the stronger the yawn spreads.",
     "screen": [
       "CLOSEST TO",
@@ -171,8 +171,8 @@
   },
   {
     "id": "18",
-    "start": 52.12,
-    "end": 55.1,
+    "start": 51.53,
+    "end": 54,
     "text": "Children start catching it around age four.",
     "screen": [
       "AROUND AGE",
@@ -181,8 +181,8 @@
   },
   {
     "id": "19",
-    "start": 55.22,
-    "end": 58.3,
+    "start": 54.12,
+    "end": 56.59,
     "text": "Dogs catch their owner's yawn too.",
     "screen": [
       "DOGS CATCH",
@@ -191,8 +191,8 @@
   },
   {
     "id": "20",
-    "start": 58.8,
-    "end": 61.6,
+    "start": 57.39,
+    "end": 61.06,
     "text": "So who yawned first, you, or the one you were watching?",
     "screen": [
       "YOU, OR THE ONE",
