@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01",
+    "start": 0,
+    "end": 3.4,
+    "text": "Your ears pop as the plane climbs, and again when it comes down.",
+    "screen": [
+      "YOUR EARS",
+      "*POP*"
+    ]
+  },
+  {
+    "id": "02",
+    "start": 3.52,
+    "end": 6.2,
+    "text": "That pop is not your ears. It is the air trapped inside your head.",
+    "screen": [
+      "NOT YOUR EARS.",
+      "THE *AIR* INSIDE"
+    ]
+  },
+  {
+    "id": "03",
+    "start": 6.32,
+    "end": 9.6,
+    "text": "You see, behind your eardrum sits a tiny sealed pocket of air.",
+    "screen": [
+      "A *SEALED* POCKET",
+      "OF AIR"
+    ]
+  },
+  {
+    "id": "04",
+    "start": 9.72,
+    "end": 12.6,
+    "text": "At altitude, the cabin pressure drops. The air outside gets thin.",
+    "screen": [
+      "THE CABIN",
+      "PRESSURE *DROPS*"
+    ]
+  },
+  {
+    "id": "05",
+    "start": 12.72,
+    "end": 16.0,
+    "text": "The air inside your ear stays the same, and pushes the eardrum out.",
+    "screen": [
+      "IT PUSHES THE",
+      "*EARDRUM* OUT"
+    ]
+  },
+  {
+    "id": "06",
+    "start": 16.12,
+    "end": 18.8,
+    "text": "A tube connects that pocket to the back of your nose.",
+    "screen": [
+      "A TUBE TO",
+      "YOUR *NOSE*"
+    ]
+  },
+  {
+    "id": "07",
+    "start": 18.92,
+    "end": 21.6,
+    "text": "It stays closed, until you swallow, or yawn, or chew.",
+    "screen": [
+      "IT OPENS WHEN",
+      "YOU *SWALLOW*"
+    ]
+  },
+  {
+    "id": "08",
+    "start": 22.1,
+    "end": 22.87,
+    "text": "Here's the twist.",
+    "screen": [
+      "HERE'S THE",
+      "*TWIST*"
+    ]
+  },
+  {
+    "id": "09",
+    "start": 22.99,
+    "end": 25.4,
+    "text": "The hard part is not the climb. It is the landing.",
+    "screen": [
+      "NOT THE CLIMB.",
+      "THE *LANDING*"
+    ]
+  },
+  {
+    "id": "10",
+    "start": 25.52,
+    "end": 29.4,
+    "text": "On the way down, the pressure outside climbs, and the air must get in.",
+    "screen": [
+      "THE AIR MUST",
+      "GET *BACK IN*"
+    ]
+  },
+  {
+    "id": "11",
+    "start": 29.52,
+    "end": 32.4,
+    "text": "Getting air out is easy. Getting it back in is the hard part.",
+    "screen": [
+      "OUT IS EASY.",
+      "IN IS *HARDER*"
+    ]
+  },
+  {
+    "id": "12",
+    "start": 32.52,
+    "end": 35.2,
+    "text": "So the eardrum is pulled inward, and that is what hurts.",
+    "screen": [
+      "IT IS PULLED IN",
+      "AND IT *HURTS*"
+    ]
+  },
+  {
+    "id": "13",
+    "start": 35.32,
+    "end": 39.2,
+    "text": "Swallow. Yawn. Chew. Anything that moves your jaw opens the tube.",
+    "screen": [
+      "SWALLOW.",
+      "*YAWN*. CHEW."
+    ]
+  },
+  {
+    "id": "14",
+    "start": 39.32,
+    "end": 42.8,
+    "text": "Pinch your nose, blow gently, and let the pressure even out.",
+    "screen": [
+      "PINCH THE NOSE",
+      "BLOW *GENTLY*"
+    ]
+  },
+  {
+    "id": "15",
+    "start": 42.92,
+    "end": 45.4,
+    "text": "The pop is the eardrum snapping back flat.",
+    "screen": [
+      "THE *POP*",
+      "IS IT SNAPPING BACK"
+    ]
+  },
+  {
+    "id": "16",
+    "start": 45.52,
+    "end": 48.8,
+    "text": "Babies cannot do that. That is why they cry on the way down.",
+    "screen": [
+      "BABIES *CRY*",
+      "ON THE WAY DOWN"
+    ]
+  },
+  {
+    "id": "17",
+    "start": 48.92,
+    "end": 51.8,
+    "text": "Feed them, or give them a dummy: swallowing does the work.",
+    "screen": [
+      "FEED THEM.",
+      "LET THEM *SUCK*"
+    ]
+  },
+  {
+    "id": "18",
+    "start": 51.92,
+    "end": 54.6,
+    "text": "A cold makes it worse, because the tube swells shut.",
+    "screen": [
+      "A *COLD* MAKES",
+      "IT WORSE"
+    ]
+  },
+  {
+    "id": "19",
+    "start": 54.72,
+    "end": 57.6,
+    "text": "Divers equalise the very same tube, every few metres down.",
+    "screen": [
+      "DIVERS USE",
+      "THE SAME *TRICK*"
+    ]
+  },
+  {
+    "id": "20",
+    "start": 58.1,
+    "end": 61.0,
+    "text": "So the next time your ears pop, what are you really hearing?",
+    "screen": [
+      "WHAT ARE YOU",
+      "REALLY *HEARING*?"
+    ]
+  }
+]

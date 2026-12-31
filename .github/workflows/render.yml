@@ -76,12 +76,17 @@ jobs:
           node scripts/generate-voice.mjs phone
           node scripts/generate-voice.mjs shiver
           node scripts/generate-voice.mjs yawn
+          node scripts/generate-voice.mjs ear
 
       - name: Fetch stock media for the new episode
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
+          if [ ! -f public/stock/ear/image-58.jpg ]; then
+            rm -rf public/stock/ear
+            node scripts/fetch-stock.mjs ear image "person covering ears on airplane|airplane window clouds view|human ear anatomy model|airplane cabin interior passengers|eardrum ear anatomy|human head anatomy sinuses|man drinking water glass|woman yawning in airplane seat|airplane landing runway|airplane descending over city|ear close up profile|man holding ear in pain|chewing gum in mouth|man pinching nose|finger plugging ear|baby crying on a plane|mother feeding baby bottle|sick man blowing nose|scuba diver underwater|person listening with hand to ear" 1 || true
+          fi
           if [ ! -f public/stock/yawn/image-58.jpg ]; then
             rm -rf public/stock/yawn
             node scripts/fetch-stock.mjs yawn image "person yawning in a room|hand covering mouth while yawning|chimpanzee yawning|dog yawning|newborn baby yawning|man yawning close up|man thinking with hand on chin|surprised man face|man taking a deep breath outdoors|oxygen tank hospital|human brain model anatomy|man breathing fresh air in the wind|electric fan blades|bored man at desk|group of people laughing together|friends talking face to face|friends sitting close together|children playing together|dog looking at its owner|two people looking at each other" 1 || true
@@ -168,6 +173,7 @@ jobs:
           render PhoneShort phone-short src/phone
           render ShiverShort shiver-short src/shiver
           render YawnShort yawn-short src/yawn
+          render EarShort ear-short src/ear
 
       - name: Render review stills at the beats
         run: |
@@ -222,6 +228,7 @@ jobs:
           stills PhoneShort phone src/phone/narration.json 01,05,08,13,15,20 src/phone
           stills ShiverShort shiver src/shiver/narration.json 01,05,08,13,17,20 src/shiver
           stills YawnShort yawn src/yawn/narration.json 01,05,08,13,17,20 src/yawn
+          stills EarShort ear src/ear/narration.json 01,05,08,13,17,20 src/ear
           stills GtaLong gta src/gta/narration.json 03,17,32,57,72,87,105,116,129,135,150,168 src/gta
           stills GpsLong gps src/gps/narration.json 11,20,42,49,64,79,86,100,122,145,153,168 src/gps
           stills TruckLong truck src/truck/narration.json 06,32,46,72,78,89,100,114,121,140,151,168 src/truck
@@ -259,6 +266,7 @@ jobs:
           thumb PhoneShort phone-short src/phone/narration.json 08 src/phone
           thumb ShiverShort shiver-short src/shiver/narration.json 08 src/shiver
           thumb YawnShort yawn-short src/yawn/narration.json 08 src/yawn
+          thumb EarShort ear-short src/ear/narration.json 08 src/ear
           thumb ImpostorShort impostor-short src/impostor/narration.json 09 src/impostor
           thumb ThreeShort three-short src/three/narration.json 10 src/three
           thumb SpotShort spot-short src/spot/narration.json 09 src/spot
@@ -309,6 +317,7 @@ jobs:
           compact out/phone-short.mp4 video/phone-short.mp4
           compact out/shiver-short.mp4 video/shiver-short.mp4
           compact out/yawn-short.mp4 video/yawn-short.mp4
+          compact out/ear-short.mp4 video/ear-short.mp4
           ffmpeg -y -i out/bias-long.mp4 -c:v libx264 -preset slow -crf 30 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/bias-long.mp4
           if [ "$(stat -c%s video/bias-long.mp4)" -gt 95000000 ]; then
             ffmpeg -y -i out/bias-long.mp4 -vf "scale=1280:720" -c:v libx264 -preset slow -crf 28 -tune animation -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart video/bias-long.mp4
@@ -345,6 +354,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json src/three/narration.json src/impostor/narration.json src/bias/narration.json src/card/narration.json src/phone/narration.json src/shiver/narration.json src/yawn/narration.json stills brand public/stock thumbnails
+          git add video public/voice src/narration.json src/hearts/narration.json src/stomach/narration.json src/ice/narration.json src/wrinkle/narration.json src/long/narration.json src/popcorn/narration.json src/onion/narration.json src/bread/narration.json src/metal/narration.json src/autumn/narration.json src/sunset/narration.json src/sleeplong/narration.json src/freeze/narration.json src/gta/narration.json src/hiccup/narration.json src/gps/narration.json src/truck/narration.json src/raise/narration.json src/margin/narration.json src/cash/narration.json src/decoy/narration.json src/nine/narration.json src/spot/narration.json src/three/narration.json src/impostor/narration.json src/bias/narration.json src/card/narration.json src/phone/narration.json src/shiver/narration.json src/yawn/narration.json src/ear/narration.json stills brand public/stock thumbnails
           git diff --staged --quiet || git commit -m "Update rendered video with narration"
           git push

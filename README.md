@@ -38,6 +38,7 @@ Short vertical 1080x1920 explainers, each with one continuous Deepgram narration
 | ۲۹ | چرا بی‌دلیل گوشی‌ات را چک می‌کنی / why you check your phone for no reason (short, variable reward) | [`video/phone-short.mp4`](video/phone-short.mp4) | `PhoneShort` | `stills/phone-*.png` |
 | ۳۰ | چرا می‌لرزیم / why you shiver (short, thermoregulation) | [`video/shiver-short.mp4`](video/shiver-short.mp4) | `ShiverShort` | `stills/shiver-*.png` |
 | ۳۱ | چرا خمیازه مسری است / why yawning is contagious (short, yawn reflex) | [`video/yawn-short.mp4`](video/yawn-short.mp4) | `YawnShort` | `stills/yawn-*.png` |
+| ۳۲ | چرا گوش‌ها در هواپیما کیپ می‌شوند / why your ears pop on a plane (short, air pressure) | [`video/ear-short.mp4`](video/ear-short.mp4) | `EarShort` | `stills/ear-*.png` |
 
 قسمت‌های ۱ تا ۵ عمودی‌اند (1080×1920، حدود ۴۰ ثانیه). قسمت ۶ یک فیلم افقی است (1920×1080، حدود ۲ دقیقه و ۱۶ ثانیه) با شش فصل و همان صدا و موزیک.
 
@@ -1979,6 +1980,33 @@ import { Music, Narration } from "./sound";
 | 19 | Dogs catch their owner's yawn too. | DOGS CATCH / THE *OWNER'S* YAWN |
 | 20 | So who yawned first, you, or the one you were watching? | YOU, OR THE ONE / YOU *WATCHED*? |
 
+## قسمت ۳۲: چرا گوش‌ها در هواپیما کیپ می‌شوند / Episode 32: why your ears pop on a plane (short, air pressure)
+
+شورت عمودی ۲۰ ضربه‌ای؛ فقط عکس، یک عکس تازه برای هر ضربه که از همان جمله‌ی خوانده‌شده آمده (بیست کوئری جدا در استپ `fetch-stock`). ایده: پشت پرده‌ی گوش یک جیب هوای بسته هست که با شیپور استاش به پشت بینی وصل می‌شود. در ارتفاع، فشار کابین کم می‌شود و هوای داخل گوش پرده را به بیرون می‌راند؛ هنگام فرود فشار بیرون بالا می‌رود و برگشتن هوا به داخل سخت‌تر است، پرده به داخل کشیده می‌شود و درد می‌گیرد. بلعیدن، خمیازه، جویدن یا گرفتن بینی و فوت آرام شیپور را باز می‌کند؛ برای همین نوزادان در فرود گریه می‌کنند و باید به آن‌ها شیشه یا پستانک داد. منبع: ویکی‌پدیا «Eustachian tube»، «Middle ear»، «Ear clearing»، «Valsalva maneuver»، «Barotrauma».
+
+| # | روایت (صدا) | متن روی صفحه |
+|---|---|---|
+| 01 | Your ears pop as the plane climbs, and again when it comes down. | YOUR EARS / *POP* |
+| 02 | That pop is not your ears. It is the air trapped inside your head. | NOT YOUR EARS. / THE *AIR* INSIDE |
+| 03 | You see, behind your eardrum sits a tiny sealed pocket of air. | A *SEALED* POCKET / OF AIR |
+| 04 | At altitude, the cabin pressure drops. The air outside gets thin. | THE CABIN / PRESSURE *DROPS* |
+| 05 | The air inside your ear stays the same, and pushes the eardrum out. | IT PUSHES THE / *EARDRUM* OUT |
+| 06 | A tube connects that pocket to the back of your nose. | A TUBE TO / YOUR *NOSE* |
+| 07 | It stays closed, until you swallow, or yawn, or chew. | IT OPENS WHEN / YOU *SWALLOW* |
+| 08 | Here's the twist. | HERE'S THE / *TWIST* |
+| 09 | The hard part is not the climb. It is the landing. | NOT THE CLIMB. / THE *LANDING* |
+| 10 | On the way down, the pressure outside climbs, and the air must get in. | THE AIR MUST / GET *BACK IN* |
+| 11 | Getting air out is easy. Getting it back in is the hard part. | OUT IS EASY. / IN IS *HARDER* |
+| 12 | So the eardrum is pulled inward, and that is what hurts. | IT IS PULLED IN / AND IT *HURTS* |
+| 13 | Swallow. Yawn. Chew. Anything that moves your jaw opens the tube. | SWALLOW. / *YAWN*. CHEW. |
+| 14 | Pinch your nose, blow gently, and let the pressure even out. | PINCH THE NOSE / BLOW *GENTLY* |
+| 15 | The pop is the eardrum snapping back flat. | THE *POP* / IS IT SNAPPING BACK |
+| 16 | Babies cannot do that. That is why they cry on the way down. | BABIES *CRY* / ON THE WAY DOWN |
+| 17 | Feed them, or give them a dummy: swallowing does the work. | FEED THEM. / LET THEM *SUCK* |
+| 18 | A cold makes it worse, because the tube swells shut. | A *COLD* MAKES / IT WORSE |
+| 19 | Divers equalise the very same tube, every few metres down. | DIVERS USE / THE SAME *TRICK* |
+| 20 | So the next time your ears pop, what are you really hearing? | WHAT ARE YOU / REALLY *HEARING*? |
+
 ## اجرا / Run
 
 ```
@@ -2112,6 +2140,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `src/yawn/narration.json` — روایت قسمت ۳۱ (۲۰ ضربه، شورت عمودی)
 - `src/yawn/timeline.ts` — مدت و ضربه‌های قسمت ۳۱
 - `src/yawn/YawnShort.tsx` — کامپوزیشن قسمت ۳۱: فقط عکس، یک عکس تازه برای هر ضربه (بیست کوئری هم‌موضوع، یکی برای هر ضربه)
+- `src/ear/narration.json` — روایت قسمت ۳۲ (۲۰ ضربه، شورت عمودی)
+- `src/ear/timeline.ts` — مدت و ضربه‌های قسمت ۳۲
+- `src/ear/EarShort.tsx` — کامپوزیشن قسمت ۳۲: فقط عکس، یک عکس تازه برای هر ضربه (بیست کوئری هم‌موضوع، یکی برای هر ضربه)
 - `src/held.ts` — ضربه‌ی در جریان در هر لحظه (`heldBeat`، `heldLine`): تصویر هر ضربه دقیقاً از شروع ضربه تا شروع ضربه‌ی بعد، بدون فاصله و بدون برگشت
 - `src/brand/Brand.tsx` — لوگو و بنر کانال (`BrandLogo`، `BrandBanner`)
 - `src/frames.tsx` — کاغذ، دوربین و تایپوگرافی مشترک همه‌ی قسمت‌ها
@@ -2124,7 +2155,7 @@ npx remotion render TimeLong out/time-long.mp4
 - `scripts/fetch-stock.mjs` — گرفتن عکس و ویدیوی استوک از Pixabay و Pexels برای هر قسمت (`PIXABAY_API_KEY` و `PEXELS_API_KEY` از Secrets)
 - `scripts/generate-image.mjs` — ساخت تصویر از متن با Worker کلادفلر (`FREE_IMAGE_API_URL` و `FREE_IMAGE_API_KEY`)، یا Gemini، یا OpenAI
 - `.github/workflows/render.yml` — رندر خودکار هر دو قسمت، استیل‌های بررسی و ذخیره‌ی MP4ها در مخزن
-- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `shiver-short.mp4`، `yawn-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
+- `video/` — ویدیوهای رندرشده (`octopus-short.mp4`، `octopus-hearts.mp4`، `stomach-short.mp4`، `ice-short.mp4`، `wrinkle-short.mp4`، `popcorn-short.mp4`، `onion-short.mp4`، `bread-short.mp4`، `metal-short.mp4`، `autumn-short.mp4`، `sunset-short.mp4`، `freeze-short.mp4`، `gps-long.mp4`، `gta-long.mp4`، `truck-long.mp4`، `raise-long.mp4`، `margin-long.mp4`، `cash-long.mp4`، `decoy-short.mp4`، `nine-short.mp4`، `spot-short.mp4`، `three-short.mp4`، `impostor-short.mp4`، `bias-long.mp4`، `card-short.mp4`، `phone-short.mp4`، `shiver-short.mp4`، `yawn-short.mp4`، `ear-short.mp4`، `hiccup-short.mp4`، `sleep-long.mp4`، `time-long.mp4`)
 - `public/fonts/` — فونت Anton (SIL OFL، متن مجوز در `OFL.txt`)
 - `public/music/` — موزیک پس‌زمینه‌ی CC0 (متن مجوز در `LICENSE-CC0.txt`)، مشترک همه‌ی قسمت‌ها
 - `public/voice/` — روایت یکسره و تک‌خطی‌های قسمت ۱ (`manifest.json` + `narration.mp3` + `01.mp3` … `20.mp3`)
@@ -2156,8 +2187,9 @@ npx remotion render TimeLong out/time-long.mp4
 - `public/voice/phone/` — روایت یکسره (۲۰ خط) قسمت ۲۹
 - `public/voice/shiver/` — روایت یکسره (۲۰ خط) قسمت ۳۰
 - `public/voice/yawn/` — روایت یکسره (۲۰ خط) قسمت ۳۱
+- `public/voice/ear/` — روایت یکسره (۲۰ خط) قسمت ۳۲
 - `brand/` — لوگوی ۸۰۰×۸۰۰ و بنر ۲۵۶۰×۱۴۴۰ کانال
 
 ## منبع علمی / Sources
 
-Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine, Thermoregulation, Shivering, Hypothalamus, Brown adipose tissue, Fever, Yawn, Contagious yawning, Brain cooling, Mirror neuron.
+Wikipedia: Octopus, Hemocyanin, Stomach, Gastric mucosa, Peptic ulcer disease, Ice, Wrinkle, Time perception, Popcorn, Syn-Propanethial-S-oxide, Staling, Aluminium, Autumn leaf color, Rayleigh scattering, Sleep, Circadian rhythm, Glymphatic system, Sleep deprivation, Sleep and memory, Cold-stimulus headache, Grand Theft Auto VI, Leonida, Florida, Miami, Florida Keys, Everglades, Florida Man, American alligator, Hiccup, Global Positioning System, Error analysis for the Global Positioning System, GPS signals, Satellite navigation, Dividend, Salary, Deadlock, Shareholders' agreement, Buy–sell agreement, Valuation (finance), Preferred stock, Liquidation preference, Cap table, Stock dilution, Option pool, Term sheet, Board of directors, Pre-emption right, Gross margin, Contribution margin, Fixed cost, Break-even (economics), Price elasticity of demand, Customer acquisition cost, Customer lifetime value, Menu engineering, Cash flow, Accounts receivable, Accounts payable, Working capital, Cash conversion cycle, Factoring (finance), Trade credit, Decoy effect, Asymmetric dominance, Left-digit effect, Price ending, Odd pricing, Spotlight effect, Sleep cycle, Slow-wave sleep, Sleep inertia, Insomnia, Cortisol, Impostor phenomenon, Illusory superiority, Confirmation bias, Anchoring effect, Availability heuristic, Hindsight bias, Sunk cost, Halo effect, Overconfidence effect, Social proof, Pain of paying, Mental accounting, Variable ratio schedule, Reinforcement, Dopamine, Thermoregulation, Shivering, Hypothalamus, Brown adipose tissue, Fever, Yawn, Contagious yawning, Brain cooling, Mirror neuron, Eustachian tube, Middle ear, Ear clearing, Valsalva maneuver, Barotrauma.

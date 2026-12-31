@@ -43,7 +43,7 @@
 
 1. ~~Why You Shiver~~ — ساخته شد (قسمت ۳۰، src/shiver)، منتظر رندر CI.
 2. ~~Why Yawning Is Contagious~~ — ساخته شد (قسمت ۳۱، src/yawn)، منتظر رندر CI.
-3. Why Your Ears Pop on a Plane — فشار هوا و شیپور استاش.
+3. ~~Why Your Ears Pop on a Plane~~ — ساخته شد (قسمت ۳۲، src/ear)، منتظر رندر CI.
 4. Why Ice Is Slippery — لایه‌ی نازک آب روی سطح یخ.
 5. Why You See Stars When You Rub Your Eyes — فشردن چشم و سلول‌های شبکیه.
 6. Why a Doorknob Shocks You — بار الکتریکی بدن.
